@@ -38,7 +38,7 @@ It is very likely that we can agree that both kinds of incidents should be avoid
 
 You will need:
 
-- a RS485-LAN/Wifi adaptor of your choice (I will include a list of tested adaptors at a later point),
+- a RS485-LAN/Wifi adaptor of your choice (I will include a list of tested adaptors and their setup at a later point),
 - a short (20-30cm) cable with at least 2 wires.
 
 No need to be picky on the cable - with the predecessor of this integration I had my adaptor running for 8+ years 24/7 on 2 single NYM 1.5mm² wires, each ~20cm long. No prblems at all.
