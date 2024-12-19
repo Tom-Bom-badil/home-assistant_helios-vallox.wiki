@@ -21,16 +21,16 @@ And there we go - we can monitor and even control the house ventilation. It's th
 
 # Precauations
 
-If you are not a certified electrical or electronics engineer yourself, please ask a someone who is to do the wiring for you.
+If you are not a certified electrical or electronics engineer yourself, please ask a someone who is to do the wiring for you. Why?
 
-Why?
+- We are doing the cabeling next to unisolated pins with main power (110/230 Volts, depending on where you live).
 
-- We are doing the cabeling next to pins with main power (110/230 Volts, depending on where you live).
 Contact to main power *WILL* harm *YOU*.
 - Any connection of main power or the 24V internal supply to the wrong place is not try-and-error.
+
 Wrong cabeling *WILL* harm your *VENTILATION*.
 
-> Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the main power fuse for this circuit before starting with conneting the cables. Thank you.
+Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the main power fuse for this circuit before starting with connecting the cables. Thank you.
 
 # What is needed to do this?
 
