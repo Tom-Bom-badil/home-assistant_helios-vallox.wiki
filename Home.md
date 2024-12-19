@@ -26,8 +26,8 @@ If you want to connect your ventilation to HA as shown in this repo, please cons
 > If you are not a certified electrical or electronics engineer yourself, please ask a someone who is to do the wiring for you.
 
 Why?
-- We are dealing with main power (110/230 Volts, depending on where you live). Contact to main power *WILL* harm *YOU*.
-- Even a short connection of main power or the 24V internal power supply to the wrong place *WILL* harm your *VENTILATION*.
+- We are doing the cabling next to pins with main power (110/230 Volts, depending on where you live). Contact to main power *WILL* harm *YOU*.
+- Any connection of main power or the 24V internal power supply to the wrong place *WILL* harm your *VENTILATION*.
 
 I am assuming that we are agreeing that both kind of incidents are something we should avoid. Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the power circuit fuse before starting with the cabling. Thank you.
 
