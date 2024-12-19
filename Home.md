@@ -13,4 +13,29 @@ The Helios / Vallox ventilation systems consist of several components. Some are 
 
 ![drawing1](https://github.com/user-attachments/assets/9693e5f4-af6f-41b4-8e0c-09dcbd3e5245)
 
-The Pro (Helios) and SE (Vallox) models are equipped with a RS485 bus for the communication between the mainboard in the ventilation and other system components, including the remote control(s). We are using the fact that a RS485 bus can have up to 255 devices, and connect a serial <-> LAN/Wifi adaptor to the bus. Next step is to make a piece of software that behaves like a regular remote control (this integration). And there we go - we can monitor and even control the house ventilation. It's that easy. ;)
+The Pro (Helios) and SE (Vallox) models are equipped with a RS485 bus for the communication between the mainboard in the ventilation and other system components, including the remote control(s).
+
+We are using the fact that a RS485 bus can have up to 255 devices, and connect a serial <-> LAN/Wifi adaptor to the bus. Next step is to make a piece of software that behaves like a regular remote control (done by this integration).
+
+And there we go - we can monitor and even control the house ventilation. It's that easy. ;)
+
+# Precauations
+
+If you want to connect your ventilation to HA as shown in this repo, please consider the following:
+
+> If you are not a certified electrical or electronics engineer yourself, please ask a someone who is to do the wiring for you.
+
+Why?
+- We are dealing with main power (110/230 Volts, depending on where you live). Contact to main power *WILL* harm *YOU*.
+- Even a short connection of main power or the 24V internal power supply to the wrong place *WILL* harm your *VENTILATION*.
+
+I am assuming that we are agreeing that both kind of incidents are something we should avoid. Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the power circuit fuse before starting with the cabling. Thank you.
+
+# What is needed to do this?
+
+You will need:
+- a RS485-LAN/Wifi adaptor of your choice (I will include a list of tested adaptors at a later point),
+- a short (20-30cm) cable with at least 2 wires.
+
+No need to be picky on the cable - with the predecessor of this integration I had my adaptor running for 8+ years 24/7 on 2 single NYM 1.5mm² wires, each ~20cm long. No prblems at all.
+
