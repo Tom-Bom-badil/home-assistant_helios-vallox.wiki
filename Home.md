@@ -26,14 +26,18 @@ If you want to connect your ventilation to HA as shown in this repo, please cons
 > If you are not a certified electrical or electronics engineer yourself, please ask a someone who is to do the wiring for you.
 
 Why?
+
 - We are doing the cabling next to pins with main power (110/230 Volts, depending on where you live). Contact to main power *WILL* harm *YOU*.
 - Any connection of main power or the 24V internal power supply to the wrong place *WILL* harm your *VENTILATION*. There is no try-and-error here, nor a second attempt.
 
-I am assuming that we are agreeing that both kind of incidents are something we should avoid. Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the power circuit fuse before starting with the cabling. Thank you.
+It is very likely that we can agree that both kinds of incidents should be avoided.
+
+> Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the main power fuse for this circuit before starting with conneting the cables. Thank you.
 
 # What is needed to do this?
 
 You will need:
+
 - a RS485-LAN/Wifi adaptor of your choice (I will include a list of tested adaptors at a later point),
 - a short (20-30cm) cable with at least 2 wires.
 
