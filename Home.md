@@ -2,6 +2,13 @@ Welcome to the home-assistant_helios-vallox wiki! The Wiki is currently under co
 ![rb_2213](https://github.com/user-attachments/assets/712a475f-cf2d-4320-baf2-508a9b64bb32)
 If you need more information on how all this works, please go to [this wiki](https://github.com/Tom-Bom-badil/helios/wiki) that I made for the predecessor of this HA Custom Integration. I will transfer and translate the information from there to here step by step, and also include a wiring instruction for the various LAN/Wifi adaptors.
 
-Here a pic of what we want to control with this integration:
+Here a pic of what we are aiming to with this integration:
 
 ![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
+
+
+How does it work?
+
+The Helios / Vallox ventilation systems consist of several components. Some are optional, but there is always at least the ventilation device itself and one remote control:
+![schema](https://github.com/user-attachments/assets/7930f3f2-fe6e-4890-b39f-902fcdcfe739)
+The Pro (Helios) and SE (Vallox) models are equipped with a RS485 bus for the communication between the mainboard in the ventilation and other system components, including the remote control(s). We are using the fact that a RS485 bus can have up to 255 devices, and connect a serial <-> LAN/Wifi adaptor to the bus. Next step is to make a piece of software that behaves like a regular remote control (this integration). And there we go - we can monitor and even control the house ventilation. It's that easy. ;)
