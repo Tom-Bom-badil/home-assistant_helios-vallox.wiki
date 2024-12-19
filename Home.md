@@ -25,10 +25,10 @@ If you are not a certified electrical or electronics engineer yourself, please a
 
 Why?
 
-- We are doing the cabling next to pins with main power (110/230 Volts, depending on where you live).
+- We are doing the cabeling next to pins with main power (110/230 Volts, depending on where you live).
 Contact to main power *WILL* harm *YOU*.
 - Any connection of main power or the 24V internal supply to the wrong place is not try-and-error.
-Wrong ceblling *WILL* harm your *VENTILATION*.
+Wrong cabeling *WILL* harm your *VENTILATION*.
 
 > Also, please make sure that you have pulled the main plug of the ventilation or even better switched off the main power fuse for this circuit before starting with conneting the cables. Thank you.
 
