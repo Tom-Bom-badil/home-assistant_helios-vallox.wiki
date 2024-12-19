@@ -7,7 +7,7 @@ Here a pic of what we are aiming to with this integration:
 ![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
 
 
-How does it work?
+# How does it work?
 
 The Helios / Vallox ventilation systems consist of several components. Some are optional, but there is always at least the ventilation device itself and one remote control:
 ![schema](https://github.com/user-attachments/assets/7930f3f2-fe6e-4890-b39f-902fcdcfe739)
