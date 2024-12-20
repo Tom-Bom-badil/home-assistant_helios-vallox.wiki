@@ -33,7 +33,7 @@ Connecting main power or the 24V internal supply to the wrong terminal is not a 
 
 >Important: Always disconnect the device from the mains power supply before starting any wiring or connections. Make sure the main plug is pulled.
 
-# What is needed to do this?
+# What is needed?
 
 You will need:
 
