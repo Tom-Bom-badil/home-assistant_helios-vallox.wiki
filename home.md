@@ -31,7 +31,7 @@ The cabling involves working near uninsulated pins with main power (110/230 volt
 Connecting main power or the 24V internal supply to the wrong terminal is not a matter of trial and error.
 *Incorrect wiring WILL harm your VENTILATION.*
 
->Important: Always disconnect the device from the mains power supply before starting any wiring or connections.
+>Important: Always disconnect the device from the mains power supply before starting any wiring or connections. Make sure the main plug is pulled.
 
 # What is needed to do this?
 
