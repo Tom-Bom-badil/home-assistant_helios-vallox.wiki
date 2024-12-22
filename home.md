@@ -25,7 +25,7 @@ A standard RS485 bus supports up to 32 devices connected in parallel. By adding 
 
 If you are not a electrical or electronics engineer or have no practical experience in this field, please ask someone who is qualified to do the wiring for you. Why?
 
-Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring *WILL* harm your VENTILATION.
+Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring or accidental contact of +24V to the bus ports *WILL* harm the electronics of your ventilation.
 
 >Important: Always disconnect the device from main power before starting any wiring or connections. Make sure you pull the plug.
 
