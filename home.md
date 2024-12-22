@@ -25,13 +25,9 @@ A standard RS485 bus supports up to 32 devices connected in parallel. By adding 
 
 If you are not a electrical or electronics engineer or have no practical experience in this field, please ask someone who is qualified to do the wiring for you. Why?
 
-The cabling involves working near uninsulated pins with main power (110/230 volts, depending on your location).
-*Contact with mains power WILL harm YOU.*
+Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring *WILL* harm your VENTILATION.
 
-Connecting main power or the 24V internal supply to the wrong terminal is not a matter of trial and error.
-*Incorrect wiring WILL harm your VENTILATION.*
-
->Important: Always disconnect the device from the mains power supply before starting any wiring or connections. Make sure the main plug is pulled.
+>Important: Always disconnect the device from main power before starting any wiring or connections. Make sure you pull the plug.
 
 # What is needed?
 
