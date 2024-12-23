@@ -122,6 +122,6 @@ For testing, I used an ESP Nano C3 powered by the 24V supply of the ventilation 
 
 Alternatively, you can of course use an external 5V power supply, as I did in this working test setup:
 
-![adapter-pic](https://github.com/user-attachments/assets/a4f6eaae-7248-4b1e-b420-9c0873578fad)
+![adapter-pic](https://github.com/user-attachments/assets/03e7f033-76f8-4344-bdca-6cb1c5830ee4)
 
 However, my preference is for a wired connection. Since I could not find a stable ESP-based integration that met my needs, I chose to stick with my own implementation using the adapters listed above.
