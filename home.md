@@ -72,11 +72,11 @@ Most important options are the IP settings, the communication settings (9600 8N1
 ![page4](https://github.com/user-attachments/assets/eef5e4ec-1413-41f4-9b73-05861895c859)
 ![page5](https://github.com/user-attachments/assets/deedeb25-710d-4c45-a7ea-0fee7f0f77c8)
 
-## Waveshare RS485 TO POE ETH (B)
+## Waveshare RS485 TO ETH
 
 [(->Manufacturer link)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))
 
-This was the first converter I connected directly to the 24V power supply of the ventilation system, eliminating the need for an additional power supply. It is also PoE-capable, offering great flexibility for power options. This module is designed for top-hat rail mounting, providing a cleaner and more secure installation compared to "free-floating" (=non-mounted) converters.
+The Waveshare RS485 TO POE ETH (B) was the first converter I connected directly to the 24V power supply of the ventilation system, eliminating the need for an additional power supply. It is also PoE-capable, offering great flexibility for power options. This module is designed for top-hat rail mounting, providing a cleaner and more secure installation compared to "free-floating" (=non-mounted) converters.
 
 There appears to be a WiFi-capable "sister" module called [RS485 TO WIFI/ETH](https://www.waveshare.com/wiki/RS485_TO_WIFI/ETH) (which I have not tested). 
 
