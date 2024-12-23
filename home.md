@@ -54,7 +54,9 @@ With the transition to Home Assistant in 2024, it became evident that implementi
 
 Over the years, I have tested various LAN adapters. Below is a list of those that I successfully configured, along with their setup options. All of them have been tested to work reliably in both serial mode and socket mode.
 
-## USR TCP232-304 [(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)
+## USR TCP232-304
+
+[(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)
 
 This was my very first converter, and it operated reliably 24/7 from 2016 to 2024. To the best of my knowledge, it is no longer available for purchase. However, the manufacturer’s website lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT an RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
 
@@ -70,7 +72,9 @@ Most important options are the IP settings, the communication settings (9600 8N1
 ![page4](https://github.com/user-attachments/assets/eef5e4ec-1413-41f4-9b73-05861895c859)
 ![page5](https://github.com/user-attachments/assets/deedeb25-710d-4c45-a7ea-0fee7f0f77c8)
 
-## Waveshare RS485 TO POE ETH (B) [(->Manufacturer link)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))
+## Waveshare RS485 TO POE ETH (B)
+
+[(->Manufacturer link)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))
 
 This was the first converter I connected directly to the 24V power supply of the ventilation system, eliminating the need for an additional power supply. It is also PoE-capable, offering great flexibility for power options. This module is designed for top-hat rail mounting, providing a cleaner and more secure installation compared to "free-floating" (=non-mounted) converters.
 
@@ -82,7 +86,9 @@ This converter has all configuration options on a single page:
 
 ![page1](https://github.com/user-attachments/assets/9628f691-51a3-4d5c-8b9c-1a3e3d0e648c)
 
-## USR "Lipstick" [(->Manufacturer link)](https://www.pusr.com/products/Lipstick-Size-Serial-Device-Server.html)
+## USR "Lipstick"
+
+[(->Manufacturer link)](https://www.pusr.com/products/Lipstick-Size-Serial-Device-Server.html)
 
 This is the converter I am currently using.
 
@@ -103,7 +109,7 @@ The configuration is similar to the other USR model that I have in use since man
 ![page5](https://github.com/user-attachments/assets/9e085cbc-fa69-4c28-9247-a0ca687692ff)
 ![page6](https://github.com/user-attachments/assets/9fb0a466-bc9c-414e-b291-09da12ba7cd5)
 
-ESP-based converters
+## ESP-based converters
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
 
