@@ -113,7 +113,7 @@ The configuration is similar to the other USR model that I have in use since man
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
 
-Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. However, it seems feasible to get the ventilation system online with an ESP, provided you find a stable software implementation.
+Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. Some even switched off the ventilation at unforeseeable times when a second device (like one of the above converters) was connected to the bus in parallel. However, it seems feasible to get the ventilation system online with an ESP, provided you find (or make yourself) a stable software implementation for it.
 
 For testing, I used an ESP Nano C3 powered by the 24V supply of the ventilation system. Important: While most ESP GPIO pins are reportedly 5V tolerant, the standard operating voltage is 3.3V. Therefore, you should NOT connect the ESP directly to the RS485 bus, nor to bus power. Instead, use:
 
