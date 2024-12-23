@@ -34,7 +34,7 @@ Connecting the 24V internal supply to the wrong terminal is not a matter of tria
 You will need:
 
 - A RS485-to-LAN/WiFi adapter of your choice (a list of tested adapters and their setup will be included later),
-- a short cable (20–30 cm) with at least two wires (five wires if the converter is power supplied by the bus).
+- a short cable (20–30 cm) with at least two wires (five wires if the converter is powered by the bus).
 
 There’s no need to be picky on the cable. In the predecessor of this integration, I successfully ran my adapter 24/7 for over 8 years, using two single NYM 1.5 mm² wires.
 
