@@ -62,15 +62,15 @@ This was my very first converter, and it operated reliably 24/7 from 2016 to 202
 
 All of those converters need a separate 5V DC power supply (I did not test if a step-down converter from the 24V of the ventilation would work).
 
-![image](https://github.com/user-attachments/assets/9cb3ca70-511a-4e53-99c6-8420cb3ff132)
+![image](https://github.com/user-attachments/assets/5805c24d-08e5-480f-9474-7ef28affb5c9)
 
 Most important options are the IP settings, the communication settings (9600 8N1), the work mode 'TCP Server' as well as the local port to connect to:
 
-![image](https://github.com/user-attachments/assets/aec19194-4314-4f0e-828a-e84939b49a38)
-![image](https://github.com/user-attachments/assets/fdac3715-38b3-4be5-96d9-26511617756a)
-![image](https://github.com/user-attachments/assets/87d42964-2bff-4b09-a8f6-52d45a9cd8f9)
-![image](https://github.com/user-attachments/assets/eef5e4ec-1413-41f4-9b73-05861895c859)
-![image](https://github.com/user-attachments/assets/deedeb25-710d-4c45-a7ea-0fee7f0f77c8)
+![image](https://github.com/user-attachments/assets/e836d0f5-b1b2-46b3-bcb1-eddd9741104d)
+![image](https://github.com/user-attachments/assets/4f5b88d7-aa7d-4c47-ab5a-5a9874d39dbd)
+![image](https://github.com/user-attachments/assets/b1419424-9972-46db-827d-646a53e3988f)
+![image](https://github.com/user-attachments/assets/66b8925e-b8e4-4b30-bd04-4f239eca4472)
+![image](https://github.com/user-attachments/assets/852290d4-d84c-4429-b006-e99542dcc18a)
 
 ## Waveshare RS485 TO ETH
 
