@@ -80,11 +80,11 @@ The Waveshare RS485 TO POE ETH (B) was the first converter I connected directly 
 
 There appears to be a WiFi-capable "sister" module called [RS485 TO WIFI/ETH](https://www.waveshare.com/wiki/RS485_TO_WIFI/ETH) (which I have not tested). 
 
-![image](https://github.com/user-attachments/assets/ca31ee2b-39ba-4528-bd5f-668b0c7ad3c0)
+![image](https://github.com/user-attachments/assets/5fdee21c-3310-426d-9861-6c44084fb8c6)
 
 This converter has all configuration options on a single page:
 
-![image](https://github.com/user-attachments/assets/9628f691-51a3-4d5c-8b9c-1a3e3d0e648c)
+![image](https://github.com/user-attachments/assets/c7bb75c6-4b39-41d2-b36d-3d8fbfad7efe)
 
 ## USR "Lipstick"
 
@@ -98,16 +98,16 @@ There also appears to be a [Wifi 'sister' module](https://www.pusr.com/products/
 
 Be cautious when selecting a model — the RS232 and RS485 versions have different numbers. For RS485, you’ll need the USR-DR1x**4** models (watch out for number four at the end).
 
-![image](https://github.com/user-attachments/assets/e0a08627-2d73-476e-b1e0-55695cfb228f)
+![image](https://github.com/user-attachments/assets/81668c1a-6351-4d44-a7df-0828e0a08a38)
 
 The configuration is similar to the other USR model that I have in use since many years (see above). But the whole device -including the web interface- appears way more performant:
 
-![image](https://github.com/user-attachments/assets/3b701d1d-16a0-431d-a3e7-69d7b6358e24)
-![image](https://github.com/user-attachments/assets/456a16d3-efe0-497a-b534-916151e30e3b)
-![image](https://github.com/user-attachments/assets/7795246f-d393-450b-9f64-e6dcac821651)
-![image](https://github.com/user-attachments/assets/e9464390-82cd-453e-b400-5bea8761d186)
-![image](https://github.com/user-attachments/assets/9e085cbc-fa69-4c28-9247-a0ca687692ff)
-![image](https://github.com/user-attachments/assets/9fb0a466-bc9c-414e-b291-09da12ba7cd5)
+![image](https://github.com/user-attachments/assets/b2a8f199-5341-4edf-9195-a4b2cbda424e)
+![image](https://github.com/user-attachments/assets/f9fa6ab2-c49d-441d-8f43-d7edc3b4e282)
+![image](https://github.com/user-attachments/assets/b275d644-95a4-4925-8ec9-6a0f65ce0ed1)
+![image](https://github.com/user-attachments/assets/a960cf31-f1c8-4ccc-b163-4b46e82756e0)
+![image](https://github.com/user-attachments/assets/a0d649d3-009b-43c5-9451-c67478fee09b)
+![image](https://github.com/user-attachments/assets/b42c5b11-1cd9-4908-b386-75dde946d90f)
 
 ## ESP-based converters
 
