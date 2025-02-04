@@ -1,4 +1,4 @@
-_RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the ELECTRCAL SPECIFICATION of a 2-wire bus system for serial communication. Due to its design, it is very robust and flexible, which makes it a good choice in industrial environments. The length of a standard cabling is up to 1.200 meters (~3,500 ft) with a data rate of up to 10 MBit/s on short distance (the longer the cabling, the lower the data transmission rate).
+_RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the **ELECTRCAL SPECIFICATION** of a 2-wire bus system for serial communication. Due to its design, it is very robust and flexible, which makes it a good choice in industrial environments. The length of a standard cabling is up to 1.200 meters (~3,500 ft) with a data rate of up to 10 MBit/s on short distance (the longer the cabling, the lower the data transmission rate).
 
 Here a schematic of a typical RS485 2-wire installation:
 <br/><br/><br/>
