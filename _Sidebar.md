@@ -1,0 +1,14 @@
+## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
+* [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
+* [What data can I get??](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-data-can-i-get)
+* [What is needed?](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-is-needed)
+
+## [How it works](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/How-it-works)
+
+## [How to do the wiring](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to)
+* [Precautions](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#precauations)
+* [Selecting bus access](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#selecting-the-best-access-method)
+* [The actual wiring](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#doing-the-actual-wiring)
+
+## [Installation & setup within HA](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup-within-HA)
+
