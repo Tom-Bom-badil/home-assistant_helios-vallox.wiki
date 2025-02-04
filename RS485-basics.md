@@ -1,7 +1,4 @@
-
-## Advanced technical background
-
-# In short - how it works I (the hardware part)
+## Advanced technical background - RS485
 
 This is a schematics of a serial RS485 bus with 'A' and 'B' wires:
 <br/><br/>
