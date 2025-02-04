@@ -15,8 +15,8 @@ The main characteristics of the Helios / Vallox protocol are:
 - If [data1] is not 00, its a response to a request; this is the reported register number/ID, followed by the value in [data2].
 
 ```log
-2025-01-27 17:33:28,663     01 21 11 00 a3 d6    FB1>MB1   request powerstate
-2025-01-27 17:33:28,663     01 11 21 a3 09 df    MB1>FB1   powerstate is: 1
+01 21 11 00 a3 d6    FB1>MB1: remote control (21= requests powerstate (a3) from mainboard (11)
+01 11 21 a3 01 df    MB1>FB1: mainboard (11) reports to remote control (21): powerstate (a3) is 1
 ```
 
   
