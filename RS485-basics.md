@@ -1,5 +1,3 @@
-## Advanced technical background - RS485
-
 Helios / Vallox ventilations are using a data transmission rate of 9.600 bits per second with 1 start bit, 1 stop bit and no parity bit (tech-speak: 9600 baud, 8N1). So, it transfers 1 start bit + 8 data bits + 1 stop bit = 10 bits for each single byte / character / number. In theory, it would be able to transfer 9.600 baud / 10 bits per byte = 960 bytes per second = almost one byte / number / character per millisecond. In a practical environment, it is way less.
 
 This is a schematics of the serial RS485 bus with its 'A' and 'B' data wires:
