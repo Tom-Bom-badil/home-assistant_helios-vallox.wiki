@@ -12,3 +12,8 @@
 
 ## [Installation & setup within HA](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup-within-HA)
 
+## [Appendixes]
+* [Tested RS485 adaptors](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
+* [RS485 basics](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/RS485-basics)
+* [Protocol basics](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Protocol-basics)
+* [Project history](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Project-history)
