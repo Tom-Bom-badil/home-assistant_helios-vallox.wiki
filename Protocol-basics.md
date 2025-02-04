@@ -1,4 +1,6 @@
-To talk to each other, computers need a so-called 'protocol', which is something like a 'common language' all connected devices speak and share. Famous protocols are e.g. Modbus, or the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer is using to communicate with the Internet. The protocol the Helios / Vallox ventilations are using is similar to Modbus, but not exactly the same (which is the reason why we need an own integration for it).
+To talk to each other, computers need a so-called 'protocol', which is something like a 'common language' all connected devices speak and share. Famous protocols are e.g. Modbus, or the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer is using to communicate with the Internet.
+
+The protocol the Helios / Vallox ventilations are using is similar to Modbus, but not exactly the same (which is the reason we need an own integration for it).
 
 The main characteristics of the Helios / Vallox protocol are:
 
