@@ -1,6 +1,4 @@
-## The history of this project
-
-This project began in early 2014 on a Raspberry Pi Model B, which was connected to my Helios EC 300 Pro using a USB RS485 converter. The Raspberry Pi was running a parallel instance of my home automation system, dedicated solely to the ventilation.
+This project began in late 2013 / early 2014 on a Raspberry Pi Model B, which was connected to my Helios EC 300 Pro using a USB RS485 converter. The Raspberry Pi was running a parallel instance of my home automation system, dedicated solely to the ventilation.
 
 After successfully implementing the first Python script, the idea soon arose to remove this parallel instance. Maintaining and synchronizing it with the main installation required considerable effort.
 
