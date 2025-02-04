@@ -1,13 +1,16 @@
-Helios / Vallox ventilations are using a data transmission rate of 9.600 bits per second with 1 start bit, 1 stop bit and no parity bit (tech-speak: 9600 baud, 8N1). So, it transfers 1 start bit + 8 data bits + 1 stop bit = 10 bits for each single byte / character / number. In theory, it would be able to transfer 9.600 baud / 10 bits per byte = 960 bytes per second = almost one byte / number / character per millisecond. In a practical environment, it is way less.
+_RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the ELECTRCAL SPECIFICATION of a 2-wire bus system for serial communication. Due to its design, it is very robust and flexible, which makes it a good choice in industrial environments. The length of a standard cabling is up to 1.200 meters (~3,500 ft) with a data rate of up to 10 MBit/s on short distance (the longer the cabling, the lower the data transmission rate).
 
-This is a schematics of the serial RS485 bus with its 'A' and 'B' data wires:
+Here a schematic of a typical RS485 2-wire installation:
 <br/><br/><br/>
 ![stufe1_500px](https://github.com/user-attachments/assets/8b9800b1-de6e-4bd2-be4f-dddc4ad8abf2)<br/><br/>
 <br/>
-On the bus, each device has a unique address, and can communicate with other devices by putting voltages on the A and B wires:
+On the bus, each device can communicate by putting voltages on the A and B wires. Here we are sending '01000110' - this can be be the number _70_, or the letter 'F', or something completely different (it is the duty of the protocol to interpret what is communicated here; RS-485 just makes sure that all bus mebers are able to communicate electrically):
 <br/><br/>
 ![RS485signals_500px](https://github.com/user-attachments/assets/64f97cba-0724-4e14-966b-480f12f557b9)
 <br/><br/>
-As you can see - this is a pretty simple setup; just 2 wires needed. Typically the maximum length of the cabling is up to 1.200 meters (~3,500 ft) with a maximum of up to 10 MBit/s data rate (short-distance wires only). The longer the cabling, the lower the data transmission rate.
+As you can see - this is a pretty straightforward and simple setup; just 2 wires needed to connect all members of the bus. On the downside, there are no signalling lines for 'I want to speak!', so each sender has to listen carefully to the bus if there is a free sending slot available before submitting data (=aka 'listening to bus for silence'). Otherwise, data packets may collide and even mix - the reason why the higher-level protocols usually implement checksums and re-sends.
 
-On the downside, there are no signalling lines for 'somebody wants to speak', so each potential sender has to listen carefully if there is a free slot available on the bus before sending (=aka 'listening for bus silence').
+Here are some more details / specs on how RS485 is implemented on Helios / Vallox ventilations:
+
+- They are using a fixed data transmission rate of 9.600 bits per second with 1 start bit, 1 stop bit and no parity (tech-speak: 9600baud 8N1). So, each byte of 8 bits (e.g. a character, a number) takes: 1 start bit + 8 data bits + 1 stop bit = 10 bits to be submitted.<br/><br/>In theory, this makes 9.600 baud by 10 bits  = 960 bytes per second; which is almost 1000 Bytes/s or 1 Byte/ms (rule of thumb for modems in the mid-80's). In a practical environment, it is way less, as we have protocol overhead, re-submissions in case of collisions or faulty packages, and much more.
+- RS485 also specifies a resistor ("terminator") at each end of the wiring. For this specific implementation, you can ignore this; there are built-in termination resistors both in the mainboard as well as in the remote control.
