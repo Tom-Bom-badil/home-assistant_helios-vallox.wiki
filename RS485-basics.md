@@ -3,7 +3,7 @@ Helios / Vallox ventilations are using a data transmission rate of 9.600 bits pe
 This is a schematics of the serial RS485 bus with its 'A' and 'B' data wires:
 <br/><br/><br/>
 ![stufe1_500px](https://github.com/user-attachments/assets/8b9800b1-de6e-4bd2-be4f-dddc4ad8abf2)<br/><br/>
-<br/><br/>
+<br/>
 On the bus, each device has a unique address, and can communicate with other devices by putting voltages on the A and B wires:
 <br/><br/>
 ![RS485signals_500px](https://github.com/user-attachments/assets/64f97cba-0724-4e14-966b-480f12f557b9)
