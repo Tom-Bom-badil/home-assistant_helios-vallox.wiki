@@ -16,3 +16,10 @@ Here are some more details / specs on how RS485 is implemented on Helios / Vallo
 - RS485 also specifies a resistor ("terminator") of 120...160 ohms to be placed at each end of the wiring. This makes sure that there are no loose ends, which are a typical 'Welcome!' for interfering and disturbing signals. For this specific implementation, you can ignore this; there are built-in termination resistors both in the mainboard as well as in the remote control.<br/><br/>
 - Also against interfering and disturbing signals, the cables used often have a shield. In addition, the shield connects Ground to Ground (GND) on all devices. As per my experience, this is not needed here.<br/><br/>
 - And last: There are two more DC wires here. The voltage between those two is constant +24V, which are used to supply the remotes with power. You can utilize these two wires for power supply of your RS485-LAN/Wifi adaptor (I currently do this with the USR Lipstick, which can take the +24V directly).
+
+> **Summary:**
+> RS485 has A and B lines. Wire shield and terminators are not needed. There are 2 additional lines for an optional +24V power supply.
+
+<br/><br/>
+![schema](https://github.com/user-attachments/assets/47c5daa0-8d7b-492a-b1d5-ee2267f927b0)
+<br/><br/>
