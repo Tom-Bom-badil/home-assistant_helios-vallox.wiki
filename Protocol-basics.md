@@ -8,16 +8,17 @@ The main characteristics of the Helios / Vallox protocol are:
   In addition, there are so-called broadcast-addresses for groupos of devices; e.g. 10 for all mainboards, 20 for all remotes.
 
 - Each transmission packet has a length of exactly 6 bytes:<br/>
-  start_(always_1)   sender_address   receiver_address    data1    data2    checksum_for_data_validity
+  [start_always_1]   [sender_address]   [receiver_address]    [data1]    [data2]    [checksum]
 
-- ```log
+- If [data1] is 00, its a request, followed by the number/ID of the requested register in [data2].
+
+- If [data1] is not 00, its a response to a request; this is the reported register number/ID, followed by the value in [data2].
+
+```log
 2025-01-27 17:33:28,663     01 21 11 00 a3 d6    FB1>MB1   request powerstate
 2025-01-27 17:33:28,663     01 11 21 a3 09 df    MB1>FB1   powerstate is: 1
 ```
 
-
-  Tech-Speak in Hex:
-  
   
   
 
