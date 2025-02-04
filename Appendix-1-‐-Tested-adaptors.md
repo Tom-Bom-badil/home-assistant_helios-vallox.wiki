@@ -1,5 +1,3 @@
-# Tested adaptors
-
 Over the years, I have tested various LAN adapters. Below is a list of those that I successfully configured, along with their setup options. All of them have been tested to work reliably in both serial mode and socket mode.
 
 ## USR TCP232-304
