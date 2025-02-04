@@ -13,16 +13,16 @@ Connecting the 24V internal supply to the wrong terminal is not a matter of tria
 
 **IMPORTANT! Disconnect main power / pull the plug!!!**
 
-This is a schematics of the whole device:
-
+This is again the schematics of the whole system:
+<br/><br/>
 ![schema](https://github.com/user-attachments/assets/47c5daa0-8d7b-492a-b1d5-ee2267f927b0)
-
+<br/><br/>
 There are two possibilities of getting to the RS485 bus easily: The connection box which is usually somewhere close to the ventilation (my preferred way), or the remote control:
-
+<br/><br/>
 ![klemmkasten-500px](https://github.com/user-attachments/assets/d36a2e27-7c5b-4433-bd90-24337168c86d)  ![fb_500px](https://github.com/user-attachments/assets/22ee5324-0286-4af4-a776-6c1be7ee9764)
-
+<br/><br/>
 Schematics of the wiring terminals:
-
+<br/><br/>
 ![klemmkasten_vallox_500px](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![remote_500px](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
 <br/><br/><br/>
 ## Doing the actual wiring
