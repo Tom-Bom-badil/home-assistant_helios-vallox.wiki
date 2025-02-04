@@ -15,11 +15,10 @@ Here are some more details / specs on how RS485 is implemented on Helios / Vallo
 - They are using a fixed data transmission rate of 9.600 bits per second with 1 start bit, 1 stop bit and no parity (tech-speak: 9600baud 8N1). So, each byte of 8 bits (e.g. a character, a number) takes: 1 start bit + 8 data bits + 1 stop bit = 10 bits to be submitted.<br/><br/>In theory, this makes 9.600 baud by 10 bits  = 960 bytes per second; which is almost 1000 Bytes/s or 1 Byte/ms (rule of thumb for modems in the mid-80's). In a practical environment, it is way less, as we have protocol overhead, re-submissions in case of collisions or faulty packages, and much more.<br/><br/>
 - RS485 also specifies a resistor ("terminator") of 120...160 ohms to be placed at each end of the wiring. This makes sure that there are no loose ends, which are a typical 'Welcome!' for interfering and disturbing signals. For this specific implementation, you can ignore this; there are built-in termination resistors both in the mainboard as well as in the remote control.<br/><br/>
 - Also against interfering and disturbing signals, the cables used often have a shield. In addition, the shield connects Ground to Ground (GND) on all devices. As per my experience, this is not needed here.<br/><br/>
-- And last: There are two more DC wires here. The voltage between those two is constant +24V, which are used to supply the remotes with power. You can utilize these two wires for power supply of your RS485-LAN/Wifi adaptor (I currently do this with the USR Lipstick, which can take the +24V directly).
-
+- And lastly: There are two more wires offered. The voltage between those two wires is constant +24V DC, which is used to supply the remotes with power. You could utilize these two wires for power supply of your RS485-LAN/Wifi adaptor (I currently do this with the USR Lipstick, which can take the +24V directly - for +5V or such would would need an additional step-down converter). Be careful when dealing with the +24V - it _WILL_ destroy your electronics if connected to the A or B lines (I personally know of 2 cases where this happened).
+<br/><br/><br/>
 > **Summary:**
 > RS485 has A and B lines. Wire shield and terminators are not needed. There are 2 additional lines for an optional +24V power supply.
-
 <br/><br/>
 ![schema](https://github.com/user-attachments/assets/47c5daa0-8d7b-492a-b1d5-ee2267f927b0)
 <br/><br/>
