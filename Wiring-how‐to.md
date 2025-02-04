@@ -5,8 +5,9 @@ If you are not a electrical or electronics engineer or have no practical experie
 Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring or accidental contact of +24V to the bus ports *WILL* harm the electronics of your ventilation. Always disconnect the device from main power before starting any wiring or connections. Make sure you pull the plug.
 
 **This is not a joke - I know of at least two cases where a very short contact between +24V power line and a RS485 data / bus cable led to an irrepairable damage of the bus controllers (both in the remote AND on the mainboard).**
+<br/><br/>
 **Do this at your own risk!**
-
+<br/><br/><br/>
 
 ## Selecting the best access method
 
@@ -23,7 +24,7 @@ There are two possibilities of getting to the RS485 bus easily: The connection b
 Schematics of the wiring terminals:
 
 ![klemmkasten_vallox_500px](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![remote_500px](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
-
+<br/><br/><br/>
 ## Doing the actual wiring
 
 At least you will have to connect:
