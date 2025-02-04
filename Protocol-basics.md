@@ -9,6 +9,13 @@ The main characteristics of the Helios / Vallox protocol are:
 
 - Each transmission packet has a length of exactly 6 bytes:<br/>
   start_(always_1)   sender_address   receiver_address    data1    data2    checksum_for_data_validity
+
+- ```log
+2025-01-27 17:33:28,663     01 21 11 00 a3 d6    FB1>MB1   request powerstate
+2025-01-27 17:33:28,663     01 11 21 a3 09 df    MB1>FB1   powerstate is: 1
+```
+
+
   Tech-Speak in Hex:
   
   
