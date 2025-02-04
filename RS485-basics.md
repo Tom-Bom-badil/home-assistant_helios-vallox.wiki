@@ -10,4 +10,4 @@ On the bus, each device has a unique address, and can communicate with other dev
 <br/><br/>
 As you can see - this is a pretty simple setup; just 2 wires needed. Typically the maximum length of the cabling is up to 1.200 meters (~3,500 ft) with a maximum of up to 10 MBit/s data rate (short-distance wires only). The longer the cabling, the lower the data transmission rate.
 
-On the downside, there are no signalling lines for 'somebody wants to speak', so each potential sender has to listen carefully if there is a free slot available before sending to the bus (=aka 'listening for bus silence').
+On the downside, there are no signalling lines for 'somebody wants to speak', so each potential sender has to listen carefully if there is a free slot available on the bus before sending (=aka 'listening for bus silence').
