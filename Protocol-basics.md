@@ -12,7 +12,7 @@ The main characteristics of the Helios / Vallox protocol are:
 
 - If [data1] is 00, its a request, followed by the number/ID of the requested register in [data2].
 
-- If [data1] is not 00, its a response to a request; this is the reported register number/ID, followed by the value in [data2].
+- If [data1] is not 00, its a response to a request; [data1] contains register number/ID, followed by its value in [data2].
 
 ```log
 01 21 11 00 a3 d6    FB1>MB1: remote control (21= requests powerstate (a3) from mainboard (11)
