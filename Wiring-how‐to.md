@@ -21,11 +21,11 @@ Below again the schematic of the entire system:
 There are two easy ways to access the RS485 bus: The connection box, which is typically located near the ventilation unit (this is my preferred method).
 And the remote control unit.
 <br/><br/>
-![klemmkasten-500px](https://github.com/user-attachments/assets/d36a2e27-7c5b-4433-bd90-24337168c86d)  ![fb_500px](https://github.com/user-attachments/assets/22ee5324-0286-4af4-a776-6c1be7ee9764)
+![image](https://github.com/user-attachments/assets/a8a633cd-eab4-4ecf-9a1e-370c8e4b5ae8)  ![image](https://github.com/user-attachments/assets/22ee5324-0286-4af4-a776-6c1be7ee9764)
 <br/><br/>
 Wiring terminal schematics:
 <br/><br/>
-![klemmkasten_vallox_500px](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![remote_500px](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
+![image](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![image](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
 <br/><br/><br/>
 ## Doing the actual wiring
 At a minimum, you need to connect:
