@@ -1,59 +1,50 @@
-To talk to each other, computers need a so-called _protocol_, which is something like a 'common language' all connected devices speak and share. Famous protocols are e.g. Modbus, or the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer is using to communicate with the Internet.
+To communicate with each other, computers require a protocol—a kind of "common language" that all connected devices understand and use. Well-known protocols include Modbus for communication to various devices, ot the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer relies on to communicate over the Internet.
 
-The protocol the Helios / Vallox ventilations are using is similar to Modbus, but not exactly the same (which is the reason we need an own integration for it).
+The protocol used by Helios/Vallox ventilation systems is similar to Modbus but not identical, which is why a custom integration is necessary. Its key characteristics are:
 
-The main characteristics of the Helios / Vallox protocol are:
+- Each device has a fixed unique address, e.g., 11 for the mainboard of the ventilation unit, 21 for the first remote control.<br/>
+  Additionally, there are broadcast addresses for groups of devices, e.g., 10 for all mainboards, 20 for all remote controls.
 
-- Each device has a fixed so-called 'unique address', e.g. 11 for the mainboard of the ventilation device, 21 for the first remote control.<br/>
-  In addition, there are so-called broadcast-addresses for groupos of devices; e.g. 10 for all mainboards, 20 for all remotes.
+- Each transmission packet has a fixed length of exactly 6 bytes:<br/>
+  [start(always_1)] [sender_address] [receiver_address] [data1] [data2] [checksum]
 
-- Each transmission packet has a length of exactly 6 bytes:<br/>
-  [start_always_1]   [sender_address]   [receiver_address]    [data1]    [data2]    [checksum]
+- If `data1 = 00`, it is a request, followed by a particular register number/ID in `data2`.
 
-- If [data1] is 00, its a request, followed by the number/ID of the requested register in [data2].
+- If `data1 ≠ 00`, it is a response to a request. `data1` contains a register number/ID, `data2` holds its value.
 
-- If [data1] is not 00, its a response to a request; [data1] contains register number/ID, followed by its value in [data2].
-
+Here a typical example:
 ```log
 01 21 11 00 a3 d6    FB1>MB1: remote control (21) requests from mainboard (11) the power state (a3)
 01 11 21 a3 01 df    MB1>FB1: mainboard (11) replies to remote control (21): power state (a3) is 1
 ```
 
-  
-  
+## Special protocol features: Regular broadcasts and polls
 
-
-
-
-
-
-
-
-## Regular broadcasts
-
-The mainboard will broadcast the following packets every ~12 seconds to the RS485:
+The mainboard broadcasts the following packets to all remotes approximately every 12 seconds:
 ```hex
-01 11 20 2b 00 5d      CO2 (upper byte)
-01 11 20 2c 00 5e      CO2 (lower byte)
-01 11 20 35 94 fb      Supply air temperature
-01 11 20 34 9c 02      Exhaust air temperature
-01 11 20 32 73 d7      Outdoor air temperature
-01 11 20 33 7a df      Extract air temperature
-01 11 20 2a 29 85      Max humidity measured
+2025-01-27 17:33:28,985       01 11 20 2b 00 5d    MB1>FB*   CO2 (upper byte)
+2025-01-27 17:33:29,091       01 11 20 2c 00 5e    MB1>FB*   CO2 (lower byte)
+2025-01-27 17:33:29,197       01 11 20 35 9e 05    MB1>FB*   temperature_supply_air: 19°C
+2025-01-27 17:33:29,303       01 11 20 34 a2 08    MB1>FB*   temperature_extract_air: 21°C
+2025-01-27 17:33:29,410       01 11 20 32 86 ea    MB1>FB*   temperature_outdoor_air: 11°C
+2025-01-27 17:33:29,516       01 11 20 33 91 f6    MB1>FB*   temperature_exhaust_air: 14°C
+2025-01-27 17:33:29,623       01 11 20 2a 27 83    MB1>FB*   max humidity measured
 ```
 
-Vice versa, each remote will request information for its display from the mainboard every ~5.5 seconds:
+Each remote control polls the mainboard approximately every 5.5 seconds to refresh the information shown on the display:
 ```hex
-01 2e 11 00 a3 e3      Request A3 (Flags 1: power, CO2, rH, heat recovery, LED's)
-01 11 2e a3 09 ec      Response of mainboard
-01 2e 11 00 29 69      Request 29 (power status)
-01 11 2e 29 1f 88      Response of mainboard
-01 2e 11 00 35 75      Request 35 (supply air)
-01 11 2e 35 94 09      Response of mainboard
-01 2e 11 00 a3 e3      Request A3
-01 11 2e a3 09 ec      Response of mainboard
-01 2e 11 00 71 b1      Request 71 (Flags 2: Boost settings)
-01 11 2e 71 00 b1      Response of mainboard
+2025-01-27 17:33:30,748       01 21 11 00 a3 d6    FB1>MB1   Request LED's (Flags 1)
+2025-01-27 17:33:30,749       01 11 21 a3 09 df    MB1>FB1   LED's 9 (on off off on)
+2025-01-27 17:33:30,749       01 21 11 00 29 5c    FB1>MB1   Request fanspeed
+2025-01-27 17:33:30,749       01 11 21 29 07 63    MB1>FB1   fanspeed: 3
+2025-01-27 17:33:30,749       01 21 11 00 35 68    FB1>MB1   Request temperature_supply_air
+2025-01-27 17:33:30,750       01 11 21 35 9e 06    MB1>FB1   temperature_supply_air: 19°C
+2025-01-27 17:33:30,750       01 21 11 00 a3 d6    FB1>MB1   Request display icons (Flags 2)
+2025-01-27 17:33:30,750       01 11 21 a3 09 df    MB1>FB1   display icons: 9 (on off of on)
+2025-01-27 17:33:30,750       01 21 11 00 71 a4    FB1>MB1   Request boost_status
+2025-01-27 17:33:30,751       01 11 21 71 00 a4    MB1>FB1   Boost is 0 (off)
 ```
 
+This typically results in the RS485 bus being occupied at regular intervals. It also seems that broadcasts and frequent polls have priority in the programming of the ventilation. Therefore, the integration must delay sending packets if a poll occurs at the same time ('bus is not silent'), or re-send its request if the poll has already been sent, but no answer is received yet ('re-read').
 
+![image](https://github.com/user-attachments/assets/5b621da5-95a9-4ed5-86d8-f2cbde8c164b)
