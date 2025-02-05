@@ -16,7 +16,7 @@ Proceed at your own risk!
 
 Below again the schematic of the entire system:
 <br/><br/>
-![schema](https://github.com/user-attachments/assets/47c5daa0-8d7b-492a-b1d5-ee2267f927b0)
+![image](https://github.com/user-attachments/assets/2defabf8-09bf-43bf-9661-a66df0a121cd)
 <br/><br/>
 There are two easy ways to access the RS485 bus: The connection box, which is typically located near the ventilation unit (this is my preferred method).
 And the remote control unit.
