@@ -9,8 +9,7 @@ Connecting the 24V internal supply to the wrong terminal is not a matter of tria
 This is not a joke - I am aware of at least two cases where even a very brief contact between the +24V power line and an RS485 data/bus cable caused irreparable damage to the bus controllers, both on the main remote and the mainboard.
 <br/><br/>
 Proceed at your own risk!
-<br/><br/><br/>
-
+<br/><br/>
 ## Selecting the best access method
 
 **IMPORTANT! Disconnect mains power and unplug the device before proceeding!**
@@ -28,7 +27,7 @@ Wiring terminal schematics:
 <br/><br/>
 ![klemmkasten_vallox_500px](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![remote_500px](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
 <br/><br/><br/>
-Doing the Actual Wiring
+## Doing the actual wiring
 At a minimum, you need to connect:
 - A+ of the RS485 bus → A+ data port of your LAN/WiFi adapter.
 - B- of the RS485 bus → B- data port of your LAN/WiFi adapter.
