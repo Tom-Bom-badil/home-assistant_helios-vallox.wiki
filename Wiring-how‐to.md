@@ -21,12 +21,11 @@ Below again the schematic of the entire system:
 There are two easy ways to access the RS485 bus: The connection box, which is typically located near the ventilation unit (this is my preferred method).
 And the remote control unit.
 <br/><br/>
-![image](https://github.com/user-attachments/assets/a8a633cd-eab4-4ecf-9a1e-370c8e4b5ae8)  ![image](https://github.com/user-attachments/assets/22ee5324-0286-4af4-a776-6c1be7ee9764)
+![image](https://github.com/user-attachments/assets/a8a633cd-eab4-4ecf-9a1e-370c8e4b5ae8)  ![image](https://github.com/user-attachments/assets/b4db6be9-2c01-4797-aadc-9c0eb1d1f2e1)
 <br/><br/>
 Wiring terminal schematics:
 <br/><br/>
-![image](https://github.com/user-attachments/assets/530eaf0d-3814-4919-8865-91f95984abd7)   ![image](https://github.com/user-attachments/assets/dbe3b267-4ce9-4381-881e-aa51ccd6da91)
-<br/><br/><br/>
+![image](https://github.com/user-attachments/assets/80361bdd-1e21-49d8-aec8-f275e35bdbf2)   ![image](https://github.com/user-attachments/assets/370d0506-b919-4482-8d38-6777442f6cd9)<br/><br/><br/>
 ## Doing the actual wiring
 At a minimum, you need to connect:
 - A+ of the RS485 bus → A+ data port of your LAN/WiFi adapter.
