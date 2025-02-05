@@ -2,12 +2,11 @@ _RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the **E
 
 Here a schematic of a typical RS485 2-wire installation:
 <br/><br/><br/>
-![stufe1_500px](https://github.com/user-attachments/assets/8b9800b1-de6e-4bd2-be4f-dddc4ad8abf2)<br/><br/>
+![image](https://github.com/user-attachments/assets/5bda38e4-8751-4966-a193-604c8d0b6667)<br/><br/>
 <br/>
 On the bus, each device can communicate by putting voltages on the A and B wires. Here we are sending '01000110' - this can be be the number _70_, or the letter 'F', or something completely different (it is the duty of the protocol to interpret what is communicated here; RS-485 just makes sure that all bus mebers are able to communicate electrically):
 <br/><br/><br/>
-![RS485signals_500px](https://github.com/user-attachments/assets/64f97cba-0724-4e14-966b-480f12f557b9)
-<br/><br/>
+![image](https://github.com/user-attachments/assets/95125278-0800-4bde-8396-20959a90e1d2)<br/><br/>
 As you can see - this is a pretty straightforward and simple setup; just 2 wires needed to connect all members of the bus. On the downside, there are no signalling lines for 'I want to speak!', so each sender has to listen carefully to the bus if there is a free sending slot available before submitting data (=aka 'listening to bus for silence'). Otherwise, data packets may collide and even mix - the reason why the higher-level protocols usually implement checksums and re-sends.
 
 Here are some more details / specs on how RS485 is implemented on Helios / Vallox ventilations:
@@ -19,5 +18,5 @@ Here are some more details / specs on how RS485 is implemented on Helios / Vallo
 <br/><br/>
 > **Summary:** A and B to be connected 1:1. Shield / terminators are not required. 2 optional lines offer +24V power supply.
 <br/><br/>
-![schema](https://github.com/user-attachments/assets/47c5daa0-8d7b-492a-b1d5-ee2267f927b0)
+![image](https://github.com/user-attachments/assets/f84c79ba-a749-4c61-91ba-0729073038c1)
 <br/><br/>
