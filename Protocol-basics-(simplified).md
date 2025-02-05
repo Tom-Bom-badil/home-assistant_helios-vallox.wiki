@@ -1,4 +1,4 @@
-To communicate with each other, computers require a protocol—a kind of "common language" that all connected devices understand and use. Well-known protocols include Modbus for communication to various devices, ot the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer relies on to communicate over the Internet.
+To communicate with each other, computers require a protocol — a "common language" that all connected devices understand and use. Well-known protocols include Modbus for communication to various devices, ot the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer relies on to communicate over the Internet.
 
 The protocol used by Helios/Vallox ventilation systems is similar to Modbus but not identical, which is why a custom integration is necessary. Its key characteristics are:
 
@@ -48,3 +48,5 @@ Each remote control polls the mainboard approximately every 5.5 seconds to refre
 This typically results in the RS485 bus being occupied at regular intervals. It also seems that broadcasts and frequent polls have priority in the programming of the ventilation. Therefore, the integration must delay sending packets if a poll occurs at the same time ('bus is not silent'), or re-send its request if the poll has already been sent, but no answer is received yet ('re-read').
 
 ![image](https://github.com/user-attachments/assets/5b621da5-95a9-4ed5-86d8-f2cbde8c164b)
+
+Further details on this are also explained in [this](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/10) FAQ entry.
