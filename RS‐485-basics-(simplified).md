@@ -2,7 +2,7 @@ _RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the **E
 
 Here a schematic of a typical RS485 2-wire installation:
 <br/><br/><br/>
-![image](https://github.com/user-attachments/assets/81e2babb-9a3c-41c2-b5ab-1872c12fc634)<br/><br/>
+![image](https://github.com/user-attachments/assets/3fd83dca-a309-4e2e-807f-28af146f2aaa)<br/><br/>
 <br/>
 On the bus, each device can communicate by putting voltages on the A and B wires. Here we are sending '01000110' - this can be be the number _70_, or the letter 'F', or something completely different (it is the duty of the protocol to interpret what is communicated here; RS-485 just makes sure that all bus mebers are able to communicate electrically):
 <br/><br/><br/>
