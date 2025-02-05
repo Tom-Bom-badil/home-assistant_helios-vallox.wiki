@@ -1,9 +1,3 @@
-
-<br/><br/>
-# Please note: Parts of this Wiki are currently still under construction!
-<br/><br/>
-
-
 ## Introduction
 
 This is a Home Assistant custom integration that enables communication with specific Helios/Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils.
