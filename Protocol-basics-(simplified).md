@@ -12,7 +12,7 @@ The protocol used by Helios/Vallox ventilation systems is similar to Modbus but 
 
 - If `data1 ≠ 00`, it is a response to a request. `data1` contains a register number/ID, `data2` holds its value.
 
-Here a typical example:
+Here a typical example (FB=Fernbedienung/Remote Control, MB=Mainboard):
 ```log
 01 21 11 00 a3 d6    FB1>MB1: remote control (21) requests from mainboard (11) the power state (a3)
 01 11 21 a3 01 df    MB1>FB1: mainboard (11) replies to remote control (21): power state (a3) is 1
