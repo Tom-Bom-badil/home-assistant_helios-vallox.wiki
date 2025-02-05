@@ -4,6 +4,9 @@
 * [What is needed?](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-is-needed)
 
 ## [How it works](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/How-it-works)
+* [General principle](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/How-it-works)
+* [RS-485 basics (simplified)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/RS%E2%80%90485-basics-(simplified))
+* [Protocol basics (simplified)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Protocol-basics-(simplified))
 
 ## [How to do the wiring](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to)
 * [Precautions](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#precauations)
@@ -16,6 +19,4 @@
 
 ## [Appendix](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
 * [Tested RS485 adaptors](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
-* [RS-485 basics (simplified)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/RS%E2%80%90485-basics-(simplified))
-* [Protocol basics (simplified)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Protocol-basics-(simplified))
 * [Project history](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Project-history)
