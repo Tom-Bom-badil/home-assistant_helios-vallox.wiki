@@ -45,7 +45,7 @@ helios_vallox_ventilation:
   !include custom_components/helios_vallox_ventilation/vent_conf.yaml
 ```
 
-### **2. Adjusting Log Levels**
+### **2. Adjusting Log Levels `in configuration.yaml`**
 
 To prevent excessive log messages, reduce the log level in **`configuration.yaml`** (if you already have log levels configured for other integrations, add this under the existing section):
 
@@ -55,13 +55,13 @@ logger:
     custom_components.helios_vallox_ventilation: warning
 ```
 
-**Supported log levels:**
+**Hint - Supported log levels are:**
 
 - **debug** - Generates **a lot** of log entries, detailing every action the integration performs.
 - **info** - Summarizes every periodic read (~1 min), including warnings and errors.
 - **warning** - Stays quiet during normal operation, logging only warnings and errors.
 
-### **3. Configuring the RS485-to-LAN/WiFi Adapter**
+### **3. Configuring the RS485-to-LAN/WiFi Adapter in secrets.yaml**
 
 Specify the IP and port of your RS485 adapter in **`secrets.yaml`** (located in the HA root). Adjust the values to match your setup:
 
