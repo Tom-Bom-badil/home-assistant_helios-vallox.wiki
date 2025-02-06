@@ -2,7 +2,7 @@
 
 Before that, Marcel Tiews, a fellow forum member, had created that [standalone Python script](https://github.com/mtiews/smarthomepy-helios), which provided a solid and robust framework for working with Helios ventilation systems. (I still have no clue where Marcel got all the necessary information from, but am still thankful for that). However, in the beginning, only a few registers could be read or written.<br/><br/>
 
-Then, a single document popped up on the Internet. In Finnish (yikes!). For a Vallox ventilation system (who is Vallox?). But the hex protocol was looking very familiar. A friend from Finland, along with the early versions of Google Translate, helped me translate it (for me, it was more 'decoding' than 'translating'). This significantly increased the number of known variables and improved our understanding of the protocol as a whole.<br/><br/>
+Then, a single pdf document popped up on the Internet while Googling. In Finnish (_Yikes!_). For a Vallox ventilation system (_Who the h*ck is Vallox?_). But the hex protocol was looking extremely familiar. A friend from Finland, along with the early versions of Google Translate, helped me translate it (for me, it was more 'decoding' than 'translating'; my respect to all people in Finland who have to speak this 'language'). However, this significantly increased the number of known variables and improved our understanding of the protocol as a whole.<br/><br/>
 
 After successfully implementing additional variables and wrapping the standalone script into a fully functional smarthome.py plugin, a new challenge arose: maintaining and synchronizing the parallel home automation instance on the Raspberry Pi with the main installation became increasingly cumbersome.<br/><br/>
 
