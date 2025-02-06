@@ -7,7 +7,6 @@ There are two ways to install the integration:
 
 The configuration steps after installation are the same for both methods.
 
----
 
 ## **Installation via HACS**
 
@@ -20,7 +19,6 @@ The configuration steps after installation are the same for both methods.
 
 **Hint:** _Do NOT restart Home Assistant yet, even if HA tells you so - we will do this after the configuration._
 
----
 
 ## **Manual Installation**
 
@@ -33,7 +31,6 @@ The configuration steps after installation are the same for both methods.
    **`<HA-Root>/custom-components/helios-vallox-ventilation`**
 6. Copy all files from **`custom-components/helios-vallox-ventilation`** from the ZIP into this new directory.
 
----
 
 ## **Configuration**
 
@@ -75,7 +72,6 @@ helios_vallox_port: 8234
 
 Once this is done, **restart Home Assistant**. After the restart, the integration should be fully functional.
 
----
 
 ## **Final Check**
 
