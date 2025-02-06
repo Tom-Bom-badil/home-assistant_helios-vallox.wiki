@@ -18,7 +18,7 @@ The configuration steps after installation are the same for both methods.
    - **Type**: _Integration_
 4. Click **Add**, then open the three-dot menu again and install the integration by downloading it.
 
-**Hint:** _Do NOT restart Home Assistant yet—we will do this after the configuration._
+**Hint:** _Do NOT restart Home Assistant yet, even if HA tells you so - we will do this after the configuration._
 
 ---
 
