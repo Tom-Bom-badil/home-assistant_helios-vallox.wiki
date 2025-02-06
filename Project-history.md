@@ -1,6 +1,6 @@
 ## The early days
 
-<br/>This journey began in late 2013 / early 2014 on a Raspberry Pi Model B, which was connected to my Helios EC 300 Pro using a USB RS485 converter. The Raspberry Pi ran a parallel instance of my home automation system called `smarthome.py`, dedicated solely to the ventilation. It read out data from the ventilation unit using an external Python script.<br/><br/>
+This journey began in late 2013 / early 2014 on a Raspberry Pi Model B, which was connected to my Helios EC 300 Pro using a USB RS485 converter. The Raspberry Pi ran a parallel instance of my home automation system called `smarthome.py`, dedicated solely to the ventilation. It read out data from the ventilation unit using an external Python script.<br/><br/>
 
 Before that, Marcel Tiews, a fellow forum member, had created that [standalone Python script](https://github.com/mtiews/smarthomepy-helios), which provided a solid and robust framework for working with Helios ventilation systems. (I still have no clue where Marcel got all the necessary information from, but am still thankful for that). However, in the beginning, only a few registers could be read or written.<br/><br/>
 
