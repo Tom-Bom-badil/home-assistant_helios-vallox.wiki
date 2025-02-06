@@ -8,7 +8,7 @@ Then, a single pdf document popped up on the Internet while Googling. In Finnish
 
 ## The improvements
 
-After successfully implementing additional variables and wrapping the standalone script into a fully functional smarthome.py plugin, a new challenge arose: maintaining and synchronizing the parallel home automation instance on the Raspberry Pi with the main installation became increasingly cumbersome.<br/><br/>
+After successfully implementing additional variables and wrapping the standalone script into a fully functional smarthome.py plugin, a new challenge arose: maintaining and synchronizing the parallel home automation on the Raspi instance with the main installation became increasingly cumbersome.<br/><br/>
 
 At some point, I became aware of the `socat` command, which can tunnel a serial connetion through a network. In 2016, I implemented a new approach: the USB-to-serial direct connection on the Raspberry Pi was replaced with a LAN-to-serial setup. This allowed tunneling a socat virtual serial port from the main home automation system directly to the ventilation unit - without a Raspi / USB connection. For the next eight years, this system ran 24/7 without any modifications.<br/><br/>
 
