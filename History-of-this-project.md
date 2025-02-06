@@ -16,6 +16,6 @@ Soon, other home automation platforms like FHEM, openHAB, and many others adopte
 
 ## The latest developments
 
-With my migration from `SmartHomeNG` (the successor to smarthome.py) to `Home Assistant` in 2024, a new challenge emerged: it was easy to run a Python script, but integrating socat into HAOS proved to be quite difficult. As a result, the script was modified to replace serial communication with direct socket-based communication, making socat obsolete.<br/><br/>
+With my migration from `SmartHomeNG` (the successor to smarthome.py) to `Home Assistant` in 2024, a new challenge emerged: it was easy to read the output of a Python script in HA, but integrating socat into HAOS proved to be quite difficult. It is possible, but only through some not-so-nice hacks (nothing a standard end-user would like to do). As a result, the former plugin was adjusted to replace serial communication with direct socket-based communication, making socat obsolete. Also, it was integrated into the HA general framework, si it is now running as part of HA.<br/><br/>
 
 And here we are - a fully featured Home Assistant integration using sockets!
