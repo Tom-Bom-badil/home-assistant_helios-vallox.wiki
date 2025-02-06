@@ -31,7 +31,7 @@ The configuration steps after installation are the same for both methods.
 4. Open **Home Assistant**, either via SMB/Samba or in an editor of your choice (e.g., **VS Code Server**).
 5. Create the following directory in your HA root:
    **`<HA-Root>/custom-components/helios-vallox-ventilation`**
-6. Copy all files from **`custom-components/helios-vallox-ventilation`** (from the extracted ZIP) into this new directory.
+6. Copy all files from **`custom-components/helios-vallox-ventilation`** from the ZIP into this new directory.
 
 ---
 
