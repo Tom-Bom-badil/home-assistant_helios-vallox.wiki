@@ -2,8 +2,8 @@
 
 There are two ways to install the integration:
 
-1. **Using HACS** – Install it as a custom/user-defined repository.
-2. **Manual Installation** – Copy the files manually.
+1. **Using HACS** - Install it as a custom/user-defined repository.
+2. **Manual Installation** - Copy all files manually.
 
 The configuration steps after installation are the same for both methods.
 
@@ -60,9 +60,9 @@ logger:
 
 **Supported log levels:**
 
-- **debug** – Generates **a lot** of log entries, detailing every action the integration performs.
-- **info** – Summarizes every periodic read (~1 min), including warnings and errors.
-- **warning** – Stays quiet during normal operation, logging only warnings and errors.
+- **debug** - Generates **a lot** of log entries, detailing every action the integration performs.
+- **info** - Summarizes every periodic read (~1 min), including warnings and errors.
+- **warning** - Stays quiet during normal operation, logging only warnings and errors.
 
 ### **3. Configuring the RS485-to-LAN/WiFi Adapter**
 
