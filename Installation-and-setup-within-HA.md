@@ -1,1 +1,88 @@
-(soon to come)
+## **Installation Methods**
+
+There are two ways to install the integration:
+
+1. **Using HACS** – Install it as a custom/user-defined repository.
+2. **Manual Installation** – Copy the files manually.
+
+The configuration steps after installation are the same for both methods.
+
+---
+
+## **Installation via HACS**
+
+1. Open **HACS** and click the three-dot menu in the top-right corner.
+2. Select **`Custom repositories`**.
+3. Fill in the following fields:
+   - **Repository**: _[https://github.com/Tom-Bom-badil/home-assistant_helios-vallox](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox)_  
+   - **Type**: _Integration_
+4. Click **Add**, then open the three-dot menu again and install the integration by downloading it.
+
+**Hint:** _Do NOT restart Home Assistant yet—we will do this after the configuration._
+
+---
+
+## **Manual Installation**
+
+1. Open the repository on [GitHub](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
+2. Download the repository as a ZIP file and extract it.
+3. Navigate to the folder:
+   **`custom-components/helios-vallox-ventilation`**
+4. Open **Home Assistant**, either via SMB/Samba or in an editor of your choice (e.g., **VS Code Server**).
+5. Create the following directory in your HA root:
+   **`<HA-Root>/custom-components/helios-vallox-ventilation`**
+6. Copy all files from **`custom-components/helios-vallox-ventilation`** (from the extracted ZIP) into this new directory.
+
+---
+
+## **Configuration**
+
+### **1. Adding the Integration to `configuration.yaml`**
+
+The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary.
+
+To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
+
+```yaml
+helios_vallox_ventilation:
+  !include custom_components/helios_vallox_ventilation/vent_conf.yaml
+```
+
+### **2. Adjusting Log Levels**
+
+To prevent excessive log messages, reduce the log level in **`configuration.yaml`** (if you already have log levels configured for other integrations, add this under the existing section):
+
+```yaml
+logger:
+  logs:
+    custom_components.helios_vallox_ventilation: warning
+```
+
+**Supported log levels:**
+
+- **debug** – Generates **a lot** of log entries, detailing every action the integration performs.
+- **info** – Summarizes every periodic read (~1 min), including warnings and errors.
+- **warning** – Stays quiet during normal operation, logging only warnings and errors.
+
+### **3. Configuring the RS485-to-LAN/WiFi Adapter**
+
+Specify the IP and port of your RS485 adapter in **`secrets.yaml`** (located in the HA root). Adjust the values to match your setup:
+
+```yaml
+helios_vallox_ip:   192.168.178.38
+helios_vallox_port: 8234
+```
+
+Once this is done, **restart Home Assistant**. After the restart, the integration should be fully functional.
+
+---
+
+## **Final Check**
+
+To verify that the integration is working correctly:
+
+1. Go to **Developer Tools** in Home Assistant.
+2. Navigate to **Entities**.
+3. Use the search filter and enter **`ventilation`**.
+
+You should now see all entities managed by the integration. **Enjoy!** 
