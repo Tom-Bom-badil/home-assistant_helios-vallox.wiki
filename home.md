@@ -23,7 +23,7 @@ Over the years, users have installed the plugin on various models from both manu
 
 The integration implements bi-directional communication for reading and writing registers and coils. Additional registers can be added without programming - simply include them in the configuration files (e.g., for individual CO<sub>2</sub> and humidity sensor setups).
 
-A writing service with register and data validation ensures safe control of your ventilation using standard HA automations. Want to have boost ventilation every night at 3 a.m. for 30 minutes? Just click it together in the HA automations screen.
+A writing service with register and data validation ensures safe control of your ventilation using standard HA automations. Want to have fresh air in your house every night at 3 a.m. for 30 minutes? Just click a boost ventilation together in the HA automations screen (see examples on the [Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)).
 
 A list of tested RS485-LAN/WiFi adapters allows you to plug everything together without soldering tiny add-on boards or step-down converters - no need for own experiments.
 
