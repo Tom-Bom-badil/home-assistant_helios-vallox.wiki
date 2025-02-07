@@ -8,7 +8,7 @@ A list of all registers can always be found in the [vent_conf.yaml](https://gith
 
 ## Manually triggered actions
 
-You can call the write service at any time from `Developer Tools → Services`. Simply specify the variable you want to write and its new value (for the variable name, omit the leading `sensor.ventilation_` of the full HA sensor name and specify only its actual name as per `vent_conf.yaml`):
+You can call the write service at any time from `Developer Tools → Services`. Simply specify the variable you want to write and its new value (for the variable name, omit the leading `sensor.ventilation_` of the full HA entity name and specify only its actual name as per `vent_conf.yaml`):
 
 ```yaml
 action: helios_vallox_ventilation.write_value
