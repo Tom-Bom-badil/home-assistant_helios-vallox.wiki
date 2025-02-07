@@ -1,6 +1,6 @@
 ## Introduction
 
-This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils. It is based on my old [SmartHomeNG Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use 24/7 since 2014 in my previous home automation system with a Helios EC 300 Pro.
+This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. It is based on my old [SmartHomeNG Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use 24/7 since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
 ![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
 
@@ -20,6 +20,8 @@ Over the years, users have installed the plugin on various models of both makers
 
 <sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
 <sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
+
+The integration implements bi-directional communication for reading and writing registers and coils. It can be amended with further registers without programming - just add them to the cofiguration files (e.g. for individual CO<sub>2</sub> and humidity sensor setups). A writing service with register and data validation makes sure that you can safely control your ventilation by using regular HA automations. And a list of tested RS485-LAN/Wifi adaptors makes sure you don't have to experiment your self, and that you can plug everything together without soldering tiny add-on boards and step-down converters.
 
 ## What data can I get?
 
