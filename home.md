@@ -1,12 +1,12 @@
 ## Introduction
 
-This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils. It is based on the [SmartHomeNG-Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use since 2014 in my previous home automation system with a Helios EC 300 Pro.
+This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils. It is based on my old [SmartHomeNG Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use 24/7 since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
 ![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
 
-Over the years, users have used the plugin on various models o both manufacturers. Also, documentation shows there are more models using the same proprietary protocol:
+Over the years, users have installed the plugin on various models of both makers. Also, documentation indicates that there are more models using the same proprietary protocol:
 
-| **Active installation**         | **_Should_ work**              |
+| **Active installations**         | **_Should_ work**              |
 |---------------------------------|--------------------------------|
 | Helios EC 200 Pro R/L           | Vallox 096 SE                  |
 | Helios EC 300 Pro R/L           | Vallox 110 SE                  |
@@ -18,8 +18,8 @@ Over the years, users have used the plugin on various models o both manufacturer
 | Vallo Plus 510 SE               |                                |
 | Vallox 130D **                  |                                |
 
-(*) both both versions with and without front heating module<br/>
-(**) 130D with adjustments in `const.py`, as some of the registers have different addresses
+<sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
+<sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
 
 ## What data can I get?
 
