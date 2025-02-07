@@ -31,33 +31,23 @@ A list of tested RS485-LAN/WiFi adapters allows you to plug everything together 
 
 By default, the integration polls the device approximately every minute and reads around 30 registers and coils (r/w indicates writable items, r/o read-only items):
 
-**Fans:**
-- (r/w) fanspeed<br/>_The currently set fan speed (1..8)._
-- (r/w) initial_fanspeed<br/>_Fan speed after powering on (1..8)._
-- (r/w) max_fanspeed<br/>_Maximum settable fan speed (1..8)._
-- (r/w) output-/input_fan_percent<br/>_Reduction of each fan (if any)._
-- (r/w) output-/input_fan_off<br/>_Off-switch for both fans (e.g. for defrost or fireplace boost)._
+| **Status** | **Settings** |
+|:----------|:-----------|
+| (r/o) **remote control LEDs 1..4**<br> _Power, CO<sub>2</sub> warning, humidity warning, winter mode_ | (r/w) **On/off switch**<br> _Power off or on_ |
+| (r/o) **remote control indicators**<br> _Clean filter, heating active, system fault, service required_ | (r/w) **Boost mode**<br> _Fireplace or normal boost_ |
+| (r/o) **boost status**<br> _Boost on/off, and remaining minutes if on_ | (r/w) **Defrost start / hysteresis**<br> _Automatic (de-)activation at x °C_ |
+| (r/o) **system faults**<br> _Any errors or faults detected_ | (r/w) **Pre-/post heating**<br> _Automatic activation at x °C_ |
+| (r/o) **heating status**<br> _Pre/post heating active or not_ | (r/w) **Service interval**<br> _Reminder after x months_ |
+| (r/w) **service time remaining**<br> _Service due in x months_ | (r/w) **Summer / winter mode**<br> _Controls use of bypass_ |
+| <br/> |  |
+| **Fans** | **Temperatures** |
+| (r/w) **fanspeed**<br> _The currently set fan speed (1..8)._ | (r/o) **outside_temp, inlet_temp, outlet_temp, exhaust_temp**<br> _The NTC5K temperature sensor measurements in °C._ |
+| (r/w) **initial_fanspeed**<br> _Fan speed after powering on (1..8)._ | |
+| (r/w) **max_fanspeed**<br> _Maximum settable fan speed (1..8)._ | |
+| (r/w) **output-/input_fan_percent**<br> _Reduction of each fan (if any)._ | |
+| (r/w) **output-/input_fan_off**<br> _Off-switch for both fans (e.g. for defrost or fireplace boost)._ | |
 
-**Temperatures:**
-- (r/o) outside_temp, inlet_temp, outlet_temp, exhaust_temp<br/>_The NTC5K temperature sensor measurements in °C._
-
-**Status:**
-- (r/o) remote control LEDs 1..4<br/>_Power, CO<sub>2</sub> warning, humidity warning, winter mode_
-- (r/o) remote control indicators<br/>_Clean filter, heating active, system fault, service required_
-- (r/o) boost status<br/>_Boost on/off, and remaining minutes if on_
-- (r/o) system faults<br/>_Any errors or faults detected_
-- (r/o) heating status<br/>_pre/post heating active or not_
-- (r/w) service time remaing<br/>_service due in x months_
-
-**Settings:**
-- (r/w) On/off switch<br/>_Power off or on_
-- (r/w) Boost mode<br/>_Fireplace or normal bost_
-- (r/w) Defrost start / hysteresis<br/>_Automatic (de-)activation at x °C_
-- (r/w) Pre-/post heating<br/>_Automatic activation at x °C_
-- (r/w) Service interval<br/>_Reminder after x months_
-- (r/w) Summer / winter mode<br/>_Controls use of bypass_
-
-Additional variables can be added by modifying both `const.py` and `vent_conf.yaml` without the need for reprogramming or changing the integration’s code.
+Additional variables can be added by amending both `const.py` and `vent_conf.yaml`.
 
 ## What is needed?
 
