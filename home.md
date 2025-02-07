@@ -2,27 +2,22 @@
 
 This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils. It is based on the [SmartHomeNG-Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
-Over the years, users have used the plugin with the following models:
+Over the years, users have used the plugin on various models o both manufacturers. Also, documentation shows there are more models using the same proprietary protocol:
 
-- Helios EC 200 Pro R/L
-- Helios EC 300 Pro R/L
-- Helios EC 500 Pro R/L
-- Vallox 090 SE
-- Vallox 910 SE
-- Vallox Digit SE
-- Vallo Plus 350 SE
-- Vallo Plus 510 SE
-- Vallox 130D (not all registers reported working as some have different addresses, see old wiki)
+| **Active installation**         | **_Should_ work**              |
+|---------------------------------|--------------------------------|
+| Helios EC 200 Pro R/L           | Vallox 096 SE                  |
+| Helios EC 300 Pro R/L           | Vallox 110 SE                  |
+| Helios EC 500 Pro R/L           | Vallox 121 SE *                |
+| Vallox 090 SE                   | Vallox 150 SE                  |
+| Vallox 910 SE                   | Vallox 270 SE                  |
+| Vallox Digit SE                 | Vallox Digit SE 2              |
+| Vallo Plus 350 SE               | Vallo Plus 500 SE              |
+| Vallo Plus 510 SE               |                                |
+| Vallox 130D **                  |                                |
 
-Documentation shows that the following models use the same proprietary protocol, therefore they should also work:
-
-- Vallox 096 SE
-- Vallox 110 SE
-- Vallox 121 SE (both versions with and without front heating module)
-- Vallox 150 SE
-- Vallox 270 SE
-- Vallox Digit SE 2
-- Vallox ValloPlus SE 500
+(*) both both versions with and without front heating module<br/>
+(**) 130D with adjustments in `const.py`, as some of the registers have different addresses
 
 This screenshot demonstrates how the data provided by this integration can be visualized in Home Assistant:
 
