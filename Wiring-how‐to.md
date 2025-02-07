@@ -34,6 +34,6 @@ At a minimum, you need to connect:
 Optional Connections:
 - M (Ground/GND) → Can optionally be connected to the shield or a separate wire.
 - +24V power supply for remotes → Can be used if your LAN/WiFi adapter supports it (either directly or via a DC/DC step-down converter). In this case, no external power supply is needed.
-- -GND (Second line of the 24V power supply) → Usually connects to "GND" or "-" on the power input.
+- -GND (Second line of the 24V power supply) → Usually connects to "GND" or "-" on the adaptor's power input.
 
 I have successfully run an adapter 100% stable for over 10 years using just two spare 20 cm, 1.5 mm² NYM wires, without shielding, termination, or any additional connections. So, the last three connections are truly optional.
