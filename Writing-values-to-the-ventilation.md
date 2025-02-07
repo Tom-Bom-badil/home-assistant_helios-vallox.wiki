@@ -41,7 +41,7 @@ A typical automated action would look as follows - this example sets the fan spe
 
 Here a more advanced configuration, where the day of the week is also considered (this can also be set via  `Settings → Automations`):
 
-```
+```yaml
 - id: '1735476089677'
   alias: 09:00 switch to basic ventilation (level 1, weekdays only)
   description: 09:00 switch to basic ventilation (level 1, weekdays only)
