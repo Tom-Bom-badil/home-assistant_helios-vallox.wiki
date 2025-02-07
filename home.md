@@ -1,8 +1,8 @@
 ## Introduction
 
-This is a Home Assistant custom integration that enables communication with specific Helios/Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils.
+This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. The integration implements bi-directional communication for reading and writing system registers and coils. It is based on the [SmartHomeNG-Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
-It is based on the [SmartHomeNG-Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in use since 2014 in my previous home automation setup with a Helios EC 300 Pro. Over the years, users have used the plugin with the following models:
+Over the years, users have used the plugin with the following models:
 
 - Helios EC 200 Pro R/L
 - Helios EC 300 Pro R/L
@@ -14,7 +14,7 @@ It is based on the [SmartHomeNG-Helios plugin](https://github.com/Tom-Bom-badil/
 - Vallo Plus 510 SE
 - Vallox 130D (not all registers reported working as some have different addresses, see old wiki)
 
-Documentations show that the following models also use the proprietary Helios/Vallox protocol, therefore they should also work::
+Documentation shows that the following models use the same proprietary protocol, therefore they should also work:
 
 - Vallox 096 SE
 - Vallox 110 SE
