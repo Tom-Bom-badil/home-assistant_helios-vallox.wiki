@@ -1,0 +1,1 @@
+**Disclaimer**: Any information on this wiki is informal advice only. It is not supported nor endorsed by Helios nor by Vallox. There is no warranty expressed or implied: you take sole responsibility for everything you do with your ventilation device.
