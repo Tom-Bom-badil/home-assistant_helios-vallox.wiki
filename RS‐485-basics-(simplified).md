@@ -2,11 +2,11 @@ _RS-485_ (also called TIA-/EIA-485) is an industry standard that defines the **E
 
 Here a schematic of a typical RS485 2-wire installation:
 <br/><br/><br/>
-![1](https://github.com/user-attachments/assets/7c3f97a2-9906-4803-951a-3dbd5481384d)<br/><br/>
+![stufe1_500px_1](https://github.com/user-attachments/assets/e0f11b85-1e86-4667-bd89-b51251dcd4dd)<br/><br/>
 <br/>
 On the bus, each device can communicate by putting voltages on the A and B wires. Here we are sending '01000110' - this can be be the number _70_, or the letter 'F', or something completely different (it is the duty of the protocol to interpret what is communicated here; RS-485 just makes sure that all bus mebers are able to communicate electrically):
 <br/><br/><br/>
-![2](https://github.com/user-attachments/assets/5430842f-2fb9-4a41-a470-70d0a5c303d1)<br/><br/>
+![Unbenannt-2](https://github.com/user-attachments/assets/8a5e70c5-a468-4ef3-a2b5-2ed1bbb59557)<br/><br/>
 As you can see - this is a pretty straightforward and simple setup; just 2 wires needed to connect all members of the bus. On the downside, there are no signalling lines for 'I want to speak!', so each sender has to listen carefully to the bus if there is a free sending slot available before submitting data (=aka 'listening to bus for silence'). Otherwise, data packets may collide and even mix - the reason why the higher-level protocols usually implement checksums and re-sends.
 
 Here are some more details / specs on how RS485 is implemented on Helios / Vallox ventilations:
