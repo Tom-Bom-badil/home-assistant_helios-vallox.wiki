@@ -2,7 +2,10 @@ Over the years, I have tested various LAN adapters. Below is a list of those tha
 
 ## USR TCP232-304
 
-[(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)
+[![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No-red.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Native_RS485_voltage-Yes-green.svg)](https://shields.io/)
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)</sup>
 
 This was my very first converter, and it operated reliably 24/7 from 2016 to 2024. To the best of my knowledge, it is no longer available for purchase. However, the manufacturer’s website lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT an RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
 
@@ -20,7 +23,10 @@ Most important options are the IP settings, the communication settings (9600 8N1
 
 ## Waveshare RS485 TO ETH
 
-[(->Manufacturer link)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))
+[![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Native_RS485_voltage-Yes-green.svg)](https://shields.io/)
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](https://www.waveshare.com/wiki/RS485_TO_POE_ETH_(B))</sup>
 
 The Waveshare RS485 TO POE ETH (B) was the first converter I connected directly to the 24V power supply of the ventilation system, eliminating the need for an additional power supply. It is also PoE-capable, offering great flexibility for power options. This module is designed for top-hat rail mounting, providing a cleaner and more secure installation compared to "free-floating" (=non-mounted) converters.
 
@@ -34,7 +40,10 @@ This converter has all configuration options on a single page:
 
 ## USR "Lipstick"
 
-[(->Manufacturer link)](https://www.pusr.com/products/Lipstick-Size-Serial-Device-Server.html)
+[![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Native_RS485_voltage-Yes-green.svg)](https://shields.io/)
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](https://www.pusr.com/products/Lipstick-Size-Serial-Device-Server.html)</sup>
 
 This is the converter I am currently using.
 
@@ -56,6 +65,10 @@ The configuration is similar to the other USR model that I have in use since man
 ![image](https://github.com/user-attachments/assets/b42c5b11-1cd9-4908-b386-75dde946d90f)
 
 ## ESP-based converters
+
+[![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No-red.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Native_RS485_voltage-No-red.svg)](https://shields.io/)
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
 
