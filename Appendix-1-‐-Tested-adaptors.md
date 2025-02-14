@@ -67,7 +67,7 @@ The configuration is similar to the other USR model that I have in use since man
 ## ESP-based converters
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No-red.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No_(needs_conversion_board)-red.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Native_RS485-No_(needs_conversion_board)-red.svg)](https://shields.io/)
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
