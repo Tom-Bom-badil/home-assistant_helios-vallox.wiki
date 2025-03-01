@@ -52,7 +52,7 @@ To prevent excessive log messages, reduce the log level in **`configuration.yaml
 ```yaml
 logger:
   logs:
-    custom_components.helios_vallox_ventilation: warning
+    helios_vallox: error
 ```
 
 **Hint - Supported log levels are:**
@@ -60,6 +60,7 @@ logger:
 - **debug** - Generates **a lot** of log entries, detailing every action the integration performs.
 - **info** - Summarizes every periodic read (~1 min), including warnings and errors.
 - **warning** - Stays quiet during normal operation, logging only warnings and errors.
+- **error** - Remains calm unless something goes wrong (preferred mode for long-term operation).
 
 ### **3. Configuring the RS485-to-LAN/WiFi Adapter in secrets.yaml**
 
