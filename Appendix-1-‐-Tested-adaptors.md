@@ -77,7 +77,8 @@ Unfortunately, none of them worked reliably enough for me, and all had only a li
 For testing, I used an ESP Nano C3 powered by the 24V supply of the ventilation system. Important: While most ESP GPIO pins are reportedly 5V tolerant, the standard operating voltage is 3.3V. Therefore, you should NOT connect the ESP directly to the RS485 bus, nor to bus power. Instead, use:
 
 - A step-down converter for 24V → 5V to power the ESP.
-- A converter RS485 → TTL (=3V3) for the A+B signal lines. This converter can be powered via the ESP's 3V3 output.
+- A converter RS485 → TTL (=3V3) for the A+B signal lines.<br/>
+  _Side note: To limit number of boards used, it is suggested to power this converter via the ESP's 3V3 output._
 
 Alternatively, you can of course use an external 5V power supply, as I did in this working test setup:
 
