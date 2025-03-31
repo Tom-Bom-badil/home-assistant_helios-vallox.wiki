@@ -19,4 +19,5 @@
 
 ## [Appendix](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
 * [Tested RS485 adaptors](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
+* [Useful information](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Useful-information)
 * [Project history](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/History-of-this-project)
