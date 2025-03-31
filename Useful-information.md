@@ -10,3 +10,8 @@ _examples:_<br/>
 https://img.ebmpapst.com/products/manuals/R3G146AD2314-BA-GER.pdf --> for R3G146-AD23-14
 https://img.ebmpapst.com/products/manuals/R1G250AQ2152-BA-GER.pdf --> for R1G250-AQ21-52
 - don't forget to save your local copy
+## Ball bearing type for EC300Pro (and some other models), including Amazon link
+[SKF 626–2Z/C3](https://www.amazon.de/dp/B078N43N7W)<br/>(don't go for cheap Chinese steel, some of such bearings have failed again after weeks)
+## Ball bearing exchange videos
+[Link 1 - Helios](https://www.youtube.com/watch?v=1rpLlBP_bMc)<br/>[Link 2 - Vallox](https://www.youtube.com/watch?v=nfEZXY9ywcs)<br/>
+Basically, it doesn't matter which Heinemann-made device you own (Helios Pro or Vallox SE) - the work flow of ball bearing exchange remains the same.
