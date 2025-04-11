@@ -20,4 +20,4 @@ Aging temperature sensors can lead to wrong temperature readings, so sometimes t
 
 The 4 sensors are connected to the main board, which is located at the back of the main ventilation unit behind a plate. The connectors are standard 2-pin connectors. 
 
-Sensor type is NTC5K (Negative Temperature Coefficient Thermistor, 5kOhms at 25°C/77°F). For my Helios EC300Pro, I ordered [this set](https://www.amazon.de/dp/B07M7X52F9) which already has the right connectors (no soldering - just remove the old sensors and connect the new ones). If the cables are too short for your unit (a Vallox user told me so), you can order simple 2-pin extension cables with a plug at the one end and a socket at the other.
+Sensor type is NTC5K (Negative Temperature Coefficient Thermistor, 5kOhms at 25°C/77°F). For my Helios EC300Pro, I ordered [this set](https://www.amazon.de/dp/B07M7X52F9) which already has the right connectors (no soldering - just remove the old sensors and connect the new ones). If the cables are too short for your unit (a Vallox user told me so), you can order simple 2-pin extension cables with a plug at the one and a socket at the other end.
