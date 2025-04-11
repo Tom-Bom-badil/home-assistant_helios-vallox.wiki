@@ -15,3 +15,9 @@ https://img.ebmpapst.com/products/manuals/R1G250AQ2152-BA-GER.pdf --> for R1G250
 ## Ball bearing exchange on ventilators - videos
 [Link 1 - Helios](https://www.youtube.com/watch?v=1rpLlBP_bMc)<br/>[Link 2 - Vallox](https://www.youtube.com/watch?v=nfEZXY9ywcs)<br/>
 Basically, it doesn't matter which Heinemann-made device you own (Helios Pro or Vallox SE) - the work flow of ball bearing exchange remains the same.
+## Temperature sensor replacement
+Aging temperature sensors can lead to wrong temperature readings, so sometimes there is a need for replacement.
+
+The 4 sensors are connected to the main board, which is located at the back of the main ventilation unit behind a plate. The connectors are standard 2-pin connectors. 
+
+Sensor type is NTC5K (Negative Temperature Coefficient Thermistor, 5kOhms at 25°C/77°F). For my Helios EC300Pro, I ordered [this set](https://www.amazon.de/dp/B07M7X52F9). If the cables are too short for your unit (a Vallox user told me so), you can order simple 2-pin extension cables with a plug at the one end and a socket at the other.
