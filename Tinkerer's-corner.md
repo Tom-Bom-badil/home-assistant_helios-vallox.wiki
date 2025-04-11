@@ -13,7 +13,7 @@ https://img.ebmpapst.com/products/manuals/R1G250AQ2152-BA-GER.pdf --> for R1G250
 ## Ball bearing type for EC300Pro (and some other models), including Amazon link
 [SKF 626–2Z/C3](https://www.amazon.de/dp/B078N43N7W) (don't go for cheap Chinese steel, some of such bearings have reportedly failed again after weeks)
 ## Ball bearing exchange on ventilators - videos
-[Link 1 - Helios](https://www.youtube.com/watch?v=1rpLlBP_bMc)<br/>[Link 2 - Vallox](https://www.youtube.com/watch?v=nfEZXY9ywcs)<br/>
+[Link 1 - Helios](https://www.youtube.com/watch?v=1rpLlBP_bMc)&nbsp;&nbsp;&nbsp;[Link 2 - Vallox](https://www.youtube.com/watch?v=nfEZXY9ywcs)<br/>
 Basically, it doesn't matter which Heinemann-made device you own (Helios Pro or Vallox SE) - the work flow of ball bearing exchange remains the same.
 ## Temperature sensor replacement
 Aging temperature sensors can lead to wrong temperature readings, so sometimes there is a need for replacement.
