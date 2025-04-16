@@ -97,15 +97,15 @@ These are parameters for the calculations that are used in various dashboard car
 - **helios_vallox_house_area**: 142       -----> The area of your house (airflow / ventilation relevant area only; e.g. 142m²).
 - **helios_vallox_house_volume**: 384     -----> The volume of your house (airflow / ventilation relevant volume only; e.g. 142m² x 2.5m room height = 384m³).
 - **helios_vallox_isolation_factor**: 0.3 -----> A conversion factor; 0.3 for a well isolated house, else 0.4.
-- **helios_vallox_airflow_per_mode**: '0,105,165,195,240,270,305,335,360' -----> The airflow for all fanspeeds 0 (=off) and 1-8. If you don't have the calculations from the building phase of your house, use the graphs from your user manual. ![image](https://github.com/user-attachments/assets/064203f2-ad8e-41f4-a71b-7e3c04ffe9a5)
-- **helios_vallox_max_airflow**: 360      -----> The maximum airflow / throughput of your ventilation unit (usually last value from airflow_per_mode).
-- **helios_vallox_power_per_mode**: '0,20,36,50,72,92,130,160,194'        -----> The electrical power consumption for all fanspeeds 0 (=off) and 1-8. You can get them again from the graphs in your user manual. ![image](https://github.com/user-attachments/assets/39bc3a9e-be6d-489c-9d01-9b6fb789ff46)
-- **helios_vallox_max_power**: 194        -----> The maximum power consumption of your ventilation unit (usually last value from power_per_mode).
-- **helios_vallox_heating_power**: 1000   -----> The electrical power of your built-in pre/post heating device (if any).
+- **helios_vallox_airflow_per_mode**: '0,105,165,195,240,270,305,335,360' -----> The airflow for fanspeeds 0 (=off) and 1-8 in m³/h. If you don't have the calculations from the building phase of your house, use the graphs from your user manual. ![image](https://github.com/user-attachments/assets/064203f2-ad8e-41f4-a71b-7e3c04ffe9a5)
+- **helios_vallox_max_airflow**: 360      -----> The maximum airflow / throughput of your ventilation unit in m³/h (usually last value from airflow_per_mode).
+- **helios_vallox_power_per_mode**: '0,20,36,50,72,92,130,160,194'        -----> The electrical power consumption for fanspeeds 0 (=off) and 1-8 in W. You can get them again from the graphs in your user manual. ![image](https://github.com/user-attachments/assets/39bc3a9e-be6d-489c-9d01-9b6fb789ff46)
+- **helios_vallox_max_power**: 194        -----> The maximum power consumption of your ventilation unit in W (usually last value from power_per_mode).
+- **helios_vallox_heating_power**: 1000   -----> The electrical power of your built-in pre/post heating device in W (if any).
 
-Once you have set at least the mandatory options, **restart Home Assistant**. After the restart, the integration should be fully functional.
+Once you have set at least the mandatory options, yo can **restart Home Assistant**. After the restart, the integration should be fully functional.
 
-The optional parameters can be changed / adjusted at any time again. There is no need to restart HA after those changes; just reloading the YAML from developer tools is sufficient.
+The optional parameters can be changed / adjusted at any later time in secrets.yaml. There is no need to restart HA after those changes; just reloading the YAML from developer tools is sufficient.
 
 ## **Final Check**
 
