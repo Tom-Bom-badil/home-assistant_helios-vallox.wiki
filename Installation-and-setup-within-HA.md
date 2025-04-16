@@ -61,7 +61,7 @@ logger:
 
 Finally an optional step: If you are planning to use the optional features that come with the integration (ready-made dashboard cards, energy monitoring, airflow gauge etc), add the following to your **`configuration.yaml`**:
 
-```
+```yaml
 homeassistant:      # watch out - in most cases, this key already exists!
   packages:
     helios_vallox:  !include custom_components/helios_vallox_ventilation/user_conf.yaml
