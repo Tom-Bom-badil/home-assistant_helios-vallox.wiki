@@ -83,14 +83,14 @@ helios_vallox_heating_power: 1000          # W
 
 Here a description of the options:
 
-### Mandatory values
+### Mandatory settings
 
 This MUST be set to get the integration up and running:
 
 - **helios_vallox_ip**     ----->     The IP address of your LAN/Wifi-RS485 adaptor.
 - **helios_vallox_port**   ----->   The port to connect to your LAN/Wifi-RS485 adaptor.
 
-### Optional values
+### Optional settings
 
 These are parameters for the calculations that are used in various dashboard cards. At the beginning, you can leave these options as they are. If you are using a different model than Helios EC300 Pro and have a different house than I have, you might want to adjust this to the individual parameters of your ventilation device at any later time. You can gather the values from the user manual of your ventilation device.
 
