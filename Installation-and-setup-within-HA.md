@@ -87,26 +87,25 @@ Here a description of the options:
 
 This MUST be set to get the integration up and running:
 
-- helios_vallox_ip: The IP address of your LAN/Wifi-RS485 adaptor.
-- helios_vallox_port: The port to connect to your LAN/Wifi-RS485 adaptor.
+- **helios_vallox_ip**     ----->     The IP address of your LAN/Wifi-RS485 adaptor.
+- **helios_vallox_port**   ----->   The port to connect to your LAN/Wifi-RS485 adaptor.
 
 ### Optional values
 
 These are parameters for the calculations that are used in various dashboard cards. At the beginning, you can leave these options as they are. If you are using a different model than Helios EC300 Pro and have a different house than I have, you might want to adjust this to the individual parameters of your ventilation device at any later time. You can gather the values from the user manual of your ventilation device.
 
-- **helios_vallox_house_area**: 142            # The area of your house (airflow / ventilation relevant area only; e.g. 142m²).
-- **helios_vallox_house_volume**: 384          # The volume of your house (airflow / ventilation relevant volume only; e.g. 142m² x 2.5m room height = 384m³).
-- **helios_vallox_isolation_factor**: 0.3      # A conversion factor - 0.3 for a well isolated houses; else 0.4.
-- **helios_vallox_airflow_per_mode**: '0,105,165,195,240,270,305,335,360'  # The airflow for all fanspeeds 0 (=off) and 1-8. If you don't have the calculations from the building phase of your house, use the graphs from your user manual.
-- **helios_vallox_max_airflow**: 360             # The maximum airflow / throughput of your ventilation unit (usually last value from airflow_per_mode).
-- **helios_vallox_power_per_mode**: '0,20,36,50,72,92,130,160,194'           # The electrical power consumption for all fanspeeds 0 (=off) and 1-8. You can get them again from the graphs in your user manual.
-- **helios_vallox_max_power**: 194               # The maximum power consumption of your ventilation unit (usually last value from power_per_mode).
-- **helios_vallox_heating_power**: 1000          # The electrical power of your built-in pre/post heating device (if any).
+- **helios_vallox_house_area**: 142       -----> The area of your house (airflow / ventilation relevant area only; e.g. 142m²).
+- **helios_vallox_house_volume**: 384     -----> The volume of your house (airflow / ventilation relevant volume only; e.g. 142m² x 2.5m room height = 384m³).
+- **helios_vallox_isolation_factor**: 0.3 -----> A conversion factor; 0.3 for a well isolated house, else 0.4.
+- **helios_vallox_airflow_per_mode**: '0,105,165,195,240,270,305,335,360' -----> The airflow for all fanspeeds 0 (=off) and 1-8. If you don't have the calculations from the building phase of your house, use the graphs from your user manual.
+- **helios_vallox_max_airflow**: 360      -----> The maximum airflow / throughput of your ventilation unit (usually last value from airflow_per_mode).
+- **helios_vallox_power_per_mode**: '0,20,36,50,72,92,130,160,194'        -----> The electrical power consumption for all fanspeeds 0 (=off) and 1-8. You can get them again from the graphs in your user manual.
+- **helios_vallox_max_power**: 194        -----> The maximum power consumption of your ventilation unit (usually last value from power_per_mode).
+- **helios_vallox_heating_power**: 1000   -----> The electrical power of your built-in pre/post heating device (if any).
 
 Once you have set at least the mandatory options, **restart Home Assistant**. After the restart, the integration should be fully functional.
 
 The optional parameters can be changed / adjusted at any time again. There is no need to restart HA after those changes; just reloading the YAML from developer tools is sufficient.
-
 
 ## **Final Check**
 
