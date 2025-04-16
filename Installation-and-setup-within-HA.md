@@ -44,10 +44,7 @@ To ensure that Home Assistant loads the integration at startup, add the followin
 helios_vallox_ventilation:
   !include custom_components/helios_vallox_ventilation/vent_conf.yaml
 ```
-
-### **2. Adjusting Log Levels `in configuration.yaml`**
-
-To prevent excessive log messages, reduce the log level in **`configuration.yaml`** (if you already have log levels configured for other integrations, add this under the existing section):
+To prevent excessive log messages, we will now reduce the log level in **`configuration.yaml`** (if you already have log levels configured for other integrations, add this under the existing section):
 
 ```yaml
 logger:
@@ -62,9 +59,17 @@ logger:
 - **warning** - Stays quiet during normal operation, logging only warnings and errors.
 - **error** - Remains calm unless something goes wrong (preferred mode for long-term operation).
 
-### **3. Configuring the RS485-to-LAN/WiFi Adapter in secrets.yaml**
+Finally an optional step: If you are planning to use the optional features that come with the integration (ready-made dashboard cards, energy monitoring, airflow gauge etc), add the following to your **`configuration.yaml`**:
 
-Specify the IP and port of your RS485 adapter in **`secrets.yaml`** (located in the HA root). Adjust the values to match your setup:
+```
+homeassistant:      # watch out - in most cases, this key already exists!
+  packages:
+    helios_vallox:  !include custom_components/helios_vallox_ventilation/user_conf.yaml
+```
+
+### **2. Configuring the RS485-to-LAN/WiFi Adapter in secrets.yaml**
+
+Copy/paste the following and specify the IP and port of your RS485 adapter in **`secrets.yaml`** (also located in the HA root). Adjust the values to match your setup:
 
 ```yaml
 # ventilation: mandatory settings
