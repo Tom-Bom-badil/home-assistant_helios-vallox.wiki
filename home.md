@@ -4,6 +4,8 @@ This is a Home Assistant integration that enables communication with specific He
 
 ![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
 
+![image](https://github.com/user-attachments/assets/62c0f5f4-c734-47dc-bd91-90157f45e3f3)
+
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
 | **Active installations**         | **_Should_ work**              |
