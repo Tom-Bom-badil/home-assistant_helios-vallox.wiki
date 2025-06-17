@@ -8,7 +8,7 @@ This is a Home Assistant integration that enables communication with specific He
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
-<table border="1" cellspacing="0" cellpadding="6" style="width:100% !important; border-collapse:collapse;">
+<table style="width:100% !important;" border="1" cellspacing="0" cellpadding="6">
   <thead>
     <tr>
       <th align="left" style="width:50%;">Active installations</th>
@@ -16,7 +16,7 @@ Over the years, users have installed the plugin on various models from both manu
     </tr>
   </thead>
   <tbody>
-    <tr><td>Helios EC 200 Pro R/L</td><td>Vallox 096 SE</td></tr>
+    <tr><td style="width:50%;">Helios EC 200 Pro R/L</td><td style="width:50%;">Vallox 096 SE</td></tr>
     <tr><td>Helios EC 300 Pro R/L</td><td>Vallox 110 SE</td></tr>
     <tr><td>Helios EC 500 Pro R/L</td><td>Vallox 121 SE *</td></tr>
     <tr><td>Vallox 090 SE</td><td>Vallox 150 SE</td></tr>
