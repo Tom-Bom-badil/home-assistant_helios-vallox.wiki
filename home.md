@@ -9,25 +9,33 @@ This is a Home Assistant integration that enables communication with specific He
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
 <table style="width:100%;">
-  <thead>
-    <tr>
-      <th style="width:50%; text-align:left;"><strong>Active installations</strong></th>
-      <th style="width:50%; text-align:left;"><em>Should</em> work</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Helios EC 200 Pro R/L</td><td>Vallox 096 SE</td></tr>
-    <tr><td>Helios EC 300 Pro R/L</td><td>Vallox 110 SE</td></tr>
-    <tr><td>Helios EC 500 Pro R/L</td><td>Vallox 121 SE *</td></tr>
-    <tr><td>Vallox 090 SE</td><td>Vallox 150 SE</td></tr>
-    <tr><td>Vallox 910 SE</td><td>Vallox 270 SE</td></tr>
-    <tr><td>Vallox Digit SE</td><td>Vallox Digit SE 2</td></tr>
-    <tr><td>Vallo Plus 350 SE</td><td>Vallo Plus 500 SE</td></tr>
-    <tr><td>Vallo Plus 510 SE</td><td></td></tr>
-    <tr><td>Vallox 130D **</td><td></td></tr>
-  </tbody>
+  <tr>
+    <td style="width:50%; vertical-align:top;">
+      <strong>Active installations</strong><br>
+      Helios EC 200 Pro R/L<br>
+      Helios EC 300 Pro R/L<br>
+      Helios EC 500 Pro R/L<br>
+      Vallox 090 SE<br>
+      Vallox 910 SE<br>
+      Vallox Digit SE<br>
+      Vallo Plus 350 SE<br>
+      Vallo Plus 510 SE<br>
+      Vallox 130D **
+    </td>
+    <td style="width:50%; vertical-align:top;">
+      <em>Should</em> work<br>
+      Vallox 096 SE<br>
+      Vallox 110 SE<br>
+      Vallox 121 SE *<br>
+      Vallox 150 SE<br>
+      Vallox 270 SE<br>
+      Vallox Digit SE 2<br>
+      Vallo Plus 500 SE<br>
+      <br>
+      <br>
+    </td>
+  </tr>
 </table>
-
 <sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
 <sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
 
