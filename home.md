@@ -8,7 +8,7 @@ This is a Home Assistant integration that enables communication with specific He
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
-| **Active installations**        | **_Should_ work_**           |
+| **Active installations**        | **_Should_ work**           |
 |--------------------------------|------------------------------|
 | Helios EC 200 Pro R/L          | Vallox 096 SE                |
 | Helios EC 300 Pro R/L          | Vallox 110 SE                |
