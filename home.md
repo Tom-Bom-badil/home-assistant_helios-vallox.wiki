@@ -8,25 +8,17 @@ This is a Home Assistant integration that enables communication with specific He
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
-<table style="width:100% !important;" border="1" cellspacing="0" cellpadding="6">
-  <thead>
-    <tr>
-      <th align="left" style="width:50%;">Active installations</th>
-      <th align="left" style="width:50%;"><em>Should</em> work</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td style="width:50%;">Helios EC 200 Pro R/L</td><td style="width:50%;">Vallox 096 SE</td></tr>
-    <tr><td>Helios EC 300 Pro R/L</td><td>Vallox 110 SE</td></tr>
-    <tr><td>Helios EC 500 Pro R/L</td><td>Vallox 121 SE *</td></tr>
-    <tr><td>Vallox 090 SE</td><td>Vallox 150 SE</td></tr>
-    <tr><td>Vallox 910 SE</td><td>Vallox 270 SE</td></tr>
-    <tr><td>Vallox Digit SE</td><td>Vallox Digit SE 2</td></tr>
-    <tr><td>Vallo Plus 350 SE</td><td>Vallo Plus 500 SE</td></tr>
-    <tr><td>Vallo Plus 510 SE</td><td></td></tr>
-    <tr><td>Vallox 130D **</td><td></td></tr>
-  </tbody>
-</table>
+| **Active installations**        | **_Should_ work_**           |
+|--------------------------------|------------------------------|
+| Helios EC 200 Pro R/L          | Vallox 096 SE                |
+| Helios EC 300 Pro R/L          | Vallox 110 SE                |
+| Helios EC 500 Pro R/L          | Vallox 121 SE *              |
+| Vallox 090 SE                  | Vallox 150 SE                |
+| Vallox 910 SE                  | Vallox 270 SE                |
+| Vallox Digit SE                | Vallox Digit SE 2            |
+| Vallo Plus 350 SE              | Vallo Plus 500 SE            |
+| Vallo Plus 510 SE              |                              |
+| Vallox 130D **                 |                              |
 
 <sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
 <sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
