@@ -10,14 +10,9 @@ The configuration steps after installation are the same for both methods.
 
 ## **Installation via HACS**
 
-1. Open **HACS** and click the three-dot menu in the top-right corner.
-2. Select **`Custom repositories`**.
-3. Fill in the following fields:
-   - **Repository**: _[https://github.com/Tom-Bom-badil/home-assistant_helios-vallox](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox)_  
-   - **Type**: _Integration_
-4. Click **Add**, then open the three-dot menu again and install the integration by downloading it.
+Just follow the normal **HACS** installation procedure - since 05/2025 the integration is officially listed on HACS as a default repository, so no special instructions for custom installation needed anymore.
 
-**Hint:** _Do NOT restart Home Assistant yet, even if HA tells you so - we will do this after the configuration._
+**Hint:** _Do **NOT** restart Home Assistant after copying files, even if HA tells you so - we will do this after the configuration._
 
 
 ## **Manual Installation**
