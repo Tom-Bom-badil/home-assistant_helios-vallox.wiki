@@ -70,15 +70,16 @@ Copy/paste the following and specify the IP and port of your RS485 adapter in **
 # ventilation: mandatory settings
 helios_vallox_ip:   192.168.178.38
 helios_vallox_port: 8234
-# ventilation: optional settings for dasboard cards
-helios_vallox_house_area: 143              # m²
-helios_vallox_house_volume: 384            # m³
-helios_vallox_isolation_factor: 0.3        # no unit
-helios_vallox_airflow_per_mode: '0,105,165,195,240,270,305,335,360'  # m³/h
-helios_vallox_max_airflow: 360             # m³/h
-helios_vallox_power_per_mode: '0,20,36,50,72,92,130,160,194'  # W
-helios_vallox_max_power: 194               # W
-helios_vallox_heating_power: 1000          # W
+
+# ventilation: new optional settings for dasboard cards; these are for my house and a Helios EC300Pro, adjust as needed
+helios_vallox_house_area: 143              # your house in m²
+helios_vallox_house_volume: 384            # your house in m³
+helios_vallox_isolation_factor: 0.3        # 0.3 = insulated house, 0.4 = not insulated
+helios_vallox_airflow_per_mode: '0,105,165,195,240,270,305,335,360'  # airflow in m³/h according to manual / ventilator curves
+helios_vallox_max_airflow: 360             # max airflow m³/h
+helios_vallox_power_per_mode: '0,20,36,50,72,92,130,160,194'  # power consumption in W according to manual
+helios_vallox_max_power: 194               # max power W
+helios_vallox_heating_power: 1000          # power consumption of pre-/post heating if switched on W
 ```
 
 Here a description of the options:
