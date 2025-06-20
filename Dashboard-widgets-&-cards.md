@@ -63,7 +63,7 @@ The Gauges are standard HA/Lovelace gauges. However, if you want to use the 'Air
 
 The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. I found the following tool very useful for that: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
 
-
+_ToDo / note to self: The brand new [Gauge Card Pro](https://github.com/benjamin-dcs/gauge-card-pro) looks very promising as replacement for the standard gauge. Will keep an eye on it._
 
 
 ![image](https://github.com/user-attachments/assets/047d0cb0-7ed2-4a7f-9636-60cffbf10c33)
