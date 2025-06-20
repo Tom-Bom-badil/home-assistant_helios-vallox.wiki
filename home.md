@@ -19,6 +19,7 @@ Over the years, users have installed the plugin on various models from both manu
 | Vallo Plus 350 SE              | Vallo Plus 500 SE            |
 | Vallo Plus 510 SE              |                              |
 | Vallox 130D **                 |                              |
+| Vallox 080SE                   |                              |
 
 <sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
 <sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
