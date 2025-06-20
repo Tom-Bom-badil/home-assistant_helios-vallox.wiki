@@ -48,7 +48,7 @@ logger:
 ```
 
 <details>
-<summary>_(click here to show / hide a list of supported log levels)_</summary>
+<summary>(click here to show / hide a list of supported log levels)</summary>
 
   <small>&nbsp;&nbsp;&nbsp;&nbsp;`debug` - Generates a lot (!) of log entries, detailing every action the integration performs. Huge log files in short time!<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;`info`  - Summarizes every periodic read (~1 min), including warnings and errors.<br/>
