@@ -61,3 +61,16 @@ The numbers used in the gauge are for a Helios EC 300 Pro. I have been desparetl
 
 Additional remarks:<br/><br/>
 Please consider the displayed value of the current air exchange as a 'guidance'. The current condition of your filters as well as the pressure loss due to bendings in your duct system prevent a precise displaying of your current airflow. However, this gauge is a nice general indication for the air volumes in the different fan speeds.
+
+
+
+
+![image](https://github.com/user-attachments/assets/047d0cb0-7ed2-4a7f-9636-60cffbf10c33)
+
+
+![image](https://github.com/user-attachments/assets/bf9c7883-a992-42ad-8e2c-5ac5df46c5ed)
+
+
+![image](https://github.com/user-attachments/assets/4532a8a2-802a-42fa-bb5d-1f2e844d6f2a)
+
+
