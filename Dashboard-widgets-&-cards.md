@@ -1,5 +1,6 @@
-**Requires version 2025.06.1 or newer<br/>
-SOME FEATURES ARE STILL EXPERIMENTAL!!!!**
+
+** Page under finalization for release of v2025.06.1 **<br/>
+** SOME FEATURES ARE STILL EXPERIMENTAL!!!!**
 
 ![image](https://github.com/user-attachments/assets/129238aa-fe6c-412a-8229-b48b1033aa7e)
 
