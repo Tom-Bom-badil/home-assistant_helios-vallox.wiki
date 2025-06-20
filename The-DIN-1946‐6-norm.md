@@ -14,4 +14,6 @@ Basically, the same formula is used for all four modes, considering the insulati
 - nominal (standard) ventilation = 1,0 * (-0,001 * 280² + 1,15 * 280+20) = 263,6 m³/h
 - intensive ventilation (aka 'boost mode') = 1,15 * (-0,001 * 280² + 1,15 * 280+20) = 303,14 m³/h
 
-Conclusion: You ventilation has to support a range of 80...300m³/h. This is not considering any noise or wear of the device, just the air exchange, so the practical dimensioning might differ. However, most of the ventilations I met in real life seems to be way _overdimensioned_. Also, I never found out why DIN is using area instead of volume; but that's a different story, this standard is valid and in place since many years.
+Conclusion: Your ventilation has to support a range of 80...300m³/h.
+
+Important to know: This is not considering any noise or wear of the device, just the air exchange. So, the practical dimensioning might differ. However, most of the ventilations I met in real life seemed to be way _overdimensioned_. Also, I never found out why DIN is using area instead of volume to calculate a required hourly ventilation volume (which would be more obvious to me); but that's a different story, this standard is valid and in place since many years.
