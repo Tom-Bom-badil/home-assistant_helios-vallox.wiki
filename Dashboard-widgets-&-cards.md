@@ -53,25 +53,15 @@ Installation
 
 ## Gauges
 
+The Gauges are standard HA/Lovelace gauges. However, if you want to use the 'Air exchange' gauge with a semi-gradient, this requires some extra work (see below).
+
 ![image](https://github.com/user-attachments/assets/2ee7939e-2ce1-4071-8d5a-17ce1d951791)
 
-### Air exchange
-[This gauge](gauge_air_exchange.yaml) displays the current air exchange:<br/><br/>
+### Special treatment for air exchange gauge
+
 ![image](https://github.com/user-attachments/assets/f110379d-4c1f-4d32-a07b-e31d3fc4ac4f)
 
-Requirements:
-- requires v2025.06.01+ up and running
-- correct values in house_area and isolation_factor in `secrets.yaml` for volume calculations
-- correct values in airflow_per_mode and max_airflow in `secrets.yaml` for gauge and needle
-
-Background:<br/><br/>
-German DIN norm 1946-6 defines the general requirements for a house ventilation concept, which includes the formulas for the calculation of 4 different ventilation levels: Ventilation for moisture protection, reduced ventilation, nominal (standard) ventilation and intensive ventilation (boost mode). Such a ventilation concept is mandatory for dimensioning the ventilation in the design / planning phase of a building. As each building is different, the formulas consider living area as well as the general quality of the house isolation.
-
-Modification / adjustment to different ventilation models<br/><br/>
-The numbers used in the gauge are for a Helios EC 300 Pro. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. The following tool is very useful if you want to adjust the colors in the `segments:` section to a different model: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
-
-Additional remarks:<br/><br/>
-Please consider the displayed value of the current air exchange as a 'guidance'. The current condition of your filters as well as the pressure loss due to bendings in your duct system prevent a precise displaying of your current airflow. However, this gauge is a nice general indication for the air volumes in the different fan speeds.
+The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. The following tool is very useful if you want to adjust the colors in the `segments:` section to a different model: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
 
 
 
