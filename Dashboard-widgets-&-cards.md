@@ -36,13 +36,13 @@ Installation
 - make sure you have cardmod and button-card installed (e.g. through HACS),
 - go to your dashboard and the page you want to insert the card, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
 - line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
-- copy/paste the code of [button_card_templates.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/button_card_templates.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk to break your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/2bc103f2-97cc-4b83-9278-b378b714571a)<br/>
+- copy/paste the code of [button_card_templates.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/button_card_templates.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk to break your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_fanspeed.yaml) into the YAML of that new card
 - save and enjoy :).
 
 ## Gauges
 
-![image](https://github.com/user-attachments/assets/86555d19-2333-4486-9d72-556213b6ffd7)
+![image](https://github.com/user-attachments/assets/2ee7939e-2ce1-4071-8d5a-17ce1d951791)
 
 ### Air exchange
 [This gauge](gauge_air_exchange.yaml) displays the current air exchange:<br/><br/>
