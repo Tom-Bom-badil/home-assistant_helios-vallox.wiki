@@ -27,7 +27,7 @@ _ToDo / note to self: In certain screen resolutions, the light green display bac
 
 The [fanspeed card](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_fanspeed.yaml) is for (quick-)switching the ventilation level, and also implements an easy-to-use boost air control. If you put it underneath your normal remote control (see above), you can have the full control of your ventilation device incl. boost air on your mobile phone.
 
-![fanspeed](https://github.com/user-attachments/assets/325a263c-6991-405b-83b8-10d90ade01e1)&nbsp;&nbsp;&nbsp;&nbsp;![boost_air](https://github.com/user-attachments/assets/6e1a404b-653f-4bee-adf7-45bff8e1c06a)
+![remote control 2](https://github.com/user-attachments/assets/e96373f0-8428-4638-b957-04439f19f22a)
 
 Installation
 - _Note: This is a 2-step installation as we are using macros for the buttons - this will save us almost 300 lines of redundant code for the 8 buttons!_
