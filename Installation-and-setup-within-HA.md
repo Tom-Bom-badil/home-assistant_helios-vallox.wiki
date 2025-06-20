@@ -96,7 +96,7 @@ This MUST be set to get the integration up and running:
 
 ### Optional settings
 
-These are parameters for the calculations that are used in various dashboard cards. At the beginning, you can leave these options as they are - just copy/paste it. If you are using a different model than Helios EC300 Pro and/or own a house with different area/volume etc, you might want to adjust those parameters.
+These are parameters for the calculations that are used in various dashboard cards. At the beginning, you can leave these options as they are - just copy/paste it. If you are using a different model than Helios EC300 Pro and/or own a house with different area/volume etc, you might want to adjust those parameters later in order to show your own correct data.
 
 <details>
 <summary>show detailed explanations for the optional settings</summary>
