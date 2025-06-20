@@ -112,7 +112,7 @@ These are parameters for the calculations that are used in various dashboard car
 
 </details>
 
-Once you have set at least the mandatory options, you can now **restart Home Assistant**. After the restart, the integration should be fully functional.
+Once you have done at least the mandatory settings, you should **restart Home Assistant**. After the restart, the integration should be fully functional.
 
 The optional parameters can be changed / adjusted at any later time in secrets.yaml. There is no need to restart HA after those changes; just reloading the YAML from developer tools is sufficient.
 
