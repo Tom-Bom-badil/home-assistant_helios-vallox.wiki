@@ -21,7 +21,7 @@ Installation:
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
 - save and enjoy :)
 
-_ToDo / note to self: In certain screen resolutions, the light green display background has some odd formatting (so it still needs some proper / different positioning)._
+_ToDo / note to self: In certain screen resolutions, the light green display background has some odd formatting (so it still needs some proper / different positioning, possible through plain margin-left / margin-right in %)._
 
 ## Interactive remote control #2 (e.g. for use on smartphones)
 
