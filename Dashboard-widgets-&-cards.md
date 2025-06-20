@@ -34,7 +34,7 @@ Installation
 - requires v2025.06.01+ up and running
 - make sure you have cardmod and button-card installed (e.g. through HACS),
 - go to your dashboard and the page you want to insert the card, click the 3 dots on the outermost top right, choose YAML editing (important - we are not editing the PAGE, but the DASHBOARD!!!)
-- line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press <Enter> for a new, empty line 2
+- line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
 - copy/paste the code of [button_card_templates.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/button_card_templates.yaml) here; your code should look as follows:<br/><br/>![image](https://github.com/user-attachments/assets/2bc103f2-97cc-4b83-9278-b378b714571a)<br/>
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_fanspeed.yaml) into the YAML of that new card
 - save and enjoy :).
