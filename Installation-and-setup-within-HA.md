@@ -48,7 +48,7 @@ logger:
 ```
 
 <details>
-<summary>click here to show a list of supported log levels</summary>
+<summary>_(click here to show / hide a list of supported log levels)_</summary>
 
   <small>&nbsp;&nbsp;&nbsp;&nbsp;`debug` - Generates a lot (!) of log entries, detailing every action the integration performs. Huge log files in short time!<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;`info`  - Summarizes every periodic read (~1 min), including warnings and errors.<br/>
@@ -99,7 +99,7 @@ This MUST be set to get the integration up and running:
 These are parameters for the calculations that are used in various dashboard cards. At the beginning, you can leave these options as they are - just copy/paste it. If you are using a different model than Helios EC300 Pro and/or own a house with different area/volume etc, you might want to adjust those parameters later in order to show your own correct data.
 
 <details>
-<summary>click here to show detailed explanations for all settings</summary>
+<summary>(click here to show / hide detailed explanations for all settings)</summary>
 
   - **helios_vallox_house_area**: 142       -----> The area of your house (airflow / ventilation relevant area only; here 142m²).
   - **helios_vallox_house_volume**: 384     -----> The volume of your house (airflow / ventilation relevant volume only; here 142m² x 2.5m room height = 384m³).
