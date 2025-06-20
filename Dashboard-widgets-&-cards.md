@@ -1,7 +1,7 @@
 **Requires version 2025.06.1 or newer<br/>
 SOME FEATURES ARE STILL EXPERIMENTAL!!!!**
 
-![image](https://github.com/user-attachments/assets/08c9d9e5-1597-4060-a147-6649b0bea19f)
+![image](https://github.com/user-attachments/assets/129238aa-fe6c-412a-8229-b48b1033aa7e)
 
 I am currently working on various custom cards. Some are just for fun (like gauges), but some implement a full replcaement for your remote control (over the years, I have been in contact with quite some people with a defect remote control board and/or broken display). The cards can be found in the [lovelace_cards directory](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/develop/www/helios_vallox_ventilation/lovelace_cards).
 
