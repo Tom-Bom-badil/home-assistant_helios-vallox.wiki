@@ -10,19 +10,15 @@ Important: Read the installation instructions carefully; some cards have special
 
 ## Prerequisites
 
-I am a big fan of running a minimalistic set of add-ons in my production HA, but some just cannot be avoided if you want to have a 'nice' dashboard.
-
-The following add-on's are used by below cards (all installable through HACS):
+I am a big fan of running a minimalistic set of add-ons in my production HA, but some just cannot be avoided if you want to have a 'nice' dashboard. The following add-on's are used by below cards (all installable through HACS):
 
 - button-card by Rom Rider,
 - card-mod by Thomas Loven,
 - plotly graph card by David Buezas.
 
-I only have a very few more frontend add-on's in my production system, as I was able to solve almost any dashboard challenge with just those 3. But those are a 'must-have' for me.
+I only have a very few more frontend add-on's in my production system, as I was able to solve almost any dashboard challenge with just those 3. But those are a 'must-have' for me. Please make sure you have installed them before proceeding with copying YAML of specific cards into your dashboard.
 
-Please note that these cards 
-
-## Interactive remote control #1 (e.g. for use on smartphones)
+## Card: Interactive remote control #1 (e.g. for use on smartphones)
 
 In [card_remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) you can find a simulated remote control. All buttons are fully functional - they are working like in the physical remote control at your wall. The card has been tested both in a 1/4 screen column of a `sections`dashboard on a PC (WQHD), and in the companion app on my cell phone.
 
