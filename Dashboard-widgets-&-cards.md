@@ -26,15 +26,16 @@ In [card_remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_he
 
 Installation:
 - requires v2025.06.01+ up and running
+- if you are planning to use the card on a PC display, the target column should have 1/4...1/3 of full page width
 - make sure you have cardmod and button-card installed
 - also make sure that you copied the following files into `<ha_root>/www/helios_vallox_ventilation`: <br/>[remote_control.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/remote_control.png) (background pic), [LED_on.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_on.png) (green indicator light), [LED_off.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_off.png) (grey indicator light)<br/>(easiest is to download the repo as a zip and just use the files inside that one)
-- if you are plnning to use the card on a PC's display, the target column for the card should have 1/4...1/3 of the full page width
+
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
 - save and enjoy :)
 
 _ToDo / note to self: In certain screen resolutions, the light green display background has some odd formatting (so it still needs some proper / different positioning, possibly through plain margin-left / margin-right in %)._
 
-## Interactive remote control #2 (e.g. for use on smartphones)
+## Card: Interactive remote control #2 (e.g. for use on smartphones)
 
 The [card_remote_fanspeed.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) is for (quick-)switching the ventilation level, and also implements an easy-to-use boost air control. If you put it underneath your normal remote control (see above), you can have the full control of your ventilation device incl. boost air on your mobile phone.
 
