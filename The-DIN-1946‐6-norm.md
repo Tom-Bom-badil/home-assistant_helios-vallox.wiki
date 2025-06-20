@@ -19,4 +19,6 @@ Basically, the same formula is used for all four modes, considering the insulati
 Important to know:
 This is not considering any noise or wear of the device, nor any clogged filters or other obstacles of the 'real life'. Just the air exchange.
 
-So, the practical dimensioning might differ. However, most of the ventilations I met in real life seemed to be way _overdimensioned_. Also, I never found out why DIN is using area instead of volume to calculate a required hourly ventilation volume (which would be more obvious to me); but that's a different story, this standard is valid and in place since many years.
+So, the practical dimensioning might differ. However, most of the ventilations I met in real life seemed to be way _overdimensioned_.
+
+p.s. Also, I never found out why DIN is using area instead of volume to calculate a required hourly ventilation volume (which would be more obvious to me); but that's a different story, this standard is valid and in place since many years.
