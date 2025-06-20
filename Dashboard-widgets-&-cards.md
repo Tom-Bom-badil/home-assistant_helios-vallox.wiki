@@ -4,30 +4,30 @@
 
 ![image](https://github.com/user-attachments/assets/129238aa-fe6c-412a-8229-b48b1033aa7e)
 
-I am currently working on various custom cards. Some are just for fun (like gauges), but some implement a full replcaement for your remote control (over the years, I have been in contact with quite some people with a defect remote control board and/or broken display). The cards can be found in the [lovelace_cards directory](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/develop/www/helios_vallox_ventilation/lovelace_cards).
+I am currently working on various custom cards. Some are just for fun (like gauges), but some implement a full replcaement for your remote control (over the years, I have been in contact with quite some people with a defect remote control board and/or broken display). The cards can be found in the [lovelace_cards directory](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/main/www/helios_vallox_ventilation/lovelace_cards).
 
 Important: Read the installation instructions carefully; some cards have special requirements or dependencies.
 I am a big fan of a minimizing the number of the add-ons in my production HA, but some just cannot be avoided.
 
 ## Interactive remote control #1 (e.g. for use on smartphones)
 
-In [remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) you can find a simulated remote control. All buttons are fully functional - they are working like in the physical remote control at your wall. The card has been tested both in a 1/4 screen column of a `sections`dashboard on a PC (WQHD), and in the companion app on my cell phone.
+In [card_remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) you can find a simulated remote control. All buttons are fully functional - they are working like in the physical remote control at your wall. The card has been tested both in a 1/4 screen column of a `sections`dashboard on a PC (WQHD), and in the companion app on my cell phone.
 
 ![software remote control](https://github.com/user-attachments/assets/79e0a73b-646b-491b-b46b-0e59fcee6e00)
 
 Installation:
 - requires v2025.06.01+ up and running
 - make sure you have cardmod and button-card installed (e.g. through HACS),
-- also make sure that you copied the following files into <ha_root>/www/helios_vallox_ventilation: [remote_control.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/remote_control.png) (background pic), [LED_on.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/LED_on.png) (green indicator light), [LED_off.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/LED_off.png) (grey indicator light)
+- also make sure that you copied the following files into <ha_root>/www/helios_vallox_ventilation: [remote_control.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/remote_control.png) (background pic), [LED_on.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_on.png) (green indicator light), [LED_off.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_off.png) (grey indicator light)
 - optional: create a new page on your dashboard; ideally it should contain a column of 1/4...1/3 page width (if you plan using the card on a PC's display)
-- create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
+- create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
 - save and enjoy :)
 
 _ToDo / note to self: In certain screen resolutions, the light green display background has some odd formatting (so it still needs some proper / different positioning, possibly through plain margin-left / margin-right in %)._
 
 ## Interactive remote control #2 (e.g. for use on smartphones)
 
-The [fanspeed card](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_fanspeed.yaml) is for (quick-)switching the ventilation level, and also implements an easy-to-use boost air control. If you put it underneath your normal remote control (see above), you can have the full control of your ventilation device incl. boost air on your mobile phone.
+The [card_remote_fanspeed.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) is for (quick-)switching the ventilation level, and also implements an easy-to-use boost air control. If you put it underneath your normal remote control (see above), you can have the full control of your ventilation device incl. boost air on your mobile phone.
 
 ![remote control 2](https://github.com/user-attachments/assets/e96373f0-8428-4638-b957-04439f19f22a)
 
@@ -37,8 +37,8 @@ Installation
 - make sure you have cardmod and button-card installed (e.g. through HACS),
 - go to your dashboard and the page you want to insert the card, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
 - line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
-- copy/paste the code of [button_card_templates.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/button_card_templates.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk to break your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
-- create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/develop/www/helios_vallox_ventilation/lovelace_cards/card_fanspeed.yaml) into the YAML of that new card
+- copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
+- create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) into the YAML of that new card
 - save and enjoy :).
 
 ## Gauges
