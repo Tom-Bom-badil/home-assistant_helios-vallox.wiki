@@ -61,7 +61,7 @@ The Gauges are standard HA/Lovelace gauges. However, if you want to use the 'Air
 
 ![image](https://github.com/user-attachments/assets/f110379d-4c1f-4d32-a07b-e31d3fc4ac4f)
 
-The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. The following tool is very useful if you want to adjust the colors in the `segments:` section to a different model: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
+The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. I found the following tool very useful for that: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
 
 
 
