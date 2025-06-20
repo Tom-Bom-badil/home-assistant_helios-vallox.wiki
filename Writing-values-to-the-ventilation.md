@@ -66,4 +66,6 @@ Here a more advanced configuration, where the day of the week is also considered
 
 I have been using this type of automation for more than 10 years now - it increases the fan speed when people are at home, and switches down to basic ventilation when they are usually away. Additionally, it boosts the fan to level 6 for 20 minutes twice every night (02:00 and 04:00), ensuring fresh air at night through unattended ventilation control. Convenient!
 
+![image](https://github.com/user-attachments/assets/c8850836-a61f-4f58-8788-4ce8788c6b49)
+
 Of course, more could be done here by using presence sensors, control of your heating devices when the ventilation is set to high speeds etc - but the basic principle will remain as shown above.
