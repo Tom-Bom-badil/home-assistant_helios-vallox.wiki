@@ -7,7 +7,20 @@
 I am currently working on various custom cards. Some are just for fun (like gauges), but some implement a full replcaement for your remote control (over the years, I have been in contact with quite some people with a defect remote control board and/or broken display). The cards can be found in the [lovelace_cards directory](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/main/www/helios_vallox_ventilation/lovelace_cards).
 
 Important: Read the installation instructions carefully; some cards have special requirements or dependencies.
-I am a big fan of a minimizing the number of the add-ons in my production HA, but some just cannot be avoided.
+
+## Prerequisites
+
+I am a big fan of running a minimalistic set of add-ons in my production HA, but some just cannot be avoided if you want to have a 'nice' dashboard.
+
+The following add-on's are used by below cards (all installable through HACS):
+
+- button-card by Rom Rider,
+- card-mod by Thomas Loven,
+- plotly graph card by David Buezas.
+
+I only have a very few more frontend add-on's in my production system, as I was able to solve almost any dashboard challenge with just those 3. But those are a 'must-have' for me.
+
+Please note that these cards 
 
 ## Interactive remote control #1 (e.g. for use on smartphones)
 
@@ -17,7 +30,7 @@ In [card_remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_he
 
 Installation:
 - requires v2025.06.01+ up and running
-- make sure you have cardmod and button-card installed (e.g. through HACS),
+- make sure you have cardmod and button-card installed
 - also make sure that you copied the following files into `<ha_root>/www/helios_vallox_ventilation`: <br/>[remote_control.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/remote_control.png) (background pic), [LED_on.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_on.png) (green indicator light), [LED_off.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_off.png) (grey indicator light)<br/>(easiest is to download the repo as a zip and just use the files inside that one)
 - if you are plnning to use the card on a PC's display, the target column for the card should have 1/4...1/3 of the full page width
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
