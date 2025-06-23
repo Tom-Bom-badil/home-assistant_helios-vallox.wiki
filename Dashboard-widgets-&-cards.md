@@ -57,6 +57,8 @@ The file [card_all_gauges.yaml](https://github.com/Tom-Bom-badil/home-assistant_
 
 ![image](https://github.com/user-attachments/assets/2ee7939e-2ce1-4071-8d5a-17ce1d951791)
 
+To install, just create a new custom card on your dashboard, switch to YAML editing, and copy/paste the code into the editor.
+
 ### Special treatment for air exchange gauge
 
 ![image](https://github.com/user-attachments/assets/f110379d-4c1f-4d32-a07b-e31d3fc4ac4f)
