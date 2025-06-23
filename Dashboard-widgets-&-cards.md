@@ -51,7 +51,7 @@ Installation
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) into the YAML of that new card
 - save and enjoy :).
 
-## Gauges
+## Card: Gauges
 
 The file [card_all_gauges.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_all_gauges.yaml) contains a set of standard HA/Lovelace gauges. There is only one specific note: If you are planning to use the 'Air exchange' gauge with the semi-gradient, this requires some extra work (see below).
 
@@ -67,7 +67,7 @@ The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro
 
 _ToDo / note to self: The brand new [Gauge Card Pro](https://github.com/benjamin-dcs/gauge-card-pro) looks very promising as replacement for the standard gauge. Will keep an eye on it._
 
-## 'Required air exchange' card
+## Card: Required air exchange
 
 [This card](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_required_airflows.yaml) gives you the necessary airflow for certain conditions as defined by DIN1946-6 (explanations see [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/The-DIN-1946%E2%80%906-norm) further down on the Wiki):
 
@@ -75,7 +75,13 @@ _ToDo / note to self: The brand new [Gauge Card Pro](https://github.com/benjamin
 
 To install, add a new card of type _MARKDOWN_ and copy/paste the code into it. Basis for the numbers are the values you have entered in `secrets.yaml`for your house and ventilation system, and the calculation templates in [`user_conf.yaml`](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/e77568c7ae346be4c98e69a5db45efc7db410869/custom_components/helios_vallox_ventilation/user_conf.yaml#L91).
 
+## Card: Temperatures
+
+This card was developed in the early days while playing around with numbers and formulas. It provides a plain status view on your ventilation:
+
 ![image](https://github.com/user-attachments/assets/bf9c7883-a992-42ad-8e2c-5ac5df46c5ed)
+
+To install, please a 'picture elements' card (or just 'custom' card, doesnt matter), switch to YAML and copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_temperatures.yaml) there. Make sure you have copied the [background picture](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/airflow.png) before into ` < ha-root > /www/helios_vallox_ventilation (which corresponds to /local/helios_vallox_ventilation in Lovelace).
 
 
 ![image](https://github.com/user-attachments/assets/4532a8a2-802a-42fa-bb5d-1f2e844d6f2a)
