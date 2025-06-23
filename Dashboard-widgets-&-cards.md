@@ -110,11 +110,13 @@ If you want to copy the entire demo page in one go, you can do so:
 ![image](https://github.com/user-attachments/assets/7a3ad899-86ed-4539-ab62-8a9c3b7df5ab)
 
 - make sure you have read the pre-requisites and installed all requirements
-- go to your dashboard where you want to insert the page lateron, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
-- line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
-- copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
-- create a new page, top right choose to view it in YAML
-- copy/paste the [code of the entire page](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/entire_page.yaml) and save the YAML
+- install the macros / button templates:
+  - go to your dashboard where you want to insert the page lateron, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
+  - line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
+  - copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
+- create the page:
+  - make a new page, top right in the creation window choose to view it in YAML
+  - copy/paste the [code of the entire page](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/entire_page.yaml) and save the YAML
 - you can now edit and modify the entire page and all single elements as you like it.
 
 Enjoy! :)
