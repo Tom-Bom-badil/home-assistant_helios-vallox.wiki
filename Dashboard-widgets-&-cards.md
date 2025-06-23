@@ -18,11 +18,13 @@ I am a big fan of running a minimalistic set of add-ons in my production HA, but
 
 I only have a very few more frontend add-on's in my production system, as I was able to solve almost any dashboard challenge with just those 3. But those are a 'must-have' for me. Please make sure you have installed them before proceeding with copying YAML of specific cards into your dashboard.
 
-Before you start, also please make sure that you copy the following files from the repo into the folders accessible by the Lovelace dashboards:
+Before you start, also please make sure that you copy the media files from the repo into a folder accessible by Lovelace dashboards:
 
 - all files from the [www/helios_vallox_Ventilation folder](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/main/www/helios_vallox_ventilation)
-need to go
+need to go to
 - your HA's `root/www/helios_vallox_ventilation` folder (which corresponds to /local/helio_vallox_ventilation within Lovelace).
+
+Easiest wa is to download the repo as ZIP, or just do it one by one manually (it's just a few files).
 
 ## Card: Interactive remote control #1 (e.g. for use on smartphones)
 
@@ -87,7 +89,7 @@ This card was developed in the early days while playing around with numbers and 
 
 ![image](https://github.com/user-attachments/assets/bf9c7883-a992-42ad-8e2c-5ac5df46c5ed)
 
-To install, please a 'picture elements' card (or just 'custom' card, doesnt matter), switch to YAML and copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_temperatures.yaml) there. Make sure you have copied the [background picture](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/airflow.png) before into ` < ha-root > /www/helios_vallox_ventilation` (which corresponds to /local/helios_vallox_ventilation in Lovelace).
+To install, please a 'picture elements' card (or just 'custom' card, doesnt matter), switch to YAML and copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_temperatures.yaml) there. Make sure you have copied the [background picture](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/airflow.png) before into (see notes on prerequisites on top of this document).
 
 
 ![image](https://github.com/user-attachments/assets/4532a8a2-802a-42fa-bb5d-1f2e844d6f2a)
