@@ -63,7 +63,7 @@ To install, just create a new custom card on your dashboard, switch to YAML edit
 
 ![image](https://github.com/user-attachments/assets/f110379d-4c1f-4d32-a07b-e31d3fc4ac4f)
 
-The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. I found the following tool very useful for that: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ)
+The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro and my specific house area. I have been desparetly searching for a HA gauge with proper gradients, but didn't find any, so I had to build something by hand. I found the following tool very useful for that: [https://ha.labtool.pl/en.lims](https://ha.labtool.pl/en.lims?e=JmZjQ1M2EiLCJmZWQ3MDkiLCI0NGEwNDciLCJmZWQ3MDkiLCJmNzg2M2IiLCJmZjAwMDAiXSwic3RlcHMiOlsxMCwxMCwxMCwxMCwxMF0sInJhbmdlIjpbIjAiLCI0OSIsIjExNCIsIjE2NCIsIjE4OCIsIjM2MCJdfQ). For the specific numbers for your house and ventilation, see the 'Required air exchange' card below.
 
 _ToDo / note to self: The brand new [Gauge Card Pro](https://github.com/benjamin-dcs/gauge-card-pro) looks very promising as replacement for the standard gauge. Will keep an eye on it._
 
