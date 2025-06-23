@@ -67,9 +67,13 @@ The numbers used for color scaling inside the gauge are for my Helios EC 300 Pro
 
 _ToDo / note to self: The brand new [Gauge Card Pro](https://github.com/benjamin-dcs/gauge-card-pro) looks very promising as replacement for the standard gauge. Will keep an eye on it._
 
+## 'Required air exchange' card
+
+[This card](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_required_airflows.yaml) gives you the necessary airflow for certain conditions as defined by DIN1946-6 (explanations see [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/The-DIN-1946%E2%80%906-norm) further down on the Wiki):
 
 ![image](https://github.com/user-attachments/assets/047d0cb0-7ed2-4a7f-9636-60cffbf10c33)
 
+To install, add a new card of type _MARKDOWN_ and copy/paste the code into it. Basis for the numbers are the values you have entered in `secrets.yaml`for your house and ventilation system, and the calculation templates in [`user_conf.yaml`](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/e77568c7ae346be4c98e69a5db45efc7db410869/custom_components/helios_vallox_ventilation/user_conf.yaml#L91).
 
 ![image](https://github.com/user-attachments/assets/bf9c7883-a992-42ad-8e2c-5ac5df46c5ed)
 
