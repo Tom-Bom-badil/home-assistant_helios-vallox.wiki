@@ -1,6 +1,5 @@
 
-** Page under finalization for release of v2025.06.1 **<br/>
-** SOME FEATURES ARE STILL EXPERIMENTAL!!!!**
+** PLEASE NOTE: SOME FEATURES ARE STILL EXPERIMENTAL, SOME CARDS STILL REQUIRE SOME WORK!!!!**
 
 ![image](https://github.com/user-attachments/assets/129238aa-fe6c-412a-8229-b48b1033aa7e)
 
@@ -33,11 +32,9 @@ In [card_remote_control.yaml](https://github.com/Tom-Bom-badil/home-assistant_he
 ![software remote control](https://github.com/user-attachments/assets/79e0a73b-646b-491b-b46b-0e59fcee6e00)
 
 Installation:
-- requires v2025.06.01+ up and running
 - if you are planning to use the card on a PC display, the target column should have 1/4...1/3 of full page width
 - make sure you have cardmod and button-card installed
 - also make sure that you copied the following files into `<ha_root>/www/helios_vallox_ventilation`: <br/>[remote_control.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/remote_control.png) (background pic), [LED_on.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_on.png) (green indicator light), [LED_off.png](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/LED_off.png) (grey indicator light)<br/>(easiest is to download the repo as a zip and just use the files inside that one)
-
 - create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_control.yaml) into the YAML of that new card
 - save and enjoy :)
 
@@ -51,12 +48,13 @@ The [card_remote_fanspeed.yaml](https://github.com/Tom-Bom-badil/home-assistant_
 
 Installation
 - _Note: This is a 2-step installation as we are using macros for the buttons - this will save us almost 300 lines of redundant code for the 8 buttons!_
-- requires v2025.06.01+ up and running
 - make sure you have cardmod and button-card installed (e.g. through HACS),
-- go to your dashboard and the page you want to insert the card, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
-- line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
-- copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
-- create a new card (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) into the YAML of that new card
+- install the macros / button templates:
+  - go to your dashboard and the page you want to insert the card, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
+  - line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
+  - copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
+- create the new card
+  - make a new card on your dashboard (of 'manual' type), copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_remote_fanspeed.yaml) into the YAML of that new card
 - save and enjoy :).
 
 ## Card: Gauges
