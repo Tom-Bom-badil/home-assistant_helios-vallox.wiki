@@ -91,7 +91,30 @@ This card was developed in the early days while playing around with numbers and 
 
 To install, please a 'picture elements' card (or just 'custom' card, doesnt matter), switch to YAML and copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_temperatures.yaml) there. Make sure you have copied the [background picture](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/airflow.png) before into (see notes on prerequisites on top of this document).
 
+## Card: Plots
+
+These plots provide a graphical overview on your device for the last 7 days. Plotly can do much more and even link the 3 charts together; so far I included only a very few options and possibilities. Feel free to amend and adjust as needed.
 
 ![image](https://github.com/user-attachments/assets/4532a8a2-802a-42fa-bb5d-1f2e844d6f2a)
 
+Installation:
+- make sure you have plotly-graph installed through HACS
+- depending on your use case, the destination block on the dashboard should have 50% of the a page width or more (recommended; but it will scale down anyways)
+- make a new card of type 'custom', switch to YAML editing
+- copy/paste [the code](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_all_plots.yaml)
 
+## Copying the entire demo page at once
+
+If you want to copy the entire demo page in one go, you can do so:
+
+![image](https://github.com/user-attachments/assets/7a3ad899-86ed-4539-ab62-8a9c3b7df5ab)
+
+- make sure you have read the pre-requisites and installed all requirements
+- go to your dashboard where you want to insert the page lateron, click the 3 dots on the outermost top right, choose YAML editing **_(watch out, important: we are not editing the PAGE, but the entire DASHBOARD here, so be careful!!!)_**
+- line 1 is your dashboard name - this needs to be kept; click to the end of line 1 and press < Enter > for a new, empty line 2
+- copy/paste the code of [templates_for_buttons.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/templates_for_buttons.yaml) here; your code should look as follows (it is important that the rest of the YAML remains unchanged, or you risk breaking your dashboard!):<br/><br/>![image](https://github.com/user-attachments/assets/d6685641-0a33-4c1d-b3f2-a3f633c4977e)<br/>
+- create a new page, top right choose to view it in YAML
+- copy/paste the [code of the entire page](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/entire_page.yaml) and save the YAML
+- you can now edit and modify the entire page and all single elements as you like it.
+
+Enjoy! :)
