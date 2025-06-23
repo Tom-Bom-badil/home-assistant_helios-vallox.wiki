@@ -53,7 +53,7 @@ Installation
 
 ## Gauges
 
-The Gauges are standard HA/Lovelace gauges. However, if you want to use the 'Air exchange' gauge with a semi-gradient, this requires some extra work (see below).
+The file [card_all_gauges.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/www/helios_vallox_ventilation/lovelace_cards/card_all_gauges.yaml) contains a set of standard HA/Lovelace gauges. There is only one specific note: If you are planning to use the 'Air exchange' gauge with the semi-gradient, this requires some extra work (see below).
 
 ![image](https://github.com/user-attachments/assets/2ee7939e-2ce1-4071-8d5a-17ce1d951791)
 
