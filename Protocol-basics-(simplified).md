@@ -1,12 +1,12 @@
-To communicate with each other, computers require a protocol — a "common language" that all connected devices understand and use. Well-known protocols include Modbus for communication to various devices, ot the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer relies on to communicate over the Internet.
+To communicate with each other, computers require a protocol - a "common language" that all connected devices understand and use. Well-known protocols include Modbus for communication between various industrial devices, or the Transmission Control Protocol / Internet Protocol (TCP/IP), which every computer relies on to communicate over the Internet.
 
-The protocol used by Helios/Vallox ventilation systems is similar to Modbus but not identical, which is why a custom integration is necessary. Its key characteristics are:
+The protocol used by Helios/Vallox ventilation systems is similar to Modbus. But not identical - which is why a custom integration is necessary. Its key characteristics are:
 
 - Each device has a fixed unique address, e.g., 11 for the mainboard of the ventilation unit, 21 for the first remote control.<br/>
   Additionally, there are broadcast addresses for groups of devices, e.g., 10 for all mainboards, 20 for all remote controls.
 
 - Each transmission packet has a fixed length of exactly 6 bytes:<br/>
-  [start(always_1)] [sender_address] [receiver_address] [data1] [data2] [checksum]
+  [transmission_start(always 01)] [sender_address] [receiver_address] [data1] [data2] [checksum]
 
 - If `data1 = 00`, it is a request, followed by a particular register number/ID in `data2`.
 
@@ -31,7 +31,7 @@ The mainboard broadcasts the following packets to all remotes approximately ever
 2025-01-27 17:33:29,623       01 11 20 2a 27 83    MB1>FB*   max humidity measured
 ```
 
-Each remote control polls the mainboard approximately every 5.5 seconds to refresh the information shown on the display:
+Each remote control polls the mainboard every ~5.5 seconds to refresh the information shown on the display:
 ```hex
 2025-01-27 17:33:30,748       01 21 11 00 a3 d6    FB1>MB1   Request LED's (Flags 1)
 2025-01-27 17:33:30,749       01 11 21 a3 09 df    MB1>FB1   LED's 9 (on off off on)
