@@ -87,7 +87,7 @@ Important: I didn't get any reports yet whether the adaptor can be bus-powered o
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
 
-Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. Some even switched off the ventilation at unforeseeable times when a second device (like one of the above converters) was connected to the bus in parallel. However, it seems feasible to get the ventilation system online with an ESP, provided you find (or make yourself) a stable software implementation for it. Best bet to make it work with this integration would be one of those LAN/RS485 serial bridges that are specifically made for ESP's.
+Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. Some even switched off the ventilation at unforeseeable times when a second device (like one of the above converters) was connected to the bus in parallel. However, it seems feasible to get the ventilation system online with an ESP, provided you find (or make yourself) a stable software implementation for it. Best bet to make it work with this integration would be one of those LAN/RS485 serial bridge firmwares that are specifically made for ESP's.
 
 For testing, I used an ESP Nano C3 powered by the 24V supply of the ventilation system. Important: While most ESP GPIO pins are reportedly 5V tolerant, the standard operating voltage is 3.3V. Therefore, you should NOT connect the ESP directly to the RS485 bus, nor to bus power. Instead, use:
 
