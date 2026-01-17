@@ -16,6 +16,7 @@ Here are some more details / specs on how RS485 is implemented on Helios / Vallo
 - Also against interfering and disturbing signals, the cables used often have a shield. In addition, the shield connects Ground to Ground (GND) on all devices. As per my experience, this is not needed here.<br/><br/>
 - And lastly: There are two more wires offered. The voltage between those two wires is constant +24V DC, which is used to supply the remotes with power. You could utilize these two wires for power supply of your RS485-LAN/Wifi adaptor (I currently do this with the USR Lipstick, which can take the +24V directly - for +5V or such would would need an additional step-down converter).<br/><br/>**IMPORTANT! Be careful when dealing with the 24V power supply wires: Connecting it to the low-voltage A / B bus wires _WILL →INSTANTLY← BURN_ your bus electronics!** (I am personally aware of 2 cases where this happened - always unplug the ventilation from power before starting to work, and always double-check cabling before powering on again). Pull the plug!
 <br/><br/>
-> **tl;dr summary:** A and B to be connected 1:1. Shield / terminators are not required. 2 optional lines offer +24V power supply.
+> **tl;dr summary:** A and B to be connected 1:1. Shield / terminators are not required. 2 optional lines offer +24V power supply. Pull plug before working on the cabling.
+
 <br/><br/>
 ![3](https://github.com/user-attachments/assets/ec7bb923-237b-4275-b461-09836f952395)<br/><br/>
