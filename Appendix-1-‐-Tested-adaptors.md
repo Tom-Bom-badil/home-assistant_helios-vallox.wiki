@@ -1,15 +1,19 @@
 Over the years, I have tested various LAN adapters. Below is a list of those that I successfully configured, along with their setup options. All of them have been tested to work reliably in both serial mode and socket mode.
 
-## USR TCP232-304
+## ❌ Warning: USR DR-164
+
+There are several reports on this specific adaptor. So far, nobody got it working, for unknown reasons. I'm a big fan of the 'USR Lipstick' models (and have it running myself on my production system), but this specific one seems odd. Stay away. If Wifi is a must-have: Go for the Elfin EW11A instead.
+
+## ✅ USR TCP232-304
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No-red.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Native_RS485-Yes-green.svg)](https://shields.io/)
 <sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)</sup>
 
-This was my very first converter, and it operated reliably 24/7 from 2016 to 2024. To the best of my knowledge, it is no longer available for purchase. However, the manufacturer’s website lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT an RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
+This was my very first converter, and it operated reliably 24/7 from 2014 until 2024. To my best of my knowledge, it is no longer available for purchase, but maybe you can get a cheap used one. The manufacturer’s website also lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT a RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
 
-All of those converters need a separate 5V DC power supply (I did not test if a step-down converter from the 24V of the ventilation would work).
+All of those converters need a separate 5V DC power supply (I did not test if a step-down converter from the 24V of the ventilation would supply sufficient current).
 
 ![image](https://github.com/user-attachments/assets/5805c24d-08e5-480f-9474-7ef28affb5c9)
 
@@ -21,7 +25,7 @@ Most important options are the IP settings, the communication settings (9600 8N1
 ![image](https://github.com/user-attachments/assets/66b8925e-b8e4-4b30-bd04-4f239eca4472)
 ![image](https://github.com/user-attachments/assets/852290d4-d84c-4429-b006-e99542dcc18a)
 
-## Waveshare RS485 TO ETH
+## ✅ Waveshare RS485 TO ETH
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-Yes-green.svg)](https://shields.io/)
@@ -38,7 +42,7 @@ This converter has all configuration options on a single page:
 
 ![image](https://github.com/user-attachments/assets/c7bb75c6-4b39-41d2-b36d-3d8fbfad7efe)
 
-## USR "Lipstick"
+## ✅ USR DR-134 "Lipstick"
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-Yes-green.svg)](https://shields.io/)
@@ -49,7 +53,7 @@ This is the converter I am currently using.
 
 It is extremely compact and features a top-hat rail mounting design. The cable terminals are well-suited for 1.5 mm² cables (e.g., standard NYM). The power supply ranges from 5–24V DC, allowing the use of the 24V DC bus supply from the ventilation system.
 
-There also appears to be a [Wifi 'sister' module](https://www.pusr.com/products/Serial-to-Dual-Band-WiFi-Converter.html), which I have not tested.
+There also appears to be a [Wifi 'sister' module DR164](https://www.pusr.com/products/Serial-to-Dual-Band-WiFi-Converter.html), which I have not tested (CHECK WARNING ABOVE - several reports it doesn't work!!!).
 
 Be cautious when selecting a model — the RS232 and RS485 versions have different numbers. For RS485, you’ll need the USR-DR1x**4** models (watch out for number four at the end).
 
@@ -64,7 +68,18 @@ The configuration is similar to the other USR model that I have in use since man
 ![image](https://github.com/user-attachments/assets/a0d649d3-009b-43c5-9451-c67478fee09b)
 ![image](https://github.com/user-attachments/assets/b42c5b11-1cd9-4908-b386-75dde946d90f)
 
-## ESP-based converters
+## ✅ Elfin EW11A
+
+[![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-probably-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Native_RS485-Yes-green.svg)](https://shields.io/)
+<sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](http://www.hi-flying.com/elfin-ew10-elfin-ew11)</sup>
+
+I didn't test this one myself, so I cannot provide screenshots on it's configuration. But several users have reported it working out-of-the-box (sometimes with a bit of jitter on the bus, which the integration filters out anyways, so no big deal). For the time being, this adaptor seems to be your best option if you are opting for Wifi.
+
+Important: I didn't get any reports yet whether the adaptor can be bus-powered or not. Official maker specifications indicate that it is approved to run on 5...18V only, but some reports at least indicate that it also runs on the 24V bus power.
+
+## ⚠️ ESP-based converters
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-No_(needs_24V→5V_conversion_board)-red.svg)](https://shields.io/)
@@ -72,7 +87,7 @@ The configuration is similar to the other USR model that I have in use since man
 
 During the migration to Home Assistant, I explored also other options and discovered several ESP-based projects.
 
-Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. Some even switched off the ventilation at unforeseeable times when a second device (like one of the above converters) was connected to the bus in parallel. However, it seems feasible to get the ventilation system online with an ESP, provided you find (or make yourself) a stable software implementation for it.
+Unfortunately, none of them worked reliably enough for me, and all had only a limited set of registers / coils. Some even switched off the ventilation at unforeseeable times when a second device (like one of the above converters) was connected to the bus in parallel. However, it seems feasible to get the ventilation system online with an ESP, provided you find (or make yourself) a stable software implementation for it. Best bet to make it work with this integration would be one of those LAN/RS485 serial bridges that are specifically made for ESP's.
 
 For testing, I used an ESP Nano C3 powered by the 24V supply of the ventilation system. Important: While most ESP GPIO pins are reportedly 5V tolerant, the standard operating voltage is 3.3V. Therefore, you should NOT connect the ESP directly to the RS485 bus, nor to bus power. Instead, use:
 
