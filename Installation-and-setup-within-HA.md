@@ -1,77 +1,85 @@
 The installation consists of the follwing steps:
 - Adding the integration to Home Assistant.
-- Configuration of the settings.
+- Adding the mixed-mode YAML configuration.
+- Configuration of the settings in secrets.yaml.
 - Optional step 3: Adding the example dashboard.
-
 <br/><br/>
+
 ## 🐳 Step 1: Adding the integration to Home Assistant
 <br/>
 
 **Automatic installation:**
 
-The integration is available on HACS as a default repository:
+The integration is available on HACS as a default repository (click the button to go there):
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)
 
-1. Install the integration.
-2. Restart Home-Assistant, proceed with next step 'configuration'.
+1. Download and install the integration.
+2. Do _NOT_ restart Home-Assistant yet, proceed to step 2.
+<br/>
 
-**Manual installation:**
+**Or manual installation:**
 
 1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
 2. Copy the folder `custom_components/helios_vallox_ventilation` into your HA /config directory.
-3. Restart Home-Assistant, proceed with next step 'configuration'.
-
+3. Do _NOT_ restart Home-Assistant yet, proceed to step 2.
 
 <br/><br/>
-## 🐳 Step 2: Configuration of the settings
-<br/>
+## 🐳 Step 2: Adding the mixed-mode YAML configuration to `configuration.yaml`
 
-### 2.1 Adding the necessary settings to `configuration.yaml`
-
-The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary. To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
-
+.1 To ensure that Home Assistant loads the integration on HA startup, copy/paste the following to your **`configuration.yaml`** file in the HA root:
 ```yaml
+# No indentation, must be at the outer left corner!
 helios_vallox_ventilation:
   !include custom_components/helios_vallox_ventilation/vent_conf.yaml
 ```
-To prevent excessive log messages, reduce the log level next (if you already have log levels configured for other integrations, just add `helios_vallox: error`underneath the existing lines):
 
+<br/>.2 Next we will keep logging short (if you have other logs configured already, just add the line `helios_vallox: error` underneath it):
 ```yaml
+# Watch indentation again - outer left.
 logger:
   logs:
     helios_vallox: error
 ```
-
 <details>
-<summary>(click here to show / hide a list of supported log levels)</summary>
 
-  <small>&nbsp;&nbsp;&nbsp;&nbsp;`debug` - Generates a lot (!) of log entries, detailing every action the integration performs. Huge log files in short time!<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;`info`  - Summarizes every periodic read (~1 min), including warnings and errors.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;`warning` - Stays quiet during normal operation, logging only warnings and errors.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;`error` - Remains calm unless something goes wrong (preferred mode for long-term operation).</small>
-  
+  <summary><sub>(click to open / close)</sub> ??? Which log levels are available (e.g. for debugging) ???</summary>
+
+  <blockquote>
+
+  `debug` - Generates a lot (!) of log entries, detailing every action the integration performs. Huge log files in short time!<br/>
+  `info`  - Summarizes every periodic read (~1 min), including warnings and errors.<br/>
+  `warning` - Stays quiet during normal operation, logging only warnings and errors.<br/>
+  `error` - Remains calm unless something goes wrong (preferred mode for long-term operation).
+
+  </blockquote>
+
 </details>
 
-To enable the advanced features of the integration, now make sure the `user_conf.yaml` file is loaded on startup:
-
+<br/>.3 To enable some of the advanced features the integration offers, we will make sure the `user_conf.yaml` file is loaded on HA startup:
 ```yaml
-homeassistant:      # watch out - in most cases, this key already exists!
+# Watch out - the 'homeassistant' key already exists, just put packages underneath!
+homeassistant:
   packages:
     helios_vallox:  !include custom_components/helios_vallox_ventilation/user_conf.yaml
 ```
-
 <details>
-<summary>What to do if there is already a global `packages: !include_dir_named packages` in my configuration.yaml?</summary>
 
-  Unfortunately, some integration developers are a bit self-focused and require a global `packages: !include_dir_named packages` to be put in configuration.yaml to get their 'one-and-only' integration working. I consider this as a very rude behaviour, because it will limit other developers to define their own (more flexible) way to import packages.
+  <summary><sub>(click to open / close)</sub> ??? What if I have "packages: !include_dir_named packages" already in my configuration.yaml ???</summary>
+  <blockquote>
+  <small>
+  Unfortunately, some integration developers are a bit self-focused and require a global `packages: !include_dir_named packages` to be put in configuration.yaml to get their own 'one-and-only' integration working. Most developers consider this as a quite very rude behaviour, because it will limit the options for other developers to define their own (more flexible) ways to import packages.
 
-  If you find this line in your system, the only option is to manually copy the file `custom_components/helios_vallox_ventilation/user_conf.yaml` into the `/packages` directory. Note that you will loose the option of auto-updates to that file by then; HACS will _*only*_ update what it finds in custom_components (thats how HACS works; nothing I can do here). So you will have to keep this file updated by hand in case of future updates.
+  <br/>If you find this line in your system, the only option is to manually copy the file `custom_components/helios_vallox_ventilation/user_conf.yaml` into the `/packages` directory.
+
+  _**Note that you will loose the option of HACS auto-updating that file in future updates; HACS will only update what it finds in custom_components (that's how HACS works; nothing I can do here). So, you will have to keep this file updated manually!**_
+  <small>
+  </blockquote>
 
 </details>
 
 <br/><br/>
-### 2.2 Configuring the RS485-to-LAN/WiFi Adapter and optional settings in secrets.yaml
+## 🐳 Step 3: Configuring the RS485-to-LAN/WiFi Adapter and optional settings in secrets.yaml
 
 Copy/paste the following and specify the IP and port of your RS485 adapter in **`secrets.yaml`** (also located in the HA root). Adjust the values to match your setup:
 
