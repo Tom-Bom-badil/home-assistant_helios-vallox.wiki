@@ -5,8 +5,9 @@ The installation consists of the follwing steps:
 
 <br/><br/>
 ## 🐳 Step 1: Adding the integration to Home Assistant
+<br/>
 
-**Automatic:**
+**Automatic installation:**
 
 The integration is available on HACS as a default repository:
 
@@ -15,7 +16,7 @@ The integration is available on HACS as a default repository:
 1. Install the integration.
 2. Restart Home-Assistant, proceed with next step 'configuration'.
 
-**Manual:**
+**Manual installation:**
 
 1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
 2. Copy the folder `custom_components/helios_vallox_ventilation` into your HA /config directory.
