@@ -18,7 +18,7 @@ The integration is available on HACS as a default repository:
 
 **Manual:**
 
-1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_ugreen-nas).
+1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
 2. Copy the folder `custom_components/ugreen` into your HA installation.
 3. Restart Home-Assistant, proceed with next step 'configuration'.
 
