@@ -13,7 +13,7 @@
 * [Selecting where to wire](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#selecting-the-best-access-method)
 * [The actual wiring](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#doing-the-actual-wiring)
 
-## [Home Assistant](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup-within-HA)
+## [Home Assistant](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup)
 * [Installation & setup](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup-within-HA)
 * [Writing values, automations](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)
 * [Dashboard widgets / cards](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards)
