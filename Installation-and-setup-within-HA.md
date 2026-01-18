@@ -1,7 +1,7 @@
 The installation consists of the follwing steps:
 - Adding the integration to Home Assistant.
 - Configuration of the settings.
-- Optional: Addind the example dashboard.
+- Optional step 3: Adding the example dashboard.
 
 
 ## 🐳 Step 1: Adding the integration to Home Assistant
