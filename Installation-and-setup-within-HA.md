@@ -12,9 +12,8 @@ The integration is available on HACS as a default repository:
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)
 
-1. Filter for the 'UGreen' integration in HACS (if you didn't use the button above).
-2. Install the integration.
-3. Restart Home-Assistant, proceed with next step 'configuration'.
+1. Install the integration.
+2. Restart Home-Assistant, proceed with next step 'configuration'.
 
 **Manual:**
 
