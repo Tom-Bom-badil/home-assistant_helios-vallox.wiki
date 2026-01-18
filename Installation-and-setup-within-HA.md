@@ -3,7 +3,7 @@ The installation consists of the follwing steps:
 - Configuration of the settings.
 - Optional step 3: Adding the example dashboard.
 
-
+<br/><br/>
 ## 🐳 Step 1: Adding the integration to Home Assistant
 
 **Automatic:**
@@ -22,6 +22,8 @@ The integration is available on HACS as a default repository:
 2. Copy the folder `custom_components/helios_vallox_ventilation` into your HA /config directory.
 3. Restart Home-Assistant, proceed with next step 'configuration'.
 
+
+<br/><br/>
 ## 🐳 Step 2: Configuration of the settings
 
 ### **2.1 Adding the necessary settings to `configuration.yaml`
