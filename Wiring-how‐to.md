@@ -32,7 +32,7 @@ At a minimum, you need to connect:
 - B- of the RS485 bus → B- data port of your LAN/WiFi adapter.
 
 Optional Connections:
-- M (Ground/GND/Shield) → Can optionally be connected to the wire shield or a separate wire.
-- + and - → 24V power supply for remotes. Useful if your LAN/WiFi adapter supports it (either directly or via a DC/DC step-down converter). No external power supply would be needed. The '-' may correspond to 'GND' of the adapters power supply terminal, check the docs for that. !!! Please do not mix it up with GND of the bus. !!!
+- `M` (Ground/GND/Shield) → Can optionally be connected to the wire shield or a separate wire.
+- `+` and `-` → 24V power supply for remotes. Useful if your LAN/WiFi adapter supports it (either directly or via a DC/DC step-down converter). No external power supply would be needed. The '-' may correspond to 'GND' of the adapters power supply terminal, check the docs for that. !!! Please do not mix it up with GND of the bus. !!!
 
 Hint: I successfully ran an adapter 100% stable for over 10 years using just a spare 20 cm _**NYM 5x 1.5 mm²**_ cable (=standard electrical cabling as it is residing in your walls) - no shield, termination, or any additional connections. On short distance, you really do not need special cables here.
