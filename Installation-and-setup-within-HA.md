@@ -19,7 +19,7 @@ The integration is available on HACS as a default repository:
 **Manual:**
 
 1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
-2. Copy the folder `custom_components/ugreen` into your HA installation.
+2. Copy the folder `custom_components/helios_vallox_ventilation` into your HA /config directory.
 3. Restart Home-Assistant, proceed with next step 'configuration'.
 
 ## 🐳 Step 2: Configuration of the settings
