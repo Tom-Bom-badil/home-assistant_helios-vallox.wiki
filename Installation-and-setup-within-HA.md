@@ -24,8 +24,7 @@ The integration is available on HACS as a default repository:
 
 <br/><br/>
 ## 🐳 Step 2: Configuration of the settings
-
-<br/><br/>
+<br/>
 ### 2.1 Adding the necessary settings to `configuration.yaml`
 
 The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary. To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
