@@ -4,7 +4,7 @@ If you are not an electrical or electronics engineer or do not have practical ex
 
 Why?
 
-Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring or accidental contact between +24V and the bus ports WILL damage the electronics of your ventilation system. Always disconnect the device from mains power before starting any wiring or connections - **make sure you pull the plug!**
+Connecting the 24V internal supply to the wrong terminal is not a matter of trial and error. Incorrect wiring or accidental contact between +24V and the bus ports _**WILL INSTANTLY DAMAGE**_ the electronics of your ventilation system. Always disconnect the device from mains power before starting any wiring or connections - **make sure you pull the plug!**
 
 This is not a joke - I am aware of at least two cases where even a very brief contact between the +24V power line and an RS485 data/bus cable caused irreparable damage to the bus controllers, both on the main remote and the mainboard.
 <br/><br/>
