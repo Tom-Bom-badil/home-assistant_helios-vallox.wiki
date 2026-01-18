@@ -25,7 +25,8 @@ The integration is available on HACS as a default repository:
 <br/><br/>
 ## 🐳 Step 2: Configuration of the settings
 
-### **2.1 Adding the necessary settings to `configuration.yaml`
+<br/><br/>
+### 2.1 Adding the necessary settings to `configuration.yaml`
 
 The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary. To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
 
@@ -68,7 +69,8 @@ homeassistant:      # watch out - in most cases, this key already exists!
 
 </details>
 
-### **2. Configuring the RS485-to-LAN/WiFi Adapter and optional settings in secrets.yaml**
+<br/><br/>
+### 2.2 Configuring the RS485-to-LAN/WiFi Adapter and optional settings in secrets.yaml
 
 Copy/paste the following and specify the IP and port of your RS485 adapter in **`secrets.yaml`** (also located in the HA root). Adjust the values to match your setup:
 
