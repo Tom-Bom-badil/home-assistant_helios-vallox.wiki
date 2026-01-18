@@ -2,9 +2,11 @@
 
 This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. It is based on my old [SmartHomeNG Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in 24/7 use since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
-![image](https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d)
+<br/><img width=100% alt="pic1" src="https://github.com/user-attachments/assets/0628f75e-3c4b-4377-a5bd-18d40fefc75d" />
 
-![image](https://github.com/user-attachments/assets/62c0f5f4-c734-47dc-bd91-90157f45e3f3)
+<br/><img width=100% alt="pic2" src="https://github.com/user-attachments/assets/73d53c99-5a01-43ab-8190-f305bbff503c" />
+
+<br/><img width=100% alt="pic3" src="https://github.com/user-attachments/assets/e686c02f-8eb3-4fa0-8f01-034c5d68046d" />
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
@@ -28,7 +30,7 @@ Over the years, users have installed the plugin on various models from both manu
 
 The integration implements bi-directional communication for reading and writing registers and coils. Additional registers can be added without programming - simply include them in the configuration files (e.g., for individual CO<sub>2</sub> and humidity sensor setups).
 
-A writing service with register and data validation ensures safe control of your ventilation using standard HA automations. Want to have fresh air in your house every night at 3 a.m. for 30 minutes? Just click a boost ventilation together in the HA automations screen (see examples on the [Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)).
+A writing service with register and data validation ensures safe control of your ventilation using standard HA automations. Want to have fresh air in your house every night at 3 a.m. for 30 minutes? Just click a boost ventilation together in the HA automations screen (see examples [here on the Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)).
 
 A list of tested RS485-LAN/WiFi adapters allows you to plug everything together without soldering tiny add-on boards or step-down converters - no need for own experiments.
 
