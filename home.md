@@ -1,4 +1,3 @@
-## Introduction
 
 This is a Home Assistant integration that enables communication with specific Helios / Vallox ventilation systems via the built-in RS485 interface. It is based on my old [SmartHomeNG Helios plugin](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki), which has been in 24/7 use since 2014 in my previous home automation system with a Helios EC 300 Pro.
 
