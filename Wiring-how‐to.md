@@ -21,7 +21,7 @@ Wiring terminal schematics:
 <br/><br/>
 ![image](https://github.com/user-attachments/assets/80361bdd-1e21-49d8-aec8-f275e35bdbf2)   ![image](https://github.com/user-attachments/assets/370d0506-b919-4482-8d38-6777442f6cd9)<br/><br/><br/>
 ## Doing the actual wiring
-To get the bus connecting, you'll need:
+To get the bus connected, you'll need:
 - `A` of the RS485 bus → `A+` data port of your LAN/WiFi adapter.
 - `B` of the RS485 bus → `B-` data port of your LAN/WiFi adapter.
 
