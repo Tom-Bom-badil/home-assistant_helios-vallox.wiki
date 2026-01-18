@@ -1,45 +1,38 @@
-## **Installation Methods**
-
-There are two ways to install the integration:
-
-1. **Using HACS** - Install it as a custom/user-defined repository.
-2. **Manual Installation** - Copy all files manually.
-
-The configuration steps after installation are the same for both methods.
+The installation consists of the follwing steps:
+- Adding the integration to Home Assistant.
+- Configuration of the settings.
+- Optional: Addind the example dashboard.
 
 
-## **Installation via HACS**
+## 🐳 Step 1: Adding the integration to Home Assistant
 
-Just follow the normal **HACS** installation procedure - since 05/2025 the integration is officially listed on HACS as a default repository, so no special instructions for custom installation needed anymore.
+**Automatic:**
 
-**Hint:** _Do **NOT** restart Home Assistant after copying files, even if HA tells you so - we will do this after the configuration._
+The integration is available on HACS as a default repository:
 
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)
 
-## **Manual Installation**
+1. Filter for the 'UGreen' integration in HACS (if you didn't use the button above).
+2. Install the integration.
+3. Restart Home-Assistant, proceed with next step 'configuration'.
 
-1. Open the repository on [GitHub](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox).
-2. Download the repository as a ZIP file and extract it.
-3. Navigate to the folder:
-   **`custom-components/helios-vallox-ventilation`**
-4. Open **Home Assistant**, either via SMB/Samba or in an editor of your choice (e.g., **VS Code Server**).
-5. Create the following directory in your HA root:
-   **`<HA-Root>/custom-components/helios-vallox-ventilation`**
-6. Copy all files from **`custom-components/helios-vallox-ventilation`** from the ZIP into this new directory.
+**Manual:**
 
+1. Download the repository of the integration from [Github](https://github.com/Tom-Bom-badil/home-assistant_ugreen-nas).
+2. Copy the folder `custom_components/ugreen` into your HA installation.
+3. Restart Home-Assistant, proceed with next step 'configuration'.
 
-## **Configuration**
+## 🐳 Step 2: Configuration of the settings
 
-### **1. Adding the Integration to `configuration.yaml`**
+### **2.1 Adding the necessary settings to `configuration.yaml`
 
-The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary.
-
-To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
+The integration is pre-configured with a fixed number of known registers. Unless you have additional components (e.g., **CO₂** or **humidity sensors**), no further modifications are necessary. To ensure that Home Assistant loads the integration at startup, add the following entry to your **`configuration.yaml`** file in the HA root (no indentation, aligned to the left):
 
 ```yaml
 helios_vallox_ventilation:
   !include custom_components/helios_vallox_ventilation/vent_conf.yaml
 ```
-To prevent excessive log messages, we will now reduce the log level in **`configuration.yaml`** (if you already have log levels configured for other integrations, add this under the existing section):
+To prevent excessive log messages, reduce the log level next (if you already have log levels configured for other integrations, just add `helios_vallox: error`underneath the existing lines):
 
 ```yaml
 logger:
@@ -57,13 +50,22 @@ logger:
   
 </details>
 
-The final configuration step is optional: If you are planning to use the optional features, caculations and cards that come with the integration, add the following to your `configuration.yaml`:
+To enable the advanced features of the integration, now make sure the `user_conf.yaml` file is loaded on startup:
 
 ```yaml
 homeassistant:      # watch out - in most cases, this key already exists!
   packages:
     helios_vallox:  !include custom_components/helios_vallox_ventilation/user_conf.yaml
 ```
+
+<details>
+<summary>What to do if there is already a global `packages: !include_dir_named packages` in my configuration.yaml?</summary>
+
+  Unfortunately, some integration developers are a bit self-focused and require a global `packages: !include_dir_named packages` to be put in configuration.yaml to get their 'one-and-only' integration working. I consider this as a very rude behaviour, because it will limit other developers to define their own (more flexible) way to import packages.
+
+  If you find this line in your system, the only option is to manually copy the file `custom_components/helios_vallox_ventilation/user_conf.yaml` into the `/packages` directory. Note that you will loose the option of auto-updates to that file by then; HACS will _*only*_ update what it finds in custom_components (thats how HACS works; nothing I can do here). So you will have to keep this file updated by hand in case of future updates.
+
+</details>
 
 ### **2. Configuring the RS485-to-LAN/WiFi Adapter and optional settings in secrets.yaml**
 
