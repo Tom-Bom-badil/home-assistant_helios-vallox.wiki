@@ -1,8 +1,8 @@
 Over the years, I have tested various LAN adapters. Below is a list of those that I successfully configured, along with their setup options. All of them have been tested to work reliably in both serial mode and socket mode.
 
-## ❌ Warning: USR DR-164
+## ❗ Warning: USR DR-164 ❗
 
-There are several reports on this specific adaptor. So far, nobody got it working, for unknown reasons. I'm a big fan of the 'USR Lipstick' models (and have it running myself on my production system), but this specific one seems odd. Stay away. If Wifi is a must-have: Go for the Elfin EW11A instead.
+There are several reports on this specific adaptor. So far, nobody got it working, for unknown reasons. I'm a big fan of the 'USR Lipstick' models (and have a wired one running myself on my production system), but this specific Wifi model seems odd. Stay away. If Wifi is a must-have: Go for the Elfin EW11A instead.
 
 ## ✅ USR TCP232-304
 
