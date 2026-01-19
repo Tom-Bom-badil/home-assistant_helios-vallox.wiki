@@ -34,7 +34,7 @@ All three are installable by HACS, so installation is quick and should proceed w
 
 Create the destination folder by hand, as it is not there by default. You can either use your HA editor and do it step-by-step, or use the following shell command: `mkdir -p /config/www/community/helios_vallox_ventilation`
 
-Click [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/docs_and_snippets/helios_vallox-www-pictures.zip) to go to a zip file on Guthub that contains all pictures. Choose 'Download' from the '...' (=More file actions) menu on the top-right of the screen. Open the .zip and copy the files over to the destination folder you have created.
+Click [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/docs_and_snippets/helios_vallox-www-pictures.zip) to go to a zip file on Github that contains all pictures. Choose 'Download' from the '...' (=More file actions) menu on the top-right of the screen. Open the .zip and copy the files over to the destination folder you have created.
 
 <br/><br/>
 
