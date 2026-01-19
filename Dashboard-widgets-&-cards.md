@@ -30,18 +30,11 @@ All three are installable by HACS, so installation is quick and should proceed w
 
 ## ✅ Step 2: Clone the background pictures
 
-All pictures from [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/tree/main/www/community/helios_vallox_ventilation) need to go into HA's `/config/www/community/helios_vallox_ventilation` folder.
+👉  All pictures need to go exactly into this destination folder: `/config/www/community/helios_vallox_ventilation`
 
-👉 **Either semi-automatically:**<br/>Open a HA shell (e.g. in VS Code Editor, right-click any file, open integrated terminal here) and run the following commands:
+Create the destination folder by hand, as it is not there by default. You can either use your HA editor and do it step-by-step, or use the following shell command: `mkdir -p /config/www/community/helios_vallox_ventilation`.
 
-```shell
-mkdir -p /config/www/community/helios_vallox_ventilation
-cd /config/www/community/helios_vallox_ventilation
-wget -r -np -nH https://raw.githubusercontent.com/Tom-Bom-badil/home-assistant_helios-vallox/main/www/community/helios_vallox_ventilation/
-```
-
-👉 **Or manually:**<br/>Likely you'll need to create the destination folder `/config/www/community/helios_vallox_ventilation` by hand, as it is not there by default.
-Then either download the pics one-by-one and copy them over, or download the project's ZIP file from github to get them all at once.
+Click [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/docs_and_snippets/helios_vallox-www-pictures.zip) to go to a zip file on Guthub that contains all pictures. Choose 'Download' from the '...' (=More file actions) menu on the top-right of the screen. Open the .zip and copy the files over to the destination folder you have created.
 
 <br/><br/>
 
