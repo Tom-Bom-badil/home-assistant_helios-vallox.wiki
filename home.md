@@ -9,19 +9,20 @@ This is a Home Assistant integration that enables communication with specific He
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
 
-| **Active installations**        | **_Should_ work**           |
+| **Confirmed installations**        | **_Should_ work**           |
 |--------------------------------|------------------------------|
-| Helios EC 200 Pro R/L          | Vallox 096 SE                |
-| Helios EC 300 Pro R/L          | Vallox 110 SE                |
-| Helios EC 500 Pro R/L          | Vallox 121 SE *              |
-| Vallox 090 SE                  | Vallox 150 SE                |
-| Vallox 910 SE                  | Vallox 270 SE                |
-| Vallox Digit SE                | Vallox Digit SE 2            |
-| Vallo Plus 350 SE              | Vallo Plus 500 SE            |
-| Vallo Plus 510 SE              |                              |
-| Vallox 130D **                 |                              |
+| Helios EC 200 Pro R/L          | Vallox 110 SE                |
+| Helios EC 300 Pro R/L          | Vallox 121 SE *              |
+| Helios EC 500 Pro R/L          | Vallox 150 SE                |
+| Vallox 130D **                 | Vallox 270 SE                |
+| Vallox 090 SE                  | Vallo Plus 500 SE            |
+| Vallox 096 SE                  | Vallox Digit SE 2            |
 | Vallox 080SE                   |                              |
 | Vallox 145SE                   |                              |
+| Vallox 910 SE                  |                              |
+| Vallox Digit SE                |                              |
+| Vallo Plus 350 SE              |                              |
+| Vallo Plus 510 SE              |                              |
 
 <sub><sup>*</sup> both both versions with and without front heating module<br/></sub>
 <sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
