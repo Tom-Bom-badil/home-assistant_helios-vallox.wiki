@@ -7,26 +7,15 @@ This is a Home Assistant integration that enables communication with specific He
 
 <br/><img width=100% alt="pic3" src="https://github.com/user-attachments/assets/e686c02f-8eb3-4fa0-8f01-034c5d68046d" />
 
-Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol:
+Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol.
 
-| **Confirmed installations**        | **_Should_ work**           |
-|--------------------------------|------------------------------|
-| Helios EC 200 Pro R/L          | Vallox 110 SE                |
-| Helios EC 300 Pro R/L          | Vallox 121 SE *              |
-| Helios EC 500 Pro R/L          | Vallox 150 SE                |
-| Vallox 130D **                 | Vallox 270 SE                |
-| Vallox 090 SE                  | Vallo Plus 500 SE            |
-| Vallox 096 SE                  | Vallox Digit SE 2            |
-| Vallox 080SE                   |                              |
-| Vallox 145SE                   |                              |
-| Vallox 910 SE                  |                              |
-| Vallox Digit SE                |                              |
-| Vallo Plus 350 SE              |                              |
-| Vallo Plus 510 SE              |                              |
+**Confirmed installations:** _`Helios EC 200 Pro R/L`, `Helios EC 300 Pro R/L`, `Helios EC 500 Pro`, `Vallox 130D *`, `Vallox 080SE`, `Vallox 090SE`, `Vallox 096SE`, `Vallox 145SE`, `Vallox 910SE`, `Vallox Digit SE`, `Vallo Plus 350SE`, `Vallo Plus 510SE`._
 
-<sub><sup>*</sup> both versions with and without front heating module<br/></sub>
-<sub><sup>**</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses</sub>
+**Should_ work:** _`Vallox 110SE / 121SE ** / 150 SE / 270SE`, `Vallox Digit SE2`, `Vallox ValloPlus SE500`.<br/>
+(Please report back if you got the integration running on one of these models, thanks in advance!)_
 
+<sub><sup>*</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses, see [old wiki](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki).</sub><br/>
+<sub><sup>**</sup> both versions with and without front heating module<br/></sub>
 
 The integration implements bi-directional communication for reading and writing registers and coils. Additional registers can be added without programming - simply include them in the configuration files (e.g., for individual CO<sub>2</sub> and humidity sensor setups).
 
