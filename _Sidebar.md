@@ -19,7 +19,7 @@
 * [Example dashboard](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards)
 
 ## [Appendix](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
-* [Tested RS485 adaptors](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
+* [Tested RS485 converters](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
 * [Tinkerer's corner](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Tinkerer's-corner)
 * [DIN 1946‐6 norm](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/The-DIN-1946%E2%80%906-norm)
 * [Project history](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/History-of-this-project)
