@@ -71,13 +71,16 @@ The configuration is similar to the other USR model that I have in use since man
 ## ✅ Elfin EW11A
 
 [![Generic badge](https://img.shields.io/badge/External_power_supply-Yes-green.svg)](https://shields.io/)
-[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-probably-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Runs_on_bus_power-Yes-green.svg)](https://shields.io/)
 [![Generic badge](https://img.shields.io/badge/Native_RS485-Yes-green.svg)](https://shields.io/)
 <sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](http://www.hi-flying.com/elfin-ew10-elfin-ew11)</sup>
 
-I didn't test this one myself, so I cannot provide screenshots on it's configuration. But several users have reported it working out-of-the-box (sometimes with a bit of jitter on the bus, which the integration filters out anyways, so no big deal). For the time being, this adaptor seems to be your best option if you are opting for Wifi.
+I didn't test this one myself, so I cannot provide screenshots on it's configuration. But several users have reported it is working out-of-the-box (sometimes with a bit of jitter on the bus, which the integration filters out anyways, so no big deal). For the time being, this adaptor seems to be your best option if you are opting for Wifi.
 
-Important: I didn't get any reports yet whether the adaptor can be bus-powered or not. Official maker specifications indicate that it is approved to run on 5...18V only, but some reports at least indicate that it also runs on the 24V bus power.
+~~Important: I didn't get any reports yet whether the adaptor can be bus-powered or not. Official maker specifications indicate that it is approved to run on 5...18V only, but some reports at least indicate that it also runs on the 24V bus power.~~
+
+> [!IMPORTANT]
+> _**Before ordering your adaptor**_ -and if you are planning to run it on bus power- please make sure to read the comment of @honkasalo on the two different models with different voltages (see [discussion #38](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/38)). Thanks for reporting, honkasalo!
 
 ## ⚠️ ESP-based converters
 
@@ -100,3 +103,6 @@ Alternatively, you can of course use an external 5V power supply, as I did in th
 ![image](https://github.com/user-attachments/assets/03e7f033-76f8-4344-bdca-6cb1c5830ee4)
 
 However, my preference is for a wired connection. Since I could not find a stable ESP-based integration that met my needs, I chose to stick with my own implementation using the adapters listed above.
+
+> [!NOTE]
+> We had recently the first ESP-based implementation of a Vallox device by using ESPHome and a virtual bridge firmware (ser2net - see [discussion #31](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/31#discussioncomment-15822330)).<br/>Also, as of HA version 2026.05, the HA Core has moved from pyserial to serialx, which will natively support those ser2net bridging features both in HA and ESPHome.<br/>This will be my next hardware project, based on a [Waveshare C6 w/ Display](https://www.waveshare.com/esp32-c6-lcd-1.47.htm), that will even be showing bus activity by using a wheel on the display. I'll update these docs as soon as I can come up with the final implementation.
