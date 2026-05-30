@@ -1,3 +1,5 @@
+## [🔥 Hot: New beta out 🔥](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
+
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
 * [What data can I get??](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-data-can-i-get)
