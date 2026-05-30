@@ -6,7 +6,7 @@
 ## Step 1: Clean up HA (de-installation of the old YAML-based version)
 - Edit your `configuration.yaml` and remove the integration from being loaded; also remove the `user_conf.yaml` from packages (make sure to delete the file manually from the `/packages` directory if you have copied it there during installation!):
 
-<p align="center"><img width=90% alt="image1" src="images/beta_v2026-06/conf_changes.png" /></p>
+<p align="center"><img width=90% src="images/beta_v2026-06/conf_changes.png" /></p>
 
 - Restart HA (normal restart); then go to 'Devices and Services' -> 'Entities' tab, filter for 'ventilation'; delete any remaining entities of the old integration (if any),
 - It is now recommended to reboot the Core (not HA only) at this point - this will let let HA auto-cleanup the registry and any remains.
@@ -222,6 +222,8 @@ button_card_templates:
 - Delete _ALL_ auto-created YAML,
 - Click the text below to open the new page code, use the button to the right to copy the entire code to your clipboard at once,
 - Paste into the HA page YAML, save, done.
+
+<br/>
 
 <details>
 <summary>Click here to show / hide the page code - use the button to the right to copy</summary>
@@ -2113,9 +2115,9 @@ sections:
               color: "#DAA520"
     column_span: 2
 ```
+</details>
 
----
-
+<br/><br/>
 
 ## Further notes, Q&A
 
@@ -2130,3 +2132,19 @@ sections:
 > - **Backend set to en_US** → _All_ users will see entity names in English.
 >
 > There is no easy, standard Home Assistant solution to display different entity names per user setting or browser setting on the same HA system. All users share the same entity names based on the backend's system language setting. Also, note that entity names might be cached internally by Home Assistant; for changing it to another language, it might be necessary to delete and re-add the entire integration (with a HA reboot in between).
+>
+> **PLEASE MAKE SURE TO REPORT BACK IF YOU NEED FURTHER LANGUAGES IN THE INTEGRATION!**
+
+> [!NOTE]
+> **Soft-boost by remote control (example dashboard)**<br/>
+> Note that I am still working on bringing back 'page 3' of the remote (the soft-boost function). That one is not available in the beta and still broken.
+>
+> <img width="600px" src="images/beta_v2026-06/remote_1.png" />
+
+> [!NOTE]
+> **Multiple ventilation units (example dashboard)**<br/>
+> There is a new selector on top of the remote control - this one auto-populates all known ventilation units. By selecting any of them, it will switch the ENTIRE DASHBOARD (including the remote itself with all its control buttons) to that particular device.
+>
+> Note that in the later release, this select will only be shown when multiple units are in fact detected; if only a single unit is found, visibility will be toggled off.
+>
+> <img width="600px" src="images/beta_v2026-06/remote_2.png" />
