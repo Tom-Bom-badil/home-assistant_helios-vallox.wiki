@@ -222,6 +222,7 @@ button_card_templates:
 - Delete _ALL_ auto-created YAML,
 - Click the text below to open the new page code, use the button to the right to copy the entire code to your clipboard at once,
 - Paste into the HA page YAML, save, done.
+- You may have to refresh the view multiple times, or even clear/hard reload page cache to make all changes appear.
 
 <br/>
 
