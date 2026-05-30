@@ -12,7 +12,7 @@
 - It is now recommended to reboot the Core (not HA only) at this point - this will let let HA auto-cleanup the registry and any remains.
 
 ## Step 2: Update the integration
-- Most simple way is by pressing Ctrl + clicking this button here:<br/>[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)<br/>(_OR_ open HACS manually, filter for 'helios' and select the Helios/Vallox integration)
+- Most simple way is by pressing _Ctrl_ and clicking this button here:<br/>[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)<br/>(_OR_ open HACS manually, filter for 'helios' and select the Helios/Vallox integration)
 - click the three-dot menu on the top-right, choose 'Update information',
 - click that three-dot menu again and choose '(Re)Download',
 - a window will appear that lets you choose from all available releases,
@@ -21,7 +21,7 @@
 
 ## Step 3: Add your ventilation(s)
 
-- Most simple way is by pressing Ctrl + clicking this button here:<br/>[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=helios_vallox_ventilation)<br/>(_OR_ go to 'Settings' → 'Devices and Services' → '+ Add integration' button → Filter for 'helios' → Click the `Helios/Vallox` integration),<br/><br/>
+- Most simple way is by pressing _Ctrl_ and clicking this button here:<br/>[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=helios_vallox_ventilation)<br/>(_OR_ go to 'Settings' → 'Devices and Services' → '+ Add integration' button → Filter for 'helios' → Click the `Helios/Vallox` integration),<br/><br/>
 - the new config flow will guide you now through the setup:<br/><br/>
   - **Step 3.1:**<br/><img width="600px" src="images/beta_v2026-06/step1.png" />
 
