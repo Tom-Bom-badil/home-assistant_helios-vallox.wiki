@@ -2135,13 +2135,17 @@ sections:
 >
 > **PLEASE MAKE SURE TO REPORT BACK IF YOU NEED FURTHER LANGUAGES IN THE INTEGRATION!**
 
-> [!NOTE]
+<br/><br/>
+
+> [!WARNING]
 > **Soft-boost by remote control (example dashboard)**<br/>
 > Note that I am still working on bringing back 'page 3' of the remote (the soft-boost function). That one is not available in the beta and still broken.
 >
 > <img width="600px" src="images/beta_v2026-06/remote_1.png" />
 
-> [!NOTE]
+<br/><br/>
+
+> [!TIP]
 > **Multiple ventilation units (example dashboard)**<br/>
 > There is a new selector on top of the remote control - this one auto-populates all known ventilation units. By selecting any of them, it will switch the ENTIRE DASHBOARD (including the remote itself with all its control buttons) to that particular device.
 >
