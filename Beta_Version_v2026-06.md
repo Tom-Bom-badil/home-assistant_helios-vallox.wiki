@@ -310,8 +310,8 @@ sections:
                   const defaults = {
                     de: {
                       temp_titles: ["Außenluft", "Zuluft", "Abluft", "Fortluft"],
-                      page2_title: "Lüftungsstufe setzen",
-                      page3_title: "Stoßlüftung / Reduzierte Lüftung",
+                      page2_title: "Stufe (lange drücken)",
+                      page3_title: "Alternative Stoßlüftung",
                       label_fanspeed: "Lüfterstufe",
                       label_minutes: "Minuten",
                       label_fireplace: "Kaminmodus",
@@ -322,8 +322,8 @@ sections:
                     },
                     en: {
                       temp_titles: ["Outdoor air", "Supply air", "Extract air", "Exhaust air"],
-                      page2_title: "Set fan speed",
-                      page3_title: "Boost / Reduced Air Timer",
+                      page2_title: "Fanspeed (hold to set)",
+                      page3_title: "Alternative timed boost",
                       label_fanspeed: "Fan speed",
                       label_minutes: "Minutes",
                       label_fireplace: "Fireplace mode",
@@ -334,8 +334,8 @@ sections:
                     },
                     fr: {
                       temp_titles: ["Air extérieur", "Air soufflé", "Air extrait", "Air rejeté"],
-                      page2_title: "Régler la vitesse",
-                      page3_title: "Minuterie Boost / Réduction",
+                      page2_title: "Niveau (appui long)",
+                      page3_title: "Boost alternatif",
                       label_fanspeed: "Vitesse du ventilateur",
                       label_minutes: "Minutes",
                       label_fireplace: "Mode cheminée",
@@ -346,8 +346,8 @@ sections:
                     },
                     es: {
                       temp_titles: ["Aire exterior", "Impulsión", "Extracción", "Expulsión"],
-                      page2_title: "Ajustar velocidad",
-                      page3_title: "Temporizador Boost / Reducción",
+                      page2_title: "Nivel (mantener)",
+                      page3_title: "Boost alternativo",
                       label_fanspeed: "Velocidad del ventilador",
                       label_minutes: "Minutos",
                       label_fireplace: "Modo chimenea",
@@ -358,8 +358,8 @@ sections:
                     },
                     nl: {
                       temp_titles: ["Buitenlucht", "Toevoer", "Afvoer", "Uitblaas"],
-                      page2_title: "Ventilatiestand instellen",
-                      page3_title: "Boost / Verlaagd debiet timer",
+                      page2_title: "Stand (lang drukken)",
+                      page3_title: "Alternatieve boost",
                       label_fanspeed: "Ventilatiestand",
                       label_minutes: "Minuten",
                       label_fireplace: "Haardmodus",
@@ -370,8 +370,8 @@ sections:
                     },
                     da: {
                       temp_titles: ["Udeluft", "Tilluft", "Fraluft", "Afluft"],
-                      page2_title: "Indstil ventilationsniveau",
-                      page3_title: "Boost / Reduceret ventilation",
+                      page2_title: "Trin (hold nede)",
+                      page3_title: "Alternativ boost",
                       label_fanspeed: "Ventilationsniveau",
                       label_minutes: "Minutter",
                       label_fireplace: "Pejsetilstand",
@@ -382,8 +382,8 @@ sections:
                     },
                     sv: {
                       temp_titles: ["Uteluft", "Tilluft", "Frånluft", "Avluft"],
-                      page2_title: "Ställ in fläkthastighet",
-                      page3_title: "Boost / Reducerad ventilation",
+                      page2_title: "Nivå (håll in)",
+                      page3_title: "Alternativ forcering",
                       label_fanspeed: "Fläkthastighet",
                       label_minutes: "Minuter",
                       label_fireplace: "Eldstadsläge",
@@ -394,8 +394,8 @@ sections:
                     },
                     no: {
                       temp_titles: ["Uteluft", "Tilluft", "Avtrekksluft", "Avkastluft"],
-                      page2_title: "Still inn ventilasjonsnivå",
-                      page3_title: "Boost / Redusert ventilasjon",
+                      page2_title: "Trinn (hold inne)",
+                      page3_title: "Alternativ boost",
                       label_fanspeed: "Ventilasjonsnivå",
                       label_minutes: "Minutter",
                       label_fireplace: "Peismodus",
@@ -406,8 +406,8 @@ sections:
                     },
                     fi: {
                       temp_titles: ["Ulkoilma", "Tuloilma", "Poistoilma", "Jäteilma"],
-                      page2_title: "Aseta ilmanvaihtotaso",
-                      page3_title: "Tehostus / Vähennetty ilmanvaihto",
+                      page2_title: "Taso (pidä painettuna)",
+                      page3_title: "Vaihtoehtoinen tehostus",
                       label_fanspeed: "Ilmanvaihtotaso",
                       label_minutes: "Minuuttia",
                       label_fireplace: "Takkatila",
@@ -1133,6 +1133,7 @@ sections:
                           - color: black
                           - background: transparent
           - type: custom:button-card
+            name: info_speed_timer_buttons
             entity: none
             tap_action:
               action: null
@@ -1143,13 +1144,32 @@ sections:
               top: 27%
               left: 51%
               width: 73%
-              transform: translate(-50%, -50%)
             styles:
               card:
                 - background: transparent
                 - box-shadow: none
                 - padding: 8px
                 - min-height: 2em
+                - transform: |
+                    [[[
+                      const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const d = a.available_devices;
+                      const c = Array.isArray(d)
+                        ? d.length
+                        : d && typeof d === 'object'
+                          ? Object.keys(d).length
+                          : Array.isArray(a.options)
+                            ? a.options.length
+                            : 1;
+                      return c > 1 ? "translate(0%, 40%)" : "translate(0%, 0%)";
+                      /*********
+                        Documentation / screenshot helper (shows device select even with only 1 device):
+                        return c > 0 ? "translate(0%, 40%)" : "translate(0%, 0%)";
+                      
+                        Production:
+                        return c > 1 ? "translate(0%, 40%)" : "translate(0%, 0%)";
+                      **********/
+                    ]]]
               grid:
                 - grid-template-areas: "\"infobtn speedbtn timerbtn\""
                 - grid-template-columns: 1fr 1fr 1fr
@@ -1195,7 +1215,7 @@ sections:
           - type: custom:button-card
             entity: none
             style:
-              top: 17.5%
+              top: 19%
               left: 51%
               width: 73%
               transform: translate(-50%, -50%)
@@ -1215,6 +1235,27 @@ sections:
                 - padding: 0
                 - margin: 0
                 - border-radius: 0
+                - display: |
+                    [[[
+                      const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const d = a.available_devices;
+                      const c = Array.isArray(d)
+                        ? d.length
+                        : d && typeof d === 'object'
+                          ? Object.keys(d).length
+                          : Array.isArray(a.options)
+                            ? a.options.length
+                            : 1;
+                      return c > 1 ? "block" : "none";
+
+                      /*********
+                        Documentation / screenshot helper (shows device select even with only 1 device):
+                        return c > 0 ? "block" : "none";
+                      
+                        Production:
+                        return c > 1 ? "block" : "none";
+                      **********/
+                    ]]]
               grid:
                 - grid-template-areas: "\"device_select\""
                 - grid-template-columns: 1fr
