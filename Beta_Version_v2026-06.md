@@ -233,8 +233,8 @@ button_card_templates:
 <summary>Click here to show / hide the page code - use the button to the right to copy</summary>
 
 ```yaml
-title: Vent Beta (2)
-path: vent-beta-2026-06-1-v2
+title: Vent Beta (3)
+path: vent-beta-2026-06-1-v3
 type: sections
 header: {}
 badges: []
@@ -316,9 +316,10 @@ sections:
                       label_minutes: "Minuten",
                       label_fireplace: "Kaminmodus",
                       boost_active: "Aktiv",
-                      boost_back_to_speed_prefix: 'Zurück zu Lüfterstufe "',
-                      boost_back_to_speed_suffix: '" in',
-                      label_selected_device: "Ausgewählte Lüftungsanlage"
+                      boost_back_to_speed_prefix: 'Zurück zu Lüfterstufe ',
+                      boost_back_to_speed_suffix: ' in',
+                      label_selected_device: "Ausgewählte Lüftungsanlage",
+                      label_cancel: "Abbrechen"
                     },
                     en: {
                       temp_titles: ["Outdoor air", "Supply air", "Extract air", "Exhaust air"],
@@ -328,9 +329,10 @@ sections:
                       label_minutes: "Minutes",
                       label_fireplace: "Fireplace mode",
                       boost_active: "Active",
-                      boost_back_to_speed_prefix: 'Back to fan speed "',
-                      boost_back_to_speed_suffix: '" in',
-                      label_selected_device: "Selected ventilation unit"
+                      boost_back_to_speed_prefix: 'Back to fan speed ',
+                      boost_back_to_speed_suffix: ' in',
+                      label_selected_device: "Selected ventilation unit",
+                      label_cancel: "Cancel"
                     },
                     fr: {
                       temp_titles: ["Air extérieur", "Air soufflé", "Air extrait", "Air rejeté"],
@@ -340,9 +342,10 @@ sections:
                       label_minutes: "Minutes",
                       label_fireplace: "Mode cheminée",
                       boost_active: "Actif",
-                      boost_back_to_speed_prefix: 'Retour à la vitesse "',
-                      boost_back_to_speed_suffix: '" dans',
-                      label_selected_device: "Unité de ventilation sélectionnée"
+                      boost_back_to_speed_prefix: 'Retour à la vitesse ',
+                      boost_back_to_speed_suffix: ' dans',
+                      label_selected_device: "Unité de ventilation sélectionnée",
+                      label_cancel: "Annuler"
                     },
                     es: {
                       temp_titles: ["Aire exterior", "Impulsión", "Extracción", "Expulsión"],
@@ -352,9 +355,10 @@ sections:
                       label_minutes: "Minutos",
                       label_fireplace: "Modo chimenea",
                       boost_active: "Activo",
-                      boost_back_to_speed_prefix: 'Volver a velocidad "',
-                      boost_back_to_speed_suffix: '" en',
-                      label_selected_device: "Unidad de ventilación seleccionada"
+                      boost_back_to_speed_prefix: 'Volver a velocidad ',
+                      boost_back_to_speed_suffix: ' en',
+                      label_selected_device: "Unidad de ventilación seleccionada",
+                      label_cancel: "Cancelar"
                     },
                     nl: {
                       temp_titles: ["Buitenlucht", "Toevoer", "Afvoer", "Uitblaas"],
@@ -364,9 +368,10 @@ sections:
                       label_minutes: "Minuten",
                       label_fireplace: "Haardmodus",
                       boost_active: "Actief",
-                      boost_back_to_speed_prefix: 'Terug naar stand "',
-                      boost_back_to_speed_suffix: '" over',
-                      label_selected_device: "Geselecteerde ventilatie-unit"
+                      boost_back_to_speed_prefix: 'Terug naar stand ',
+                      boost_back_to_speed_suffix: ' over',
+                      label_selected_device: "Geselecteerde ventilatie-unit",
+                      label_cancel: "Annuleren"
                     },
                     da: {
                       temp_titles: ["Udeluft", "Tilluft", "Fraluft", "Afluft"],
@@ -376,9 +381,10 @@ sections:
                       label_minutes: "Minutter",
                       label_fireplace: "Pejsetilstand",
                       boost_active: "Aktiv",
-                      boost_back_to_speed_prefix: 'Tilbage til ventilationsniveau "',
-                      boost_back_to_speed_suffix: '" om',
-                      label_selected_device: "Valgt ventilationsenhed"
+                      boost_back_to_speed_prefix: 'Tilbage til ventilationsniveau ',
+                      boost_back_to_speed_suffix: ' om',
+                      label_selected_device: "Valgt ventilationsenhed",
+                      label_cancel: "Annuller"
                     },
                     sv: {
                       temp_titles: ["Uteluft", "Tilluft", "Frånluft", "Avluft"],
@@ -388,9 +394,10 @@ sections:
                       label_minutes: "Minuter",
                       label_fireplace: "Eldstadsläge",
                       boost_active: "Aktiv",
-                      boost_back_to_speed_prefix: 'Tillbaka till fläkthastighet "',
-                      boost_back_to_speed_suffix: '" om',
-                      label_selected_device: "Vald ventilationsenhet"
+                      boost_back_to_speed_prefix: 'Tillbaka till fläkthastighet ',
+                      boost_back_to_speed_suffix: ' om',
+                      label_selected_device: "Vald ventilationsenhet",
+                      label_cancel: "Avbryt"
                     },
                     no: {
                       temp_titles: ["Uteluft", "Tilluft", "Avtrekksluft", "Avkastluft"],
@@ -400,9 +407,10 @@ sections:
                       label_minutes: "Minutter",
                       label_fireplace: "Peismodus",
                       boost_active: "Aktiv",
-                      boost_back_to_speed_prefix: 'Tilbake til ventilasjonsnivå "',
-                      boost_back_to_speed_suffix: '" om',
-                      label_selected_device: "Valgt ventilasjonsenhet"
+                      boost_back_to_speed_prefix: 'Tilbake til ventilasjonsnivå ',
+                      boost_back_to_speed_suffix: ' om',
+                      label_selected_device: "Valgt ventilasjonsenhet",
+                      label_cancel: "Avbryt"
                     },
                     fi: {
                       temp_titles: ["Ulkoilma", "Tuloilma", "Poistoilma", "Jäteilma"],
@@ -412,9 +420,10 @@ sections:
                       label_minutes: "Minuuttia",
                       label_fireplace: "Takkatila",
                       boost_active: "Aktiivinen",
-                      boost_back_to_speed_prefix: 'Takaisin ilmanvaihtotasolle "',
-                      boost_back_to_speed_suffix: '" kuluttua',
-                      label_selected_device: "Valittu ilmanvaihtolaite"
+                      boost_back_to_speed_prefix: 'Takaisin ilmanvaihtotasolle ',
+                      boost_back_to_speed_suffix: ' kuluttua',
+                      label_selected_device: "Valittu ilmanvaihtolaite",
+                      label_cancel: "Peruuta"
                     }
                   };
                   const data = {
@@ -843,6 +852,7 @@ sections:
                     - font-weight: 600
                     - text-align: center
               - type: custom:button-card
+                triggers_update: all
                 style:
                   top: 58%
                   left: 50%
@@ -879,8 +889,15 @@ sections:
                   boost_settings:
                     card:
                       type: custom:button-card
+                      triggers_update: all
+                      show_icon: false
+                      show_state: false
+                      show_name: true
                       name: |
                         [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
+
                           const KEY="helios.i18n.display";
                           let s = {};
                           try {
@@ -888,17 +905,25 @@ sections:
                             const lang = d?.lang || "de";
                             s = d?.strings?.[lang] || d?.strings?.de || {};
                           } catch (e) {}
-                          if(states['input_boolean.ventilation_manual_boost_active'].state === 'on') {
-                            const orig = parseInt(states['input_number.ventilation_manual_boost_original_fanspeed'].state);
+
+                          if (active) {
+                            const remaining = states[`sensor.${slug}_softboost_remaining`];
+                            const orig = remaining?.attributes?.original_fanspeed ?? '–';
+                            const level = remaining?.attributes?.level
+                              ?? states[`number.${slug}_softboost_level`]?.state
+                              ?? '–';
+
                             return '<h1 style="margin-top: -0.2em; margin-bottom: 0.25em;">' +
                                     (s.boost_active || "Active") +
+                                    ' (' + level + ')' +
                                    '</h1>' +
                                    '<div style="color: black; margin-top: -0.5em;">' +
-                                    (s.boost_back_to_speed_prefix || 'Back to fan speed "') +
+                                    (s.boost_back_to_speed_prefix || 'Back to fan speed ') +
                                     orig +
-                                    (s.boost_back_to_speed_suffix || '" in') +
+                                    (s.boost_back_to_speed_suffix || ' in') +
                                    '</div>';
                           }
+
                           return ' ';
                         ]]]
                       styles:
@@ -907,20 +932,33 @@ sections:
                               "fanspeed"
                               "duration"
                               "timer"
-                          - height: 7em
+                          - height: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? '10em'
+                                  : '7em';
+                              ]]]
                         card:
                           - background: none
                           - border-radius: 12px
                           - box-shadow: |
                               [[[
-                                if(states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                                  return 'inset 0px 0px 10px 2px #5CCA03'
-                                else
-                                  return 'none';
-                              ]]]          
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? 'inset 0px 0px 10px 2px #5CCA03'
+                                  : 'none';
+                              ]]]
                           - color: black
                           - border: 1px lightgrey solid
                           - margin-top: 10px
+                          - padding: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? '0'
+                                  : '14px 10px 5px 10px';
+                              ]]]
                         name:
                           - color: "#5CCA03"
                           - position: absolute
@@ -934,8 +972,10 @@ sections:
                             - background-color: transparent
                             - display: |
                                 [[[
-                                  if(states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                                    return 'none';
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'none'
+                                    : 'block';
                                 ]]]
                             - margin-left: 10px
                             - margin-right: 10px
@@ -944,114 +984,308 @@ sections:
                             - margin-top: 10px
                             - display: |
                                 [[[
-                                  if(states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                                    return 'none';
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'none'
+                                    : 'block';
                                 ]]]
                             - margin-left: 10px
                             - margin-right: 10px
                           timer:
-                            - color: black
                             - background: "#5CCA03"
-                            - border-radius: 12px
-                            - margin-left: 0.5em
-                            - margin-right: 0.5em
-                            - font-size: 2em
+                            - border-radius: 8px
+                            - margin-left: 1em
+                            - margin-right: 1em
+                            - margin-top: "-80px"
+                            - height: 2em
+                            - line-height: 1em
                             - display: |
                                 [[[
-                                  if(states['input_boolean.ventilation_manual_boost_active'].state === 'off')
-                                    return 'none';
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'block'
+                                    : 'none';
                                 ]]]
                       custom_fields:
                         fanspeed:
                           card:
-                            name: |
-                              [[[
-                                const KEY="helios.i18n.display";
-                                try {
-                                  const d = JSON.parse(localStorage.getItem(KEY));
-                                  const lang = d?.lang || "de";
-                                  const s = d?.strings?.[lang] || d?.strings?.de || {};
-                                  return s.label_fanspeed || "Fan speed";
-                                } catch (e) { return "Fan speed"; }
-                              ]]]
-                            type: tile
-                            entity: input_number.ventilation_manual_boost_level
-                            show_entity_picture: true
-                            hide_state: true
-                            features_position: inline
-                            features:
-                              - type: numeric-input
-                                style: buttons
-                            card_mod:
-                              style: |
-                                ha-card { 
-                                    background: #5CCA03;
-                                    color: black;
-                                    --primary-text-color: black;
-                                    --ha-card-border-radius: 12px;
-                                }
-                                ha-state-icon {
-                                  color: black;
-                                }
-                                ha-tile-icon {}
+                            type: custom:button-card
+                            triggers_update: all
+                            show_icon: false
+                            show_name: false
+                            show_state: false
+                            styles:
+                              card:
+                                - background: "#5CCA03"
+                                - color: black
+                                - border-radius: 12px
+                                - box-shadow: none
+                                - padding: 8px 10px
+                                - min-height: 52px
+                              grid:
+                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-columns: 44px 1fr 32px 42px 32px
+                                - align-items: center
+                                - column-gap: 0px
+                              custom_fields:
+                                icon:
+                                  - justify-self: center
+                                label:
+                                  - justify-self: center
+                                  - font-weight: 400
+                                  - font-size: 15px
+                                minus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 12px 0 0 12px
+                                  - width: 32px
+                                  - height: 42px
+                                value:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - width: 42px
+                                  - height: 42px
+                                  - line-height: 42px
+                                  - font-weight: bold
+                                  - font-size: 15px
+                                plus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 0 12px 12px 0
+                                  - width: 32px
+                                  - height: 42px
+                            custom_fields:
+                              icon: |
+                                [[[
+                                  return '<ha-icon icon="mdi:fan" style="width:30px;height:30px;color:black;"></ha-icon>';
+                                ]]]
+                              label: |
+                                [[[
+                                  const KEY="helios.i18n.display";
+                                  try {
+                                    const d = JSON.parse(localStorage.getItem(KEY));
+                                    const lang = d?.lang || "de";
+                                    const s = d?.strings?.[lang] || d?.strings?.de || {};
+                                    return s.label_fanspeed || "Fan speed";
+                                  } catch (e) { return "Fan speed"; }
+                                ]]]
+                              minus:
+                                card:
+                                  type: custom:button-card
+                                  name: −
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_level`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_level`]?.state ?? 8);
+                                          return Math.max(1, v - 1);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 24px
+                              value: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`number.${slug}_softboost_level`]?.state ?? '–';
+                                ]]]
+                              plus:
+                                card:
+                                  type: custom:button-card
+                                  name: +
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_level`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_level`]?.state ?? 8);
+                                          return Math.min(8, v + 1);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 22px
                         duration:
                           card:
-                            name: |
-                              [[[
-                                const KEY="helios.i18n.display";
-                                try {
-                                  const d = JSON.parse(localStorage.getItem(KEY));
-                                  const lang = d?.lang || "de";
-                                  const s = d?.strings?.[lang] || d?.strings?.de || {};
-                                  return s.label_minutes || "Minutes";
-                                } catch (e) { return "Minutes"; }
-                              ]]]
-                            type: tile
-                            entity: input_number.ventilation_manual_boost_time
-                            show_entity_picture: true
-                            hide_state: true
-                            features_position: inline
-                            features:
-                              - type: numeric-input
-                                style: buttons
-                            card_mod:
-                              style: |
-                                ha-card { 
-                                    background: #5CCA03;
-                                    color: black;
-                                    --primary-text-color: black;
-                                    --ha-card-border-radius: 12px;
-                                }
-                                ha-state-icon {
-                                  color: black;
-                                }
-                                ha-tile-icon {}
+                            type: custom:button-card
+                            triggers_update: all
+                            show_icon: false
+                            show_name: false
+                            show_state: false
+                            styles:
+                              card:
+                                - background: "#5CCA03"
+                                - color: black
+                                - border-radius: 12px
+                                - box-shadow: none
+                                - padding: 8px 10px
+                                - min-height: 52px
+                              grid:
+                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-columns: 44px 1fr 32px 42px 32px
+                                - align-items: center
+                                - column-gap: 0px
+                              custom_fields:
+                                icon:
+                                  - justify-self: center
+                                label:
+                                  - justify-self: center
+                                  - font-weight: 400
+                                  - font-size: 15px
+                                minus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 12px 0 0 12px
+                                  - width: 32px
+                                  - height: 42px
+                                value:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - width: 42px
+                                  - height: 42px
+                                  - line-height: 42px
+                                  - font-weight: bold
+                                  - font-size: 15px
+                                plus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 0 12px 12px 0
+                                  - width: 32px
+                                  - height: 42px
+                            custom_fields:
+                              icon: |
+                                [[[
+                                  return '<ha-icon icon="mdi:clock" style="width:30px;height:30px;color:black;"></ha-icon>';
+                                ]]]
+                              label: |
+                                [[[
+                                  const KEY="helios.i18n.display";
+                                  try {
+                                    const d = JSON.parse(localStorage.getItem(KEY));
+                                    const lang = d?.lang || "de";
+                                    const s = d?.strings?.[lang] || d?.strings?.de || {};
+                                    return s.label_minutes || "Minutes";
+                                  } catch (e) { return "Minutes"; }
+                                ]]]
+                              minus:
+                                card:
+                                  type: custom:button-card
+                                  name: −
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_duration`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_duration`]?.state ?? 90);
+                                          return Math.max(15, v - 15);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 24px
+                              value: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`number.${slug}_softboost_duration`]?.state ?? '–';
+                                ]]]
+                              plus:
+                                card:
+                                  type: custom:button-card
+                                  name: +
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_duration`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_duration`]?.state ?? 90);
+                                          return Math.min(90, v + 15);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 22px
                         timer:
                           card:
-                            type: tile
-                            entity: timer.ventilation_manual_boost_timer
-                            name: " "
-                            show_entity_picture: false
+                            type: custom:button-card
+                            show_icon: false
                             show_name: false
-                            card_mod:
-                              style: |
-                                ha-card {
-                                  color: black;
-                                  background: none;
-                                  border: none;
-                                  box-shadow: none;
-                                  padding: 0;
-                                  display: flex;
-                                  text-align: center;
-                                  justify-content: center;
-                                  align-items: center;
-                                }
-                                ha-state-icon,
-                                ha-tile-icon,
-                                ha-tile-name,
-                                ha-progress-bar {
-                                  display: none !important;
-                                }
+                            show_state: true
+                            entity: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return `sensor.${slug}_softboost_remaining`;
+                              ]]]
+                            styles:
+                              card:
+                                - background: transparent
+                                - border: none
+                                - box-shadow: none
+                                - padding: 0
+                              state:
+                                - color: white
+                                - font-size: 1.2em
+                                - margin-top: 0.2em
                   fireplace:
                     card:
                       type: custom:button-card
@@ -1065,7 +1299,11 @@ sections:
                             return s.label_fireplace || "Fireplace mode";
                           } catch (e) { return "Fireplace mode"; }
                         ]]]
-                      entity: input_boolean.ventilation_manual_boost_fireplace_mode
+                      entity: |
+                        [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          return `switch.${slug}_softboost_fireplace_mode`;
+                        ]]]
                       show_icon: true
                       show_name: true
                       show_state: false
@@ -1089,8 +1327,10 @@ sections:
                           - margin: 0px
                           - display: |
                               [[[
-                                if(states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                                  return 'none';
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? 'none'
+                                  : 'block';
                               ]]]
                         grid:
                           - grid-template-areas: "\"i n\""
@@ -1099,11 +1339,11 @@ sections:
                         icon:
                           - width: 30px
                           - margin-left: 10px
-                          - margin-right: 5px;
+                          - margin-right: 5px
                         name:
                           - justify-self: start
                           - align-self: center
-                          - font-weight: bold
+                          - font-weight: 500
                           - color: black
                           - line-height: 1
                           - padding-top: 2px
@@ -1118,20 +1358,41 @@ sections:
                         action: call-service
                         service: |
                           [[[
-                            return (states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                              ? 'script.ventilation_stop_manual_boost'
-                              : 'script.ventilation_start_manual_boost';
-                          ]]]        
+                            const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                            return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                              ? 'switch.turn_off'
+                              : 'switch.turn_on';
+                          ]]]
+                        target:
+                          entity_id: |
+                            [[[
+                              const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                              return `switch.${slug}_softboost_active`;
+                            ]]]
                       name: |
                         [[[
-                          return (states['input_boolean.ventilation_manual_boost_active'].state === 'on')
-                            ? '⏹ Stop'
-                            : 'Start ⏵';
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
+
+                          if (!active) return 'Start ⏵';
+
+                          const KEY="helios.i18n.display";
+                          try {
+                            const d = JSON.parse(localStorage.getItem(KEY));
+                            const lang = d?.lang || "de";
+                            const s = d?.strings?.[lang] || d?.strings?.de || {};
+                            return '⏹ ' + (s.label_cancel || "Cancel");
+                          } catch (e) {
+                            return '⏹ Cancel';
+                          }
                         ]]]
                       styles:
                         card:
                           - color: black
                           - background: transparent
+                          - border: none
+                          - box-shadow: none
+                          - margin-top: "-2px"
           - type: custom:button-card
             name: info_speed_timer_buttons
             entity: none
@@ -1478,6 +1739,1341 @@ sections:
                   --ha-card-border-radius: 0px;
                   --ha-card-border-width: 0px;
                 }
+      - type: picture-elements
+        name: Remote_Control
+        show_state: false
+        show_name: false
+        panel: true
+        image: /local/community/helios_vallox_ventilation/rc_background.png
+        card_mod:
+          style: |
+            ha-card { 
+              background: transparent;
+              --ha-card-border-color: rgba(0,0,0,0);
+              --ha-card-border-radius: 0px;
+              --ha-card-border-width: 0px;
+            }
+        elements:
+          - type: custom:button-card
+            name: __init_i18n__
+            show_name: false
+            show_icon: false
+            tap_action:
+              action: null
+            styles:
+              card:
+                - display: none
+            custom_fields:
+              init: |
+                [[[
+                  const KEY = "helios.i18n.display";
+                  const detectLang = () => {
+                    const l = (
+                      typeof hass !== "undefined" && hass?.language
+                        ? hass.language
+                        : navigator?.language || "en"
+                    ).toLowerCase().split("-")[0];
+                    if (l === "nb" || l === "nn") return "no";
+                    return ["de", "en", "fr", "es", "nl", "da", "sv", "no", "fi"].includes(l)
+                      ? l
+                      : "en";
+                  };
+                  const defaults = {
+                    de: {
+                      temp_titles: ["Außenluft", "Zuluft", "Abluft", "Fortluft"],
+                      page2_title: "Stufe (lange drücken)",
+                      page3_title: "Alternative Stoßlüftung",
+                      label_fanspeed: "Lüfterstufe",
+                      label_minutes: "Minuten",
+                      label_fireplace: "Kaminmodus",
+                      boost_active: "Aktiv",
+                      boost_back_to_speed_prefix: 'Zurück zu Lüfterstufe "',
+                      boost_back_to_speed_suffix: '" in',
+                      label_selected_device: "Ausgewählte Lüftungsanlage",
+                      label_cancel: "Abbrechen"
+                    },
+                    en: {
+                      temp_titles: ["Outdoor air", "Supply air", "Extract air", "Exhaust air"],
+                      page2_title: "Fanspeed (hold to set)",
+                      page3_title: "Alternative timed boost",
+                      label_fanspeed: "Fan speed",
+                      label_minutes: "Minutes",
+                      label_fireplace: "Fireplace mode",
+                      boost_active: "Active",
+                      boost_back_to_speed_prefix: 'Back to fan speed "',
+                      boost_back_to_speed_suffix: '" in',
+                      label_selected_device: "Selected ventilation unit",
+                      label_cancel: "Cancel"
+                    },
+                    fr: {
+                      temp_titles: ["Air extérieur", "Air soufflé", "Air extrait", "Air rejeté"],
+                      page2_title: "Niveau (appui long)",
+                      page3_title: "Boost alternatif",
+                      label_fanspeed: "Vitesse du ventilateur",
+                      label_minutes: "Minutes",
+                      label_fireplace: "Mode cheminée",
+                      boost_active: "Actif",
+                      boost_back_to_speed_prefix: 'Retour à la vitesse "',
+                      boost_back_to_speed_suffix: '" dans',
+                      label_selected_device: "Unité de ventilation sélectionnée",
+                      label_cancel: "Annuler"
+                    },
+                    es: {
+                      temp_titles: ["Aire exterior", "Impulsión", "Extracción", "Expulsión"],
+                      page2_title: "Nivel (mantener)",
+                      page3_title: "Boost alternativo",
+                      label_fanspeed: "Velocidad del ventilador",
+                      label_minutes: "Minutos",
+                      label_fireplace: "Modo chimenea",
+                      boost_active: "Activo",
+                      boost_back_to_speed_prefix: 'Volver a velocidad "',
+                      boost_back_to_speed_suffix: '" en',
+                      label_selected_device: "Unidad de ventilación seleccionada",
+                      label_cancel: "Cancelar"
+                    },
+                    nl: {
+                      temp_titles: ["Buitenlucht", "Toevoer", "Afvoer", "Uitblaas"],
+                      page2_title: "Stand (lang drukken)",
+                      page3_title: "Alternatieve boost",
+                      label_fanspeed: "Ventilatiestand",
+                      label_minutes: "Minuten",
+                      label_fireplace: "Haardmodus",
+                      boost_active: "Actief",
+                      boost_back_to_speed_prefix: 'Terug naar stand "',
+                      boost_back_to_speed_suffix: '" over',
+                      label_selected_device: "Geselecteerde ventilatie-unit",
+                      label_cancel: "Annuleren"
+                    },
+                    da: {
+                      temp_titles: ["Udeluft", "Tilluft", "Fraluft", "Afluft"],
+                      page2_title: "Trin (hold nede)",
+                      page3_title: "Alternativ boost",
+                      label_fanspeed: "Ventilationsniveau",
+                      label_minutes: "Minutter",
+                      label_fireplace: "Pejsetilstand",
+                      boost_active: "Aktiv",
+                      boost_back_to_speed_prefix: 'Tilbage til ventilationsniveau "',
+                      boost_back_to_speed_suffix: '" om',
+                      label_selected_device: "Valgt ventilationsenhed",
+                      label_cancel: "Annuller"
+                    },
+                    sv: {
+                      temp_titles: ["Uteluft", "Tilluft", "Frånluft", "Avluft"],
+                      page2_title: "Nivå (håll in)",
+                      page3_title: "Alternativ forcering",
+                      label_fanspeed: "Fläkthastighet",
+                      label_minutes: "Minuter",
+                      label_fireplace: "Eldstadsläge",
+                      boost_active: "Aktiv",
+                      boost_back_to_speed_prefix: 'Tillbaka till fläkthastighet "',
+                      boost_back_to_speed_suffix: '" om',
+                      label_selected_device: "Vald ventilationsenhet",
+                      label_cancel: "Avbryt"
+                    },
+                    no: {
+                      temp_titles: ["Uteluft", "Tilluft", "Avtrekksluft", "Avkastluft"],
+                      page2_title: "Trinn (hold inne)",
+                      page3_title: "Alternativ boost",
+                      label_fanspeed: "Ventilasjonsnivå",
+                      label_minutes: "Minutter",
+                      label_fireplace: "Peismodus",
+                      boost_active: "Aktiv",
+                      boost_back_to_speed_prefix: 'Tilbake til ventilasjonsnivå "',
+                      boost_back_to_speed_suffix: '" om',
+                      label_selected_device: "Valgt ventilasjonsenhet",
+                      label_cancel: "Avbryt"
+                    },
+                    fi: {
+                      temp_titles: ["Ulkoilma", "Tuloilma", "Poistoilma", "Jäteilma"],
+                      page2_title: "Taso (pidä painettuna)",
+                      page3_title: "Vaihtoehtoinen tehostus",
+                      label_fanspeed: "Ilmanvaihtotaso",
+                      label_minutes: "Minuuttia",
+                      label_fireplace: "Takkatila",
+                      boost_active: "Aktiivinen",
+                      boost_back_to_speed_prefix: 'Takaisin ilmanvaihtotasolle "',
+                      boost_back_to_speed_suffix: '" kuluttua',
+                      label_selected_device: "Valittu ilmanvaihtolaite",
+                      label_cancel: "Peruuta"
+                    }
+                  };
+                  const data = {
+                    lang: detectLang(),
+                    strings: defaults
+                  };
+                  localStorage.setItem(KEY, JSON.stringify(data));
+                  return "";
+                ]]]
+          - type: conditional
+            conditions:
+              - entity: number.helios_vallox_ui_display_select
+                state: "1"
+            elements:
+              - type: image
+                image: /local/community/helios_vallox_ventilation/rc_buttontexts.png
+                card_mod: null
+                tap_action:
+                  action: null
+                style:
+                  top: 50%
+                  left: 50%
+                  width: 100%
+                  transform: translate(-50%, -50%)
+              - name: On Off Button
+                type: custom:button-card
+                template: ventilation_remote_control_leds
+                entity: |
+                  [[[
+                    const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                    return `switch.${slug}_powerstate`;
+                  ]]]
+                tap_action:
+                  action: more-info
+                style:
+                  top: 45%
+                  left: 18%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: CO2 Button
+                type: custom:button-card
+                template: ventilation_remote_control_leds
+                entity: |
+                  [[[
+                    const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                    return `switch.${slug}_co2_indicator`;
+                  ]]]
+                tap_action:
+                  action: more-info
+                style:
+                  top: 45%
+                  left: 38%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: RH Button
+                type: custom:button-card
+                template: ventilation_remote_control_leds
+                entity: |
+                  [[[
+                    const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                    return `switch.${slug}_rh_indicator`;
+                  ]]]
+                tap_action:
+                  action: more-info
+                style:
+                  top: 45%
+                  left: 58%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: C Button
+                type: custom:button-card
+                template: ventilation_remote_control_leds
+                entity: |
+                  [[[
+                    const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                    return `select.${slug}_winter_mode`;
+                  ]]]
+                tap_action:
+                  action: call-service
+                  service: select.select_next
+                  data:
+                    entity_id: |
+                      [[[
+                        const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                        return `select.${slug}_winter_mode`;
+                      ]]]
+                    cycle: true
+                style:
+                  top: 45%
+                  left: 78%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - title: Display
+                type: custom:button-card
+                name: |
+                  [[[
+                    const displayIndexEntity = states['number.helios_vallox_ui_display_index'];
+                    let index = parseInt(displayIndexEntity?.state ?? '0', 10);
+                    if (isNaN(index)) index = 0;
+                    index = Math.max(0, Math.min(3, index));
+
+                    const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                    const KEY = "helios.i18n.display";
+                    // Sprache bestimmen: localStorage.lang -> hass.language -> navigator.language -> de
+                    const getLang = () => {
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        return d?.lang || "de";
+                      } catch (e) { return "de"; }
+                    };
+                    // Titles laden, mit Fallback auf Deutsch
+                    const getTitles = (lang) => {
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        const cur = d?.strings?.[lang];
+                        const de  = d?.strings?.de;
+                        if (cur && !Array.isArray(cur) && Array.isArray(cur.temp_titles)) return cur.temp_titles;
+                        if (Array.isArray(cur)) return cur;
+                        if (de && !Array.isArray(de) && Array.isArray(de.temp_titles)) return de.temp_titles;
+                        if (Array.isArray(de)) return de;
+                        return ["Außenluft","Zuluft","Abluft","Fortluft"];
+                      } catch (e) { return ["Außenluft","Zuluft","Abluft","Fortluft"]; }
+                    };
+                    const lang = getLang();
+                    const titles = getTitles(lang);
+                    const entities = [
+                      `sensor.${slug}_temperature_outdoor_air`,
+                      `sensor.${slug}_temperature_supply_air`,
+                      `sensor.${slug}_temperature_extract_air`,
+                      `sensor.${slug}_temperature_exhaust_air`
+                    ];
+                    const entityId = entities[index];
+                    const rawValue = entityId ? states[entityId]?.state : undefined;
+
+                    const zeile1 = titles[index] ?? '';
+                    const zeile2 = rawValue && !['unknown', 'unavailable'].includes(rawValue) ? rawValue : '-';
+
+                    return `<div class="lcd">
+                              <div class="l1">${zeile1}</div>
+                              <div class="l2">${zeile2} °C</div>
+                            </div>`;
+                  ]]]
+                style:
+                  left: 57%
+                  top: 78%
+                styles:
+                  card:
+                    - padding: 0
+                    - margin: 0
+                    - color: black
+                    - background-color: "#5CCA03"
+                    - border: 2px inset lightgrey
+                    - display: |
+                        [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          return (states[`switch.${slug}_powerstate`]?.state !== 'on') ? 'none' : 'block';
+                        ]]]
+                  name:
+                    - padding: 0
+                    - margin: 0
+                card_mod:
+                  style: >
+                    :host, ha-card { 
+                      width: 83% !important;
+                      height: 35% !important;
+                    } ha-card { box-sizing: border-box; } #name, #name * {
+                    box-sizing: border-box; } #name .lcd{
+                      width: 100%;
+                      justify-content: center;
+                      white-space: nowrap;
+                      overflow: hidden;
+                      text-overflow: ellipsis;
+                      line-height: 1.05;
+                    } #name .l1{
+                      font-size: clamp(16px, 1.6vw, 20px);
+                      font-weight: 700;
+                    } #name .l2{
+                      font-size: clamp(16px, 1.6vw, 20px);
+                      font-weight: 400;
+                    }
+              - name: Display Up Button
+                type: custom:button-card
+                template: ventilation_remote_control_buttons
+                tap_action:
+                  action: call-service
+                  service: number.set_value
+                  target:
+                    entity_id: number.helios_vallox_ui_display_index
+                  data:
+                    value: |
+                      [[[
+                        let index = parseInt(states['number.helios_vallox_ui_display_index'].state);
+                        let max_index = 3;
+                        let newlevel = 0;
+                        if (index < max_index) { newlevel = index + 1 };
+                        return newlevel;
+                      ]]]
+                style:
+                  top: 87%
+                  left: 18%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: Display Down Button
+                type: custom:button-card
+                template: ventilation_remote_control_buttons
+                tap_action:
+                  action: call-service
+                  service: number.set_value
+                  target:
+                    entity_id: number.helios_vallox_ui_display_index
+                  data:
+                    value: |
+                      [[[
+                        let index = parseInt(states['number.helios_vallox_ui_display_index'].state);
+                        let min_index = 0;
+                        let newlevel = 3;
+                        if (index > min_index) { newlevel = index - 1 };
+                        return newlevel;
+                      ]]]
+                style:
+                  top: 87%
+                  left: 38%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: Plus Button
+                type: custom:button-card
+                template: ventilation_remote_control_buttons
+                tap_action:
+                  action: call-service
+                  service: number.set_value
+                  target:
+                    entity_id: |
+                      [[[
+                        const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                        return `number.${slug}_fanspeed`;
+                      ]]]
+                  data:
+                    value: |
+                      [[[
+                        const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                        let current_speed = parseInt(states[`number.${slug}_fanspeed`]?.state ?? 0);
+                        if (current_speed < 8) {
+                          return current_speed + 1
+                        } else {
+                          return current_speed
+                        }
+                      ]]]
+                style:
+                  top: 87%
+                  left: 58%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+              - name: Minus Button
+                type: custom:button-card
+                template: ventilation_remote_control_buttons
+                tap_action:
+                  action: call-service
+                  service: number.set_value
+                  target:
+                    entity_id: |
+                      [[[
+                        const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                        return `number.${slug}_fanspeed`;
+                      ]]]
+                  data:
+                    value: |
+                      [[[
+                        const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                        let current_speed = parseInt(states[`number.${slug}_fanspeed`]?.state ?? 0);
+                        if (current_speed > 1) {
+                          return current_speed - 1
+                        } else {
+                          return current_speed
+                        }
+                      ]]]
+                style:
+                  top: 87%
+                  left: 78%
+                  width: 5%
+                  transform: translate(-50%, -50%)
+          - name: Fan speed buttons
+            type: conditional
+            conditions:
+              - entity: number.helios_vallox_ui_display_select
+                state: "2"
+            elements:
+              - type: custom:button-card
+                title: Set fan speed header
+                name: |
+                  [[[
+                    const KEY="helios.i18n.display";
+                    try {
+                      const d = JSON.parse(localStorage.getItem(KEY));
+                      const lang = d?.lang || "de";
+                      const s = d?.strings?.[lang] || d?.strings?.de || {};
+                      return s.page2_title || "Set fan speed";
+                    } catch (e) { return "Set fan speed"; }
+                  ]]]
+                tap_action:
+                  action: none
+                style:
+                  left: 50%
+                  top: 45%
+                  width: 68%
+                  transform: translate(-50%, -50%)
+                card_mod:
+                  style: |
+                    ha-card { height: 2em !important; }
+                styles:
+                  card:
+                    - background-color: rgba(92, 202, 3, 0.5)
+                    - border: 2px inset
+                    - border-radius: 5px
+                    - box-shadow: 0 1px 2px rgba(0,0,0,0.15)
+                    - padding: 0
+                    - margin: 0
+                  name:
+                    - color: black
+                    - font-size: clamp(16px, 1.4vw, 18px)
+                    - font-weight: 600
+                    - text-align: center
+              - type: custom:button-card
+                title: Fan Speed Buttons
+                style:
+                  top: 50%
+                  left: 50%
+                  width: 93%
+                  transform: translate(-50%, 20%)
+                card_mod:
+                  style: |
+                    ha-card { 
+                      background: transparent;
+                      width: 78% !important;
+                      margin-left: 12%;
+                    }
+                styles:
+                  card:
+                    - padding: 1%
+                  grid:
+                    - grid-template-areas: |
+                        'speed_header'
+                        'speed_buttons'
+                    - gap: .5em
+                  custom_fields:
+                    speed_buttons:
+                      - align-self: center
+                      - background-color: transparent
+                      - border: none
+                custom_fields:
+                  speed_buttons:
+                    card:
+                      type: grid
+                      columns: 4
+                      cards:
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 1
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 2
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 3
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 4
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 5
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 6
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 7
+                        - type: custom:button-card
+                          template: ventilation_fan_speed_buttons
+                          variables:
+                            value: 8
+          - name: Timed boost
+            type: conditional
+            conditions:
+              - entity: number.helios_vallox_ui_display_select
+                state: "3"
+            elements:
+              - type: custom:button-card
+                title: Timed boost header
+                name: |
+                  [[[
+                    const KEY="helios.i18n.display";
+                    try {
+                      const d = JSON.parse(localStorage.getItem(KEY));
+                      const lang = d?.lang || "de";
+                      const s = d?.strings?.[lang] || d?.strings?.de || {};
+                      return s.page3_title || "Boost / Reduced Air Timer";
+                    } catch (e) { return "Boost / Reduced Air Timer"; }
+                  ]]]
+                tap_action:
+                  action: none
+                style:
+                  left: 50%
+                  top: 45%
+                  width: 68%
+                  transform: translate(-50%, -50%)
+                card_mod:
+                  style: |
+                    ha-card { height: 2em !important; }
+                styles:
+                  card:
+                    - background-color: rgba(92, 202, 3, 0.5)
+                    - border: 2px inset
+                    - border-radius: 5px
+                    - box-shadow: 0 1px 2px rgba(0,0,0,0.15)
+                    - padding: 0
+                    - margin: 0
+                  name:
+                    - color: black
+                    - font-size: clamp(16px, 1.4vw, 18px)
+                    - font-weight: 600
+                    - text-align: center
+              - type: custom:button-card
+                triggers_update: all
+                style:
+                  top: 58%
+                  left: 50%
+                  width: 88%
+                  transform: translate(-50%, -10%)
+                card_mod:
+                  style: |
+                    ha-card { 
+                      background: transparent;
+                      width: 80% !important;
+                      margin-left: 10%
+                    }
+                styles:
+                  card:
+                    - padding: 1%
+                  grid:
+                    - grid-template-areas: |
+                        'boost_settings boost_settings'
+                        'fireplace start_stop'
+                    - gap: .5em
+                  custom_fields:
+                    boost_settings:
+                      - background-color: transparent
+                      - margin-bottom: 10px
+                    fireplace:
+                      - justify-self: start
+                      - align-self: center
+                    start_stop:
+                      - justify-self: end
+                      - align-self: center
+                      - margin-right: 10px
+                      - background-color: transparent
+                custom_fields:
+                  boost_settings:
+                    card:
+                      type: custom:button-card
+                      triggers_update: all
+                      show_icon: false
+                      show_state: false
+                      show_name: true
+                      name: |
+                        [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
+
+                          const KEY="helios.i18n.display";
+                          let s = {};
+                          try {
+                            const d = JSON.parse(localStorage.getItem(KEY));
+                            const lang = d?.lang || "de";
+                            s = d?.strings?.[lang] || d?.strings?.de || {};
+                          } catch (e) {}
+
+                          if (active) {
+                            const remaining = states[`sensor.${slug}_softboost_remaining`];
+                            const orig = remaining?.attributes?.original_fanspeed ?? '–';
+                            const level = remaining?.attributes?.level
+                              ?? states[`number.${slug}_softboost_level`]?.state
+                              ?? '–';
+
+                            return '<h1 style="margin-top: -0.2em; margin-bottom: 0.25em;">' +
+                                    (s.boost_active || "Active") +
+                                    ' (' + level + ')' +
+                                   '</h1>' +
+                                   '<div style="color: black; margin-top: -0.5em;">' +
+                                    (s.boost_back_to_speed_prefix || 'Back to fan speed "') +
+                                    orig +
+                                    (s.boost_back_to_speed_suffix || '" in') +
+                                   '</div>';
+                          }
+
+                          return ' ';
+                        ]]]
+                      styles:
+                        grid:
+                          - grid-template-areas: |
+                              "fanspeed"
+                              "duration"
+                              "timer"
+                          - height: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? '10em'
+                                  : '7em';
+                              ]]]
+                        card:
+                          - background: none
+                          - border-radius: 12px
+                          - box-shadow: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? 'inset 0px 0px 10px 2px #5CCA03'
+                                  : 'none';
+                              ]]]
+                          - color: black
+                          - border: 1px lightgrey solid
+                          - margin-top: 10px
+                          - padding: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? '0'
+                                  : '14px 10px 5px 10px';
+                              ]]]
+                        name:
+                          - color: "#5CCA03"
+                          - position: absolute
+                          - top: 2em
+                          - left: 0
+                          - right: 0
+                          - width: 100%
+                          - text-align: center
+                        custom_fields:
+                          fanspeed:
+                            - background-color: transparent
+                            - display: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'none'
+                                    : 'block';
+                                ]]]
+                            - margin-left: 10px
+                            - margin-right: 10px
+                          duration:
+                            - background-color: transparent
+                            - margin-top: 10px
+                            - display: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'none'
+                                    : 'block';
+                                ]]]
+                            - margin-left: 10px
+                            - margin-right: 10px
+                          timer:
+                            - background: "#5CCA03"
+                            - border-radius: 8px
+                            - margin-left: 1em
+                            - margin-right: 1em
+                            - margin-top: "-80px"
+                            - height: 2em
+                            - line-height: 1em
+                            - display: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                    ? 'block'
+                                    : 'none';
+                                ]]]
+                      custom_fields:
+                        fanspeed:
+                          card:
+                            type: custom:button-card
+                            triggers_update: all
+                            show_icon: false
+                            show_name: false
+                            show_state: false
+                            styles:
+                              card:
+                                - background: "#5CCA03"
+                                - color: black
+                                - border-radius: 12px
+                                - box-shadow: none
+                                - padding: 8px 10px
+                                - min-height: 52px
+                              grid:
+                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-columns: 44px 1fr 32px 42px 32px
+                                - align-items: center
+                                - column-gap: 0px
+                              custom_fields:
+                                icon:
+                                  - justify-self: center
+                                label:
+                                  - justify-self: center
+                                  - font-weight: 400
+                                  - font-size: 15px
+                                minus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 12px 0 0 12px
+                                  - width: 32px
+                                  - height: 42px
+                                value:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - width: 42px
+                                  - height: 42px
+                                  - line-height: 42px
+                                  - font-weight: bold
+                                  - font-size: 15px
+                                plus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 0 12px 12px 0
+                                  - width: 32px
+                                  - height: 42px
+                            custom_fields:
+                              icon: |
+                                [[[
+                                  return '<ha-icon icon="mdi:fan" style="width:30px;height:30px;color:black;"></ha-icon>';
+                                ]]]
+                              label: |
+                                [[[
+                                  const KEY="helios.i18n.display";
+                                  try {
+                                    const d = JSON.parse(localStorage.getItem(KEY));
+                                    const lang = d?.lang || "de";
+                                    const s = d?.strings?.[lang] || d?.strings?.de || {};
+                                    return s.label_fanspeed || "Fan speed";
+                                  } catch (e) { return "Fan speed"; }
+                                ]]]
+                              minus:
+                                card:
+                                  type: custom:button-card
+                                  name: −
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_level`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_level`]?.state ?? 8);
+                                          return Math.max(1, v - 1);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 24px
+                              value: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`number.${slug}_softboost_level`]?.state ?? '–';
+                                ]]]
+                              plus:
+                                card:
+                                  type: custom:button-card
+                                  name: +
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_level`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_level`]?.state ?? 8);
+                                          return Math.min(8, v + 1);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 22px
+                        duration:
+                          card:
+                            type: custom:button-card
+                            triggers_update: all
+                            show_icon: false
+                            show_name: false
+                            show_state: false
+                            styles:
+                              card:
+                                - background: "#5CCA03"
+                                - color: black
+                                - border-radius: 12px
+                                - box-shadow: none
+                                - padding: 8px 10px
+                                - min-height: 52px
+                              grid:
+                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-columns: 44px 1fr 32px 42px 32px
+                                - align-items: center
+                                - column-gap: 0px
+                              custom_fields:
+                                icon:
+                                  - justify-self: center
+                                label:
+                                  - justify-self: center
+                                  - font-weight: 400
+                                  - font-size: 15px
+                                minus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 12px 0 0 12px
+                                  - width: 32px
+                                  - height: 42px
+                                value:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - width: 42px
+                                  - height: 42px
+                                  - line-height: 42px
+                                  - font-weight: bold
+                                  - font-size: 15px
+                                plus:
+                                  - justify-self: center
+                                  - background: rgba(0,0,0,0.08)
+                                  - border-radius: 0 12px 12px 0
+                                  - width: 32px
+                                  - height: 42px
+                            custom_fields:
+                              icon: |
+                                [[[
+                                  return '<ha-icon icon="mdi:clock" style="width:30px;height:30px;color:black;"></ha-icon>';
+                                ]]]
+                              label: |
+                                [[[
+                                  const KEY="helios.i18n.display";
+                                  try {
+                                    const d = JSON.parse(localStorage.getItem(KEY));
+                                    const lang = d?.lang || "de";
+                                    const s = d?.strings?.[lang] || d?.strings?.de || {};
+                                    return s.label_minutes || "Minutes";
+                                  } catch (e) { return "Minutes"; }
+                                ]]]
+                              minus:
+                                card:
+                                  type: custom:button-card
+                                  name: −
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_duration`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_duration`]?.state ?? 90);
+                                          return Math.max(15, v - 15);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 24px
+                              value: |
+                                [[[
+                                  const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                  return states[`number.${slug}_softboost_duration`]?.state ?? '–';
+                                ]]]
+                              plus:
+                                card:
+                                  type: custom:button-card
+                                  name: +
+                                  show_icon: false
+                                  tap_action:
+                                    action: call-service
+                                    service: number.set_value
+                                    target:
+                                      entity_id: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          return `number.${slug}_softboost_duration`;
+                                        ]]]
+                                    data:
+                                      value: |
+                                        [[[
+                                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                          const v = Number(states[`number.${slug}_softboost_duration`]?.state ?? 90);
+                                          return Math.min(90, v + 15);
+                                        ]]]
+                                  styles:
+                                    card:
+                                      - background: transparent
+                                      - border: none
+                                      - box-shadow: none
+                                      - color: black
+                                      - padding: 0
+                                      - height: 42px
+                                    name:
+                                      - font-size: 22px
+                        timer:
+                          card:
+                            type: custom:button-card
+                            show_icon: false
+                            show_name: false
+                            show_state: true
+                            entity: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return `sensor.${slug}_softboost_remaining`;
+                              ]]]
+                            styles:
+                              card:
+                                - background: transparent
+                                - border: none
+                                - box-shadow: none
+                                - padding: 0
+                              state:
+                                - color: white
+                                - font-size: 1.2em
+                                - margin-top: 0.2em
+                  fireplace:
+                    card:
+                      type: custom:button-card
+                      name: |
+                        [[[
+                          const KEY="helios.i18n.display";
+                          try {
+                            const d = JSON.parse(localStorage.getItem(KEY));
+                            const lang = d?.lang || "de";
+                            const s = d?.strings?.[lang] || d?.strings?.de || {};
+                            return s.label_fireplace || "Fireplace mode";
+                          } catch (e) { return "Fireplace mode"; }
+                        ]]]
+                      entity: |
+                        [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          return `switch.${slug}_softboost_fireplace_mode`;
+                        ]]]
+                      show_icon: true
+                      show_name: true
+                      show_state: false
+                      state:
+                        - value: "on"
+                          styles:
+                            icon:
+                              - color: "#5CCA03"
+                        - value: "off"
+                          styles:
+                            icon:
+                              - color: lightgrey
+                      tap_action:
+                        action: toggle
+                      styles:
+                        card:
+                          - background: transparent
+                          - border: none
+                          - box-shadow: none
+                          - padding: 0px
+                          - margin: 0px
+                          - display: |
+                              [[[
+                                const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  ? 'none'
+                                  : 'block';
+                              ]]]
+                        grid:
+                          - grid-template-areas: "\"i n\""
+                          - grid-template-columns: min-content auto
+                          - align-items: center
+                        icon:
+                          - width: 30px
+                          - margin-left: 10px
+                          - margin-right: 5px
+                        name:
+                          - justify-self: start
+                          - align-self: center
+                          - font-weight: 500
+                          - color: black
+                          - line-height: 1
+                          - padding-top: 2px
+                          - font-size: 14px
+                  start_stop:
+                    card:
+                      type: custom:button-card
+                      show_name: true
+                      show_icon: false
+                      icon: mdi:play
+                      tap_action:
+                        action: call-service
+                        service: |
+                          [[[
+                            const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                            return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                              ? 'switch.turn_off'
+                              : 'switch.turn_on';
+                          ]]]
+                        target:
+                          entity_id: |
+                            [[[
+                              const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                              return `switch.${slug}_softboost_active`;
+                            ]]]
+                      name: |
+                        [[[
+                          const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
+                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
+
+                          if (!active) return 'Start ⏵';
+
+                          const KEY="helios.i18n.display";
+                          try {
+                            const d = JSON.parse(localStorage.getItem(KEY));
+                            const lang = d?.lang || "de";
+                            const s = d?.strings?.[lang] || d?.strings?.de || {};
+                            return '⏹ ' + (s.label_cancel || "Cancel");
+                          } catch (e) {
+                            return '⏹ Cancel';
+                          }
+                        ]]]
+                      styles:
+                        card:
+                          - color: black
+                          - background: transparent
+                          - border: none
+                          - box-shadow: none
+                          - margin-top: "-2px"
+          - type: custom:button-card
+            name: info_speed_timer_buttons
+            entity: none
+            tap_action:
+              action: null
+            show_name: false
+            show_state: false
+            show_icon: false
+            style:
+              top: 27%
+              left: 51%
+              width: 73%
+            styles:
+              card:
+                - background: transparent
+                - box-shadow: none
+                - padding: 8px
+                - min-height: 2em
+                - transform: |
+                    [[[
+                      /* In developer mode, it will simulate 2 or more devices, so the select is shown! */
+                      const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const dev = a.developer_mode === true;
+                      const d = a.available_devices;
+                      const c = Array.isArray(d)
+                        ? d.length
+                        : d && typeof d === 'object'
+                          ? Object.keys(d).length
+                          : Array.isArray(a.options)
+                            ? a.options.length
+                            : 1;
+                      return (dev || c > 1)
+                        ? "translate(0%, 40%)"
+                        : "translate(0%, 0%)";
+                    ]]]
+              grid:
+                - grid-template-areas: "\"infobtn speedbtn timerbtn\""
+                - grid-template-columns: 1fr 1fr 1fr
+                - gap: 10px
+              custom_fields:
+                infobtn:
+                  - width: 100%
+                  - height: 100%
+                  - justify-self: start
+                speedbtn:
+                  - width: 100%
+                  - height: 100%
+                  - justify-self: center
+                timerbtn:
+                  - width: 100%
+                  - height: 100%
+                  - justify-self: end
+            custom_fields:
+              infobtn:
+                card:
+                  type: custom:button-card
+                  template: ventilation_remote_control_displayselect
+                  aspect_ratio: 2/1
+                  icon: mdi:information-outline
+                  variables:
+                    value: 1
+              speedbtn:
+                card:
+                  type: custom:button-card
+                  template: ventilation_remote_control_displayselect
+                  aspect_ratio: 2/1
+                  icon: mdi:fan-plus
+                  variables:
+                    value: 2
+              timerbtn:
+                card:
+                  type: custom:button-card
+                  template: ventilation_remote_control_displayselect
+                  aspect_ratio: 2/1
+                  icon: mdi:fan-clock
+                  variables:
+                    value: 3
+          - type: custom:button-card
+            entity: none
+            style:
+              top: 19%
+              left: 51%
+              width: 73%
+              transform: translate(-50%, -50%)
+            tap_action:
+              action: none
+            hold_action:
+              action: none
+            double_tap_action:
+              action: none
+            triggers_update:
+              - select.helios_vallox_ui_device_select
+            styles:
+              card:
+                - background: transparent
+                - box-shadow: none
+                - border: none
+                - padding: 0
+                - margin: 0
+                - border-radius: 0
+                - display: ""
+                - display: |
+                    [[[
+                      /* In developer mode, it will simulate 2 or more devices, so the select is shown! */
+                      const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const dev = a.developer_mode === true;
+                      const d = a.available_devices;
+                      const c = Array.isArray(d)
+                        ? d.length
+                        : d && typeof d === 'object'
+                          ? Object.keys(d).length
+                          : Array.isArray(a.options)
+                            ? a.options.length
+                            : 1;
+                      return (dev || c > 1) ? "block" : "none";
+                    ]]]
+              grid:
+                - grid-template-areas: "\"device_select\""
+                - grid-template-columns: 1fr
+                - grid-template-rows: 5.5vh
+                - align-items: center
+            custom_fields:
+              device_select:
+                card:
+                  type: entities
+                  entities:
+                    - entity: select.helios_vallox_ui_device_select
+                      name: |
+                        [[[
+                          const KEY = "helios.i18n.display";
+                          try {
+                            const d = JSON.parse(localStorage.getItem(KEY));
+                            const lang = d?.lang || "en";
+                            const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                            return s.label_selected_device || "Selected ventilation unit";
+                          } catch (e) {
+                            return "Selected ventilation unit";
+                          }
+                        ]]]
+                      card_mod:
+                        style:
+                          .: |
+                            :host {
+                              border: none !important;
+                              box-shadow: none !important;
+                            }
+                          hui-generic-entity-row $: |
+                            state-badge {
+                              display: none !important;
+                            }
+                          ha-select $ ha-picker-field $ ha-combo-box-item $: |
+                            md-item {
+                              min-height: 2em !important;
+                            }
+                          ha-select $ ha-picker-field $ ha-combo-box-item $ md-item $: |
+                            .text {
+                              text-align: left !important;
+                            }
+                          ha-select $ ha-picker-field $: |
+                            ha-combo-box-item > span[slot="overline"],
+                            ha-combo-box-item > span[slot="headline"] {
+                              display: block !important;
+                              max-width: calc(100% - 24px) !important;
+                              white-space: nowrap !important;
+                              overflow: hidden !important;
+                              text-overflow: ellipsis !important;
+                              color: black !important;
+                            }
+                            ha-svg-icon.arrow {
+                              margin-left: auto !important;
+                              margin-right: -10px !important;
+                              flex: 0 0 auto !important;
+                              color: black;
+                            }
+                          ha-select $: |
+                            ha-picker-field {
+                              background: white !important;
+                              --ha-color-form-background: transparent !important;
+                              --ha-color-form-background-hover: transparent !important;
+                              --ha-color-form-background-focus: transparent !important;
+                            }
+                            ha-dropdown-item .content {
+                              color: black !important;
+                            }
+                            ha-dropdown-item[selected] .content {
+                              color: green !important;
+                              background-color: #EDEBEE !important;
+                            }
+                            ha-dropdown-item,
+                            ha-dropdown-item .content {
+                              background: #EDEBEE !important;
+                              border: none;
+                            }
+                          ha-select $ ha-dropdown $: |
+                            #menu {
+                              background: #EDEBEE !important;
+                            }
+                            wa-popup::part(popup) {
+                              background: #EDEBEE !important;
+                            }
+                  card_mod:
+                    style: |
+                      ha-card {
+                        background: transparent;
+                        border: none;
+                        box-shadow: none;
+                      }
+                      #states {
+                        padding: 0 !important;
+                      }
     column_span: 1
   - type: grid
     cards:
