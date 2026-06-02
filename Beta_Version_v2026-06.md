@@ -1152,7 +1152,9 @@ sections:
                 - min-height: 2em
                 - transform: |
                     [[[
+                      /* In developer mode, it will simulate 2 or more devices, so the select is shown! */
                       const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const dev = a.developer_mode === true;
                       const d = a.available_devices;
                       const c = Array.isArray(d)
                         ? d.length
@@ -1161,14 +1163,9 @@ sections:
                           : Array.isArray(a.options)
                             ? a.options.length
                             : 1;
-                      return c > 1 ? "translate(0%, 40%)" : "translate(0%, 0%)";
-                      /*********
-                        Documentation / screenshot helper (shows device select even with only 1 device):
-                        return c > 0 ? "translate(0%, 40%)" : "translate(0%, 0%)";
-                      
-                        Production:
-                        return c > 1 ? "translate(0%, 40%)" : "translate(0%, 0%)";
-                      **********/
+                      return (dev || c > 1)
+                        ? "translate(0%, 40%)"
+                        : "translate(0%, 0%)";
                     ]]]
               grid:
                 - grid-template-areas: "\"infobtn speedbtn timerbtn\""
@@ -1235,9 +1232,12 @@ sections:
                 - padding: 0
                 - margin: 0
                 - border-radius: 0
+                - display: ""
                 - display: |
                     [[[
+                      /* In developer mode, it will simulate 2 or more devices, so the select is shown! */
                       const a = states['select.helios_vallox_ui_device_select']?.attributes || {};
+                      const dev = a.developer_mode === true;
                       const d = a.available_devices;
                       const c = Array.isArray(d)
                         ? d.length
@@ -1246,15 +1246,7 @@ sections:
                           : Array.isArray(a.options)
                             ? a.options.length
                             : 1;
-                      return c > 1 ? "block" : "none";
-
-                      /*********
-                        Documentation / screenshot helper (shows device select even with only 1 device):
-                        return c > 0 ? "block" : "none";
-                      
-                        Production:
-                        return c > 1 ? "block" : "none";
-                      **********/
+                      return (dev || c > 1) ? "block" : "none";
                     ]]]
               grid:
                 - grid-template-areas: "\"device_select\""
