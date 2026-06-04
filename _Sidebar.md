@@ -1,4 +1,4 @@
-## [🔥 Hot: New beta out 🔥](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
+## [🔥 Hot: Release Candidate 1 out! 🔥](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
 
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
@@ -19,6 +19,8 @@
 * [Installation & setup](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup)
 * [Writing values, automations](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)
 * [Example dashboard](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards)
+
+## [Contributions](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/contributions)
 
 ## [Appendix](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
 * [Tested RS485 converters](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
