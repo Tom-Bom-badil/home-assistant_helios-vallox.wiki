@@ -2,7 +2,9 @@
 
 At first - thanks for helping with this project, much appreciated!
 
-To keep things clean and avoid chaos, please follow this simple workflow:
+To keep things clean and avoid chaos, please follow this simple branch workflow:
+
+<br/>
 
 ```mermaid
 flowchart TB
@@ -28,11 +30,15 @@ flowchart TB
     style develop_you stroke:green,color:green
 ```
 
-- **Fork this repository first**
+<br/>
+
+## Step-by-step
+
+- **Fork this repository first**<br/>
   Please fork the repository and do your work in your own copy.
 
-- **Create your own working branch**
-  Create your branch based on `develop` (select develop, then create your own working branch from it).
+- **Create your own working branch**<br/>
+  Create your branch based on `develop` (select develop branch, then create your own working branch from it).
 
       git checkout develop
       git pull
