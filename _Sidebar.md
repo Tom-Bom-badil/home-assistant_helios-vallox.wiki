@@ -1,4 +1,4 @@
-## [🔥 Hot: Release Candidate 1 out! 🔥](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
+## [🔥 Hot: Release Candidate 1 out!](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
 
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
