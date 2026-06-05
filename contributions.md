@@ -32,7 +32,7 @@ flowchart TB
 
 <br/>
 
-## Step-by-step
+## Contributions: Step-by-step
 
 - **Fork this repository first**<br/>
   Please fork the repository and do your work in your own copy.
@@ -60,3 +60,20 @@ flowchart TB
   Please briefly describe what you changed, why you changed it, and whether you already tested it.
 
 **And again: Thank you for contributing!!!**
+
+## The 'Developer Mode'
+
+The developer mode is activated by manually creating the file `constants/local_dev.py`. Note that this file is automatically excluded from Github uploads / code pushes by using the `.gitignore` file. If you upload / manage the code by hand, please do _NOT_ upload this file to your Github repo:
+
+```python
+# custom_components/helios_vallox_ventilation/constants/local_dev.py
+
+DEVELOPER_MODE = True
+```
+
+It will offer the following features which are helpful during development:
+
+- The device selector will always show up on the dashboard, even if only one installed device is found (default: hide when 1 device only).
+- All CO2 readings, calculations and controls will be made available, even if no sensors are detected.
+- All rH readings, calculations and controls will be made available, even if no sensors are detected.
+- The bus address of HA will be set to #0x2D (default: #0x2E) to enable several integration instances on the same bus.
