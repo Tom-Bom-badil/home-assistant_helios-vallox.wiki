@@ -169,13 +169,13 @@ All three are installable by HACS, so installation is quick and should proceed w
 
 <details>
 
-<summary>2 - Click here to show / hide the step-by-step template installation guide</summary>
+<summary>2 - Click here to show / hide the step-by-step `template` installation guide</summary>
 
   <br/>
 
   - Click the pencil ✎ top-right on your dashboard for edit mode, then choose `RAW configuration editor` from the 3-dots menu.
   - [**Only if you update, not for fresh installs**]<br/>In the YAML, select all lines that belong to the 'old' `button_card_templates:` (including that line).<br/>Make sure you select carefully, and only what belongs to this key / is indented exactly below it! Delete the old templates.
-  - Click the text below to open the replacement code, use the button at the right to copy the entire code at once.
+  - Click the text below to open the template code, use the button at the right to copy the entire code at once.
   - Go to the end of the RAW YAML in the editor, make a new line and paste the copied YAML there.
   - Save, done.
   
