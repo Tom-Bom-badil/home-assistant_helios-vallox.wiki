@@ -147,17 +147,20 @@ The integration is now ready-to-use. The following steps are optional.
 ## ✅ Step 3 (optional): Preparations for the "Example dashboard"
 
 > [!IMPORTANT]
-> The following steps are for the users who want to install the example dashboard only. Please note that there is no known way how to 'auto-deliver' dashboard code or template code by using HACS, so you will need to install and keep the code updated manually .
+> The following steps are only for the users who want to install the example dashboard. Please note that as per now (June 2026) there is no known way how to 'auto-deliver' pre-made dashboard code or template code by using HACS, so you will need to install and keep the code updated manually .
 
-The example dashboard will provide widgets that display the performance of your ventilation and a handy, fully interactive soft-remote control, e.g. for controlling the ventilation from your smartphone. It is available in 9 local languages (auto-detecting your local language). The entire view is made of single elements, so feel free to edit / add / delete it to your liking.
+The example dashboard will provide you widgets that display the performance of your ventilation and a handy, fully interactive soft-remote control, e.g. for controlling the ventilation from your smartphone. It is available in 9 local languages (auto-detecting your local language). The entire view is made of single elements, so feel free to edit / add / delete it to your liking.
 
 <details>
 <summary>1 - Click here to show / hide the required dashboard cards</summary>
-I'm a big fan of running a minimalistic set of add-ons in HA. But some just cannot be avoided. The following add-on's/cards are used by the example dashboard:
+
+  <br/>
+
+I'm a big fan of running a minimalistic set of add-ons in HA. But some just cannot be avoided. The following add-on's/cards are used by the example dashboard:<br/>
 
 - the famous [button-card](https://github.com/custom-cards/button-card) by Rom Rider (which I am using in all my projects),
 - the mighty [card-mod](https://github.com/thomasloven/lovelace-card-mod) by Thomas Loven (also a default in all my projects),
-- the wonderful [plotly-graph](https://github.com/dbuezas/lovelace-plotly-graph-card) card by David Buezas (all my HA plots are made with this awesome card).
+- the wonderful [plotly graph card](https://github.com/dbuezas/lovelace-plotly-graph-card) by David Buezas (all my HA plots are made with this awesome card).
 
 All three are installable by HACS, so installation is quick and should proceed without any hassle. Just run HACS, filter for the name and install it.
 </details>
@@ -165,10 +168,11 @@ All three are installable by HACS, so installation is quick and should proceed w
 <br/>
 
 <details>
+
 <summary>2 - Click here to show / hide the step-by-step template installation guide</summary>
 
   <br/>
-  
+
   - Click the pencil ✎ top-right on your dashboard for edit mode, then choose `RAW configuration editor` from the 3-dots menu.
   - [**Only if you update, not for fresh installs**]<br/>In the YAML, select all lines that belong to the 'old' `button_card_templates:` (including that line).<br/>Make sure you select carefully, and only what belongs to this key / is indented exactly below it! Delete the old templates.
   - Click the text below to open the replacement code, use the button at the right to copy the entire code at once.
