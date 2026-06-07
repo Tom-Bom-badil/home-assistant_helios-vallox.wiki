@@ -1,4 +1,6 @@
 
+<br/><br/>
+
 ## 🆕 What's new in v2026.06.1 🆕
 
 > [!IMPORTANT]
@@ -69,7 +71,7 @@
 
 <br/><br/>
 
-## ✅ Step 0: De-install old version, clean up HA (only if upgrading from old YAML config)
+## ✅ Step 0: De-install old version, clean up (if upgrading from old YAML config)
 
 This step is only needed if you are upgrading from older integration versions, like e.g. v2026.01.1. If you auto-upgraded through HACS, you will still need to follow these steps to get rid of the old YAML config and the corresponding HA warnings.
 
