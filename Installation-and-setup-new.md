@@ -124,8 +124,9 @@ In this step we will activate the integration and add our ventilation(s). Unfort
 
   <br/>
   
-  - Most simple way is by pressing _Ctrl_ and clicking this button here:<br/>(_OR go to 'Settings' → 'Devices and Services' → '+ Add integration' button → Filter for 'helios' → Click the `Helios/Vallox` integration_),<br/><br/>
-  - the new config flow will guide you now through the setup:<br/><br/>
+  - Most simple way is by pressing _Ctrl_ and clicking the button above<br/>(_OR go to 'Settings' → 'Devices and Services' → '+ Add integration' button → Filter for 'helios' → Click the `Helios/Vallox` integration_),<br/><br/>
+  
+  - The config flow will guide you now through the setup:<br/><br/>
     - **Step 2.1:**<br/><img width="600px" src="images/beta_v2026-06/step1.png" />
   
     - **Step 2.2:**<br/><img width="600px" src="images/beta_v2026-06/step2.png" /><br/>You can name the device(s) to your liking (e.g. just `KWL`, or `KWL Apartment 1`, `KWL Apartment 2`).<br/><br/>**But:** If you have existing automations / helpers from the old version of the integration, you should keep the name `ventilation`, or you _MUST_ adjust all automations / helpers to address the new entity ID correctly (like e.g. old: `ventilation_fanspeed` → new: `kwl_apartment_1_fanspeed`).
@@ -134,10 +135,11 @@ In this step we will activate the integration and add our ventilation(s). Unfort
   
     - **Step 2.4:**<br/><img width="600px" src="images/beta_v2026-06/step4.png" /><br/>These values are needed for proper calculation of the required minimum airflows for different scenarios (according to the German DIN 1946-6 / Norm for the proper planning of house ventilation devices; see Wiki Appendix).
   
-    - **Step 2.5:**<br/><img width="600px" src="images/beta_v2026-06/step5.png" /><br/>HA pops up this window after successful installation of _any_ device (not just the ventilation. You can assign a name again for the device (you can use the same as in the steps before, or choose a different one - as you like). Look at these two pictures to see the difference:<br/><br/>`Settings > Devices and Service > Helios/Vallox`:<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_1.png" /><br/><br/>`Settings > Developer Tools` (filtered for 'kwl'):<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_2.png" /><br/>
+    - **Step 2.5:**<br/><img width="600px" src="images/beta_v2026-06/step5.png" /><br/>HA pops up this window after successful installation of _any_ device (not just a ventilation). You can assign a name again for the device (use the same as in the steps before, or choose a different one - as you like). Look at these two pictures to see the difference:<br/><br/>`Settings > Devices and Service > Helios/Vallox`:<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_1.png" /><br/><br/>`Settings > Developer Tools` (filtered for 'kwl'):<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_2.png" /><br/>
 
 </details>
 
+<br/>
 The integration is now ready-to-use. The following steps are optional.
 
 <br/><br/>
@@ -149,14 +151,25 @@ The integration is now ready-to-use. The following steps are optional.
 
 The example dashboard will provide widgets that display the performance of your ventilation and a handy, fully interactive soft-remote control, e.g. for controlling the ventilation from your smartphone. It is available in 9 local languages (auto-detecting your local language). The entire view is made of single elements, so feel free to edit / add / delete it to your liking.
 
+<details>
+<summary>1 - Click here to show / hide the required dashboard cards</summary>
+I'm a big fan of running a minimalistic set of add-ons in HA. But some just cannot be avoided. The following add-on's/cards are used by the example dashboard:
+
+- the famous [button-card](https://github.com/custom-cards/button-card) by Rom Rider (which I am using in all my projects),
+- the mighty [card-mod](https://github.com/thomasloven/lovelace-card-mod) by Thomas Loven (also a default in all my projects),
+- the wonderful [plotly-graph](https://github.com/dbuezas/lovelace-plotly-graph-card) card by David Buezas (all my HA plots are made with this awesome card).
+
+All three are installable by HACS, so installation is quick and should proceed without any hassle. Just run HACS, filter for the name and install it.
+</details>
+
 <br/>
 
 <details>
-<summary>Click here to show / hide the step-by-step guide</summary>
+<summary>2 - Click here to show / hide the step-by-step template installation guide</summary>
 
   <br/>
   
-  - Click pencil ✎ top-right on your dashboard for edit mode, then choose `RAW configuration editor` from the 3-dots menu.
+  - Click the pencil ✎ top-right on your dashboard for edit mode, then choose `RAW configuration editor` from the 3-dots menu.
   - [**Only if you update, not for fresh installs**]<br/>In the YAML, select all lines that belong to the 'old' `button_card_templates:` (including that line).<br/>Make sure you select carefully, and only what belongs to this key / is indented exactly below it! Delete the old templates.
   - Click the text below to open the replacement code, use the button at the right to copy the entire code at once.
   - Go to the end of the RAW YAML in the editor, make a new line and paste the copied YAML there.
