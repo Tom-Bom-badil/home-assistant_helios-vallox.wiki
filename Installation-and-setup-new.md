@@ -65,8 +65,8 @@
     number.{prefix}_basic_humidity_level<br/>
     number.{prefix}_co2_setting_value<br/>
   
-  Big thanks to the user @wertzui, who made a huge PR that was kicking off the integration rework.<br/>
-  Also big thanks to all the other contributors who helped with ideas and testing: @suutatim, @rwadev8, @ragg987
+  Big thanks to @wertzui, who made a huge PR that was kicking off this integration rework.<br/>
+  Also big thanks to all the other contributors who helped with ideas and testing (particularly @suutatim, @rwadev8, @ragg987).
 
 </details>
 
