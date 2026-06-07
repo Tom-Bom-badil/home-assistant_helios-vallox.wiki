@@ -1,4 +1,4 @@
-## [🔥 Hot: Release Candidate 1 out!](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Beta_Version_v2026-06)
+## [🔥 Hot: v2026.06 🔥](./Installation-and-upgrade-guide-(v2026.06-or-newer))
 
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
@@ -16,7 +16,7 @@
 * [The actual wiring](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Wiring-how%E2%80%90to#doing-the-actual-wiring)
 
 ## [Home Assistant](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup)
-* [Installation & setup](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup)
+* [Installation & setup](./Installation-and-upgrade-guide-(v2026.06-or-newer))
 * [Writing values, automations](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)
 * [Example dashboard](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards)
 
