@@ -134,7 +134,7 @@ In this step we will activate the integration and add our ventilation(s). Unfort
   
     - **Step 2.4:**<br/><img width="600px" src="images/beta_v2026-06/step4.png" /><br/>These values are needed for proper calculation of the required minimum airflows for different scenarios (according to the German DIN 1946-6 / Norm for the proper planning of house ventilation devices; see Wiki Appendix).
   
-    - **Step 2.5:**<br/><img width="600px" src="images/beta_v2026-06/step5.png" /><br/>HA pops up this window after successful installation of _any_ device (not just a ventilation). You can assign a name again for the device (use the same as in the steps before, or choose a different one - as you like). Look at these two pictures to see the difference:<br/><br/>`Settings > Devices and Service > Helios/Vallox`:<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_1.png" /><br/><br/>`Settings > Developer Tools` (filtered for 'kwl'):<br/><img width="600px" src="images/beta_v2026-06/names_vs_ids_2.png" /><br/>
+    - **Step 2.5:**<br/><img width="600px" src="images/beta_v2026-06/step5.png" /><br/>HA pops up this window after successful installation of _any_ device (not just a ventilation). You can assign a name again for the device (use the same as in the steps before, or choose a different one - as you like). Look at these two pictures to see the difference:<br/><br/>`Settings > Devices and Service > Helios/Vallox`:<br/><img width="100%" src="images/beta_v2026-06/names_vs_ids_1.png" /><br/><br/>`Settings > Developer Tools` (filtered for 'kwl'):<br/><img width="100%" src="images/beta_v2026-06/names_vs_ids_2.png" /><br/>
 
 </details>
 
