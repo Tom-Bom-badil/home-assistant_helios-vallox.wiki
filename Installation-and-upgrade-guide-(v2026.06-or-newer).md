@@ -362,7 +362,8 @@ You are almost set. All required pictures have already been auto-downloaded alon
     
 ```yaml
 title: Ventilation
-path: vent-2026-06-1
+path: vent-2026-06-2
+separator_line: "-------------------------------------------------------------------"
 type: sections
 header: {}
 badges: []
@@ -447,6 +448,7 @@ sections:
                       boost_back_to_speed_prefix: 'Zurück zu Lüfterstufe ',
                       boost_back_to_speed_suffix: ' in',
                       label_selected_device: "Ausgewählte Lüftungsanlage",
+                      label_start: "Start",
                       label_cancel: "Abbrechen"
                     },
                     en: {
@@ -460,6 +462,7 @@ sections:
                       boost_back_to_speed_prefix: 'Back to fan speed ',
                       boost_back_to_speed_suffix: ' in',
                       label_selected_device: "Selected ventilation unit",
+                      label_start: "Start",
                       label_cancel: "Cancel"
                     },
                     fr: {
@@ -472,7 +475,8 @@ sections:
                       boost_active: "Actif",
                       boost_back_to_speed_prefix: 'Retour à la vitesse ',
                       boost_back_to_speed_suffix: ' dans',
-                      label_selected_device: "Unité de ventilation sélectionnée",
+                      label_selected_device: "Unité sélectionnée",
+                      label_start: "Démarrer",
                       label_cancel: "Annuler"
                     },
                     es: {
@@ -485,7 +489,8 @@ sections:
                       boost_active: "Activo",
                       boost_back_to_speed_prefix: 'Volver a velocidad ',
                       boost_back_to_speed_suffix: ' en',
-                      label_selected_device: "Unidad de ventilación seleccionada",
+                      label_selected_device: "Unidad seleccionada",
+                      label_start: "Iniciar",
                       label_cancel: "Cancelar"
                     },
                     nl: {
@@ -498,7 +503,8 @@ sections:
                       boost_active: "Actief",
                       boost_back_to_speed_prefix: 'Terug naar stand ',
                       boost_back_to_speed_suffix: ' over',
-                      label_selected_device: "Geselecteerde ventilatie-unit",
+                      label_selected_device: "Geselecteerde unit",
+                      label_start: "Start",
                       label_cancel: "Annuleren"
                     },
                     da: {
@@ -512,6 +518,7 @@ sections:
                       boost_back_to_speed_prefix: 'Tilbage til ventilationsniveau ',
                       boost_back_to_speed_suffix: ' om',
                       label_selected_device: "Valgt ventilationsenhed",
+                      label_start: "Start",
                       label_cancel: "Annuller"
                     },
                     sv: {
@@ -525,6 +532,7 @@ sections:
                       boost_back_to_speed_prefix: 'Tillbaka till fläkthastighet ',
                       boost_back_to_speed_suffix: ' om',
                       label_selected_device: "Vald ventilationsenhet",
+                      label_start: "Starta",
                       label_cancel: "Avbryt"
                     },
                     no: {
@@ -538,6 +546,7 @@ sections:
                       boost_back_to_speed_prefix: 'Tilbake til ventilasjonsnivå ',
                       boost_back_to_speed_suffix: ' om',
                       label_selected_device: "Valgt ventilasjonsenhet",
+                      label_start: "Start",
                       label_cancel: "Avbryt"
                     },
                     fi: {
@@ -551,6 +560,7 @@ sections:
                       boost_back_to_speed_prefix: 'Takaisin ilmanvaihtotasolle ',
                       boost_back_to_speed_suffix: ' kuluttua',
                       label_selected_device: "Valittu ilmanvaihtolaite",
+                      label_start: "Käynnistä",
                       label_cancel: "Peruuta"
                     }
                   };
@@ -980,7 +990,6 @@ sections:
                     - font-weight: 600
                     - text-align: center
               - type: custom:button-card
-                triggers_update: all
                 style:
                   top: 58%
                   left: 50%
@@ -1017,14 +1026,13 @@ sections:
                   boost_settings:
                     card:
                       type: custom:button-card
-                      triggers_update: all
                       show_icon: false
                       show_state: false
                       show_name: true
                       name: |
                         [[[
                           const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
+                          const active = states[`binary_sensor.${slug}_softboost_active`]?.state === 'on';
 
                           const KEY="helios.i18n.display";
                           let s = {};
@@ -1063,7 +1071,7 @@ sections:
                           - height: |
                               [[[
                                 const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                   ? '10em'
                                   : '7em';
                               ]]]
@@ -1073,7 +1081,7 @@ sections:
                           - box-shadow: |
                               [[[
                                 const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                   ? 'inset 0px 0px 10px 2px #5CCA03'
                                   : 'none';
                               ]]]
@@ -1083,7 +1091,7 @@ sections:
                           - padding: |
                               [[[
                                 const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                   ? '0'
                                   : '14px 10px 5px 10px';
                               ]]]
@@ -1101,7 +1109,7 @@ sections:
                             - display: |
                                 [[[
                                   const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                     ? 'none'
                                     : 'block';
                                 ]]]
@@ -1113,7 +1121,7 @@ sections:
                             - display: |
                                 [[[
                                   const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                     ? 'none'
                                     : 'block';
                                 ]]]
@@ -1130,7 +1138,7 @@ sections:
                             - display: |
                                 [[[
                                   const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                  return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                  return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                     ? 'block'
                                     : 'none';
                                 ]]]
@@ -1138,7 +1146,6 @@ sections:
                         fanspeed:
                           card:
                             type: custom:button-card
-                            triggers_update: all
                             show_icon: false
                             show_name: false
                             show_state: false
@@ -1267,7 +1274,6 @@ sections:
                         duration:
                           card:
                             type: custom:button-card
-                            triggers_update: all
                             show_icon: false
                             show_name: false
                             show_state: false
@@ -1456,7 +1462,7 @@ sections:
                           - display: |
                               [[[
                                 const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                                return states[`switch.${slug}_softboost_active`]?.state === 'on'
+                                return states[`binary_sensor.${slug}_softboost_active`]?.state === 'on'
                                   ? 'none'
                                   : 'block';
                               ]]]
@@ -1484,34 +1490,28 @@ sections:
                       icon: mdi:play
                       tap_action:
                         action: call-service
-                        service: |
-                          [[[
-                            const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                            return states[`switch.${slug}_softboost_active`]?.state === 'on'
-                              ? 'switch.turn_off'
-                              : 'switch.turn_on';
-                          ]]]
+                        service: button.press
                         target:
                           entity_id: |
                             [[[
                               const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                              return `switch.${slug}_softboost_active`;
+                              return `button.${slug}_softboost_start_stop`;
                             ]]]
                       name: |
                         [[[
                           const slug = states['select.helios_vallox_ui_device_select']?.attributes?.selected_slug || 'ventilation';
-                          const active = states[`switch.${slug}_softboost_active`]?.state === 'on';
-
-                          if (!active) return 'Start ⏵';
+                          const active = states[`binary_sensor.${slug}_softboost_active`]?.state === 'on';
 
                           const KEY="helios.i18n.display";
                           try {
                             const d = JSON.parse(localStorage.getItem(KEY));
                             const lang = d?.lang || "de";
                             const s = d?.strings?.[lang] || d?.strings?.de || {};
+
+                            if (!active) return (s.label_start || "Start") + ' ⏵';
                             return '⏹ ' + (s.label_cancel || "Cancel");
                           } catch (e) {
-                            return '⏹ Cancel';
+                            return active ? '⏹ Cancel' : 'Start ⏵';
                           }
                         ]]]
                       styles:
@@ -1611,8 +1611,6 @@ sections:
               action: none
             double_tap_action:
               action: none
-            triggers_update:
-              - select.helios_vallox_ui_device_select
             styles:
               card:
                 - background: transparent
@@ -2384,6 +2382,7 @@ sections:
                   --ha-card-border-width: 0px;
                 }
   - type: grid
+    column_span: 2
     cards:
       - type: custom:plotly-graph
         grid_options:
@@ -2643,7 +2642,6 @@ sections:
               font:
                 color: rgba(255, 255, 255, 0.5)
                 size: 14
-    column_span: 2
 
 ```
   </details>
