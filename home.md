@@ -9,9 +9,9 @@ This is a Home Assistant integration that enables communication with specific He
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol.
 
-**Confirmed installations:** _`Helios EC 200 Pro R/L`, `Helios EC 300 Pro R/L`, `Helios EC 500 Pro`, `Vallox 130D *`, `Vallox 080SE`, `Vallox 090SE`, `Vallox 096SE`, `Vallox 145SE`, `Vallox 910SE`, `Vallox Digit SE`, `Vallo Plus 350SE`, `Vallo Plus 510SE`._
+**Confirmed installations:** _`Helios EC 200 Pro R/L`, `Helios EC 300 Pro R/L`, `Helios EC 500 Pro`, `Vallox 130D *`, `Vallox 080SE`, `Vallox 090SE`, `Vallox 096SE`, `Vallox 110SE`, `Vallox 121SE`, `Vallox 145SE`, `Vallox 150SE`, `Vallo Plus 350SE`, `Vallo Plus 500SE`, `Vallo Plus 510SE`, `Vallox 910SE`, `Vallox Digit SE`._
 
-**Should_ work:** _`Vallox 110SE / 121SE ** / 150 SE / 270SE`, `Vallox Digit SE2`, `Vallox ValloPlus SE500`.<br/>
+**Should_ work:** _`Vallox 150 SE / 270SE`, `Vallox Digit SE2` (there are likely more).<br/>
 (Please report back if you got the integration running on one of these models, thanks in advance!)_
 
 <sub><sup>*</sup> 130D with adjustments in `const.py`, as some of the registers have different addresses, see [old wiki](https://github.com/Tom-Bom-badil/SmartHomeNG-Helios/wiki).</sub><br/>
