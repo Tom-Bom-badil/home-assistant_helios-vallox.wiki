@@ -341,7 +341,7 @@ sections:
                         : navigator?.language || "en"
                     ).toLowerCase().split("-")[0];
                     if (l === "nb" || l === "nn") return "no";
-                    return ["de", "en", "fr", "es", "nl", "da", "sv", "no", "fi"].includes(l)
+                    return ["de", "en", "fr", "es", "nl", "da", "sv", "nb", "fi", "cs", "sk", "pl"].includes(l)
                       ? l
                       : "en";
                   };
@@ -493,7 +493,7 @@ sections:
                       gauge_power_consumption: "Energiförbrukning",
                       graph_titles: ["Temperaturer °C", "Effektivitet %", "Ventilationsnivå", "Uteluft", "Frånluft", "Tilluft", "Avluft", "Effektivitet"]
                     },
-                    nb: {
+                    no: {
                       temp_titles: ["Uteluft", "Tilluft", "Avtrekksluft", "Avkastluft"],
                       page2_title: "Trinn (hold inne)",
                       page3_title: "Alternativ boost",
