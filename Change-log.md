@@ -1,6 +1,8 @@
-<br/><br/>
+<br/>
 
 ## 🔥 Upcoming in the next release 🔥
+
+### Improve Wiki and Localizations
 
 <details>
 <summary>Click here to show / hide the list of changes</summary>
