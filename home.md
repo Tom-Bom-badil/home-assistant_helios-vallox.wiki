@@ -29,17 +29,20 @@ By default, the integration polls the device approximately every minute and read
 
 | **Status** | **Settings** |
 |:----------|:-----------|
-| (r/o) **remote control LEDs 1..4**<br> _Power, CO<sub>2</sub> warning, humidity warning, winter mode_ | (r/w) **On/off switch**<br> _Power off or on_ |
+| (r/o) **remote control LEDs 1..4**<br> _Power, CO<sub>2</sub> warning, humidity warning, winter mode_ | (r/w) **On / off switch**<br> _Power off or on_ |
 | (r/o) **remote control indicators**<br> _Clean filter, heating active, system fault, service required_ | (r/w) **Boost mode**<br> _Fireplace or normal boost_ |
 | (r/o) **boost status**<br> _Boost on/off, and remaining minutes if on_ | (r/w) **Defrost start / hysteresis**<br> _Automatic (de-)activation at x °C_ |
 | (r/o) **system faults**<br> _Any errors or faults detected_ | (r/w) **Pre-/post heating**<br> _Automatic activation at x °C_ |
 | (r/o) **heating status**<br> _Pre/post heating active or not_ | (r/w) **Service interval**<br> _Reminder after x months_ |
 | (r/w) **service time remaining**<br> _Service due in x months_ | (r/w) **Summer / winter mode**<br> _Controls use of bypass_ |
-| <br/> |  |
-| **Fans** | **Temperatures** |
+
+<br/>
+
+| **Fans** | **Measurements** |
+|:----------|:-----------|
 | (r/w) **fanspeed**<br> _The currently set fan speed (1..8)._ | (r/o) **outside_temp, inlet_temp, outlet_temp, exhaust_temp**<br> _The NTC5K temperature sensor measurements in °C._ |
-| (r/w) **initial_fanspeed**<br> _Fan speed after powering on (1..8)._ | |
-| (r/w) **max_fanspeed**<br> _Maximum settable fan speed (1..8)._ | |
+| (r/w) **initial_fanspeed**<br> _Fan speed after powering on (1..8)._ | (r/o) CO<sub>2</sub> Level (if sensors are installed); the corresponding setpoint is writeable|
+| (r/w) **max_fanspeed**<br> _Maximum settable fan speed (1..8)._ | Humidity levels (if sensors are installed); the corresponding setpoint is writeable |
 | (r/w) **output-/input_fan_percent**<br> _Reduction of each fan (if any)._ | |
 | (r/w) **output-/input_fan_off**<br> _Off-switch for both fans (e.g. for defrost or fireplace boost)._ | |
 
