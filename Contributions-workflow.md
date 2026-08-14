@@ -95,5 +95,22 @@ if you want to help developing the integration further.
   much easier to help with small fixes, cleanup, merge conflicts, or targeting
   the right branch.
 
+## The 'Developer Mode'
+
+The developer mode is activated by manually creating the file `constants/local_dev.py`. Note that this file is automatically excluded from Github uploads / code pushes by using the `.gitignore` file. If you upload / manage the code by hand, please do _NOT_ upload this file to your Github repo:
+
+```python
+# custom_components/helios_vallox_ventilation/constants/local_dev.py
+
+DEVELOPER_MODE = True
+```
+
+It will offer the following features which are helpful during development:
+
+- The device selector will always show up on the dashboard, even if only one installed device is found (default: hide when 1 device only).
+- All CO2 readings, calculations and controls will be made available, even if no sensors are detected.
+- All rH readings, calculations and controls will be made available, even if no sensors are detected.
+- The bus address of HA will be set to #0x2D (default for non-dev: #0x2E) to enable two integration instances (1 production, 1 dev), targetting the same ventilation on the same bus.
+
 
 **❤️ Once more: Thank you for contributing, much appreciated!!! :) ❤️**

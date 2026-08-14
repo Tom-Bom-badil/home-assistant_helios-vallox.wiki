@@ -1,14 +1,14 @@
-The integration implements a 'write service' that can be used to send values to registers, allowing you to control the ventilation and its parameters from within HA. The translation of values is performed automatically, along with a plausibility check for valid/writable registers and valid values:
+Besides offering many entities as numbers, switches etc (which you can change by default), the integration also implements a 'write service' that can be used to send values to registers, allowing you to control the ventilation and its parameters from within HA. The translation of values is performed automatically, along with a plausibility check for valid/writable registers and valid values:
 
 - For switches, it will evaluate inputs such as 0/1, True/False, 'on'/'off', etc.
 - For temperatures, it will convert the value in °C to the internally used format.
 - For fan speeds, it will limit values to the range of 1 to 8.
 
-A list of all registers can always be found in the [vent_conf.yaml](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/custom_components/helios_vallox_ventilation/vent_conf.yaml). Please note that sensors with `state_class: "measurement"`, as well as `binary_sensors`, are read-only variables.
+A list of all variable names can be found in the [bus.py](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/blob/main/custom_components/helios_vallox_ventilation/constants/bus.py) (watch out if your variable is indeed writable).
 
 ## Manually triggered actions
 
-You can call the write service at any time from `Developer Tools → Services`. Simply specify the variable you want to write and its new value (for the variable name, omit the leading `sensor.ventilation_` of the full HA entity name and specify only its actual name as per `vent_conf.yaml`):
+You can call the write service at any time from `Developer Tools → Services`. Simply specify the variable you want to write and its new value:
 
 ```yaml
 action: helios_vallox_ventilation.write_value
@@ -64,7 +64,7 @@ Here a more advanced configuration, where the day of the week is also considered
       value: 1
 ```
 
-I have been using this type of automation for more than 10 years now - it increases the fan speed when people are at home, and switches down to basic ventilation when they are usually away. Additionally, it boosts the fan to level 6 for 20 minutes twice every night (02:00 and 04:00), ensuring fresh air at night through unattended ventilation control. Convenient!
+I have been using an automation like that for more than 10 years now - it increases the fan speed when people are at home, and switches down to basic ventilation when they are usually away. Additionally, it boosts the fan to level 6 for 20 minutes twice every night (02:00 and 04:00), ensuring fresh air at night through unattended ventilation control. Convenient!
 
 ![image](https://github.com/user-attachments/assets/c8850836-a61f-4f58-8788-4ce8788c6b49)
 
