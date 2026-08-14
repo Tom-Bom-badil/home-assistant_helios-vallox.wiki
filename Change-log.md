@@ -11,7 +11,8 @@
 
 - rework and streamline Wiki pages for better overview
 - centralize language definitions in example dashboard _(work in progress)_
-- add pl, cs, sk languages; rename no.json to nb.json to both integration and example dashboard _(work in progress)_
+- add pl, cs, sk languages to both integration and example dashboard _(work in progress)_
+- rename no.json to nb.json
 
 </details>
 
