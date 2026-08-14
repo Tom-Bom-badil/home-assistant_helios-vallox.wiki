@@ -70,7 +70,7 @@ if you want to help developing the integration further.
       git pull
       git checkout -b develop_yourname
 
-- **Start coding 🙂**  (you can find a lot of development-related information [here](./Development-and-Testing)) <br/>
+- **Start coding 🙂** <br/>
 
 ## Some simple guidelines
 

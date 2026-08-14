@@ -67,7 +67,7 @@ There’s no need to be overly selective about the cable. In the predecessor of 
 
 ## Just one more thing - a ready-made "Example Dashboard"
 
-See screenshots above: A multi-language copy/paste dashboard is available [here on the Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards).
+See screenshots above: A multi-language copy/paste dashboard is available [here on the Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup#-step-3-optional-preparations-for-the-example-dashboard).
 
 Languages that are currently supported: 🇨🇿 Czech (`cs`), 🇩🇰 Danish (`da`), 🇩🇪 German (`de`), 🇬🇧 English (`en`), 🇪🇸 Spanish (`es`), 🇫🇮 Finnish (`fi`), 🇫🇷 French (`fr`), 🇳🇴 Norwegian Bokmål (`nb`), 🇳🇱 Dutch (`nl`), 🇵🇱 Polish (`pl`), 🇸🇰 Slovak (`sk`), 🇸🇪 Swedish (`sv`). _(let me know if a language should be missing, it's easy to add)_
 

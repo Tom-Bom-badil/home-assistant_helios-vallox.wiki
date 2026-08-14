@@ -7,7 +7,7 @@
 **If you want to try out the latest beta, please proceed as follows:**
 
 - Go to HACS,
-- search for **SAMSON TROVIS 557x** and open the integration,
+- search for **HELIOS** or **VALLOX** and open the integration,
 - click the three-dot menu on the right, choose `Update information`,
 - click the three-dot menu again and choose `Redownload`,
 - a window will appear that lets you choose from all releases on GitHub,
