@@ -1,4 +1,6 @@
 
+  <br/>
+
 ## ✅ Step 1: Install the integration
 
 At first, we need to add the integration to HA:
