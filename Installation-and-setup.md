@@ -1,7 +1,7 @@
 
 ## ✅ Step 1: Install the integration
 
-From here onwards, the procedure is the same, no matter if upgrading or new installation. At first, we need to add the integration to HA:
+At first, we need to add the integration to HA:
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tom-bom-badil&repository=home-assistant_helios-vallox&category=Integration)
 
