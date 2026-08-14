@@ -7,6 +7,8 @@ This is a Home Assistant integration that enables communication with specific He
 
 <br/><img width=100% alt="pic3" src="https://github.com/user-attachments/assets/e686c02f-8eb3-4fa0-8f01-034c5d68046d" />
 
+## Which ventilation models are supported?
+
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol.
 
 **Confirmed installations:** _`Helios EC 200 Pro R/L`, `Helios EC 300 Pro R/L`, `Helios EC 500 Pro`, `Vallox 130D *`, `Vallox 080SE`, `Vallox 090SE`, `Vallox 096SE`, `Vallox 110SE`, `Vallox 121SE`, `Vallox 145SE`, `Vallox 150SE`, `Vallo Plus 350SE`, `Vallo Plus 500SE`, `Vallo Plus 510SE`, `Vallox 910SE`, `Vallox Digit SE`._
@@ -51,3 +53,11 @@ You will need:
 - A short cable (20–30 cm) with at least two wires (four wires if the converter is to be powered by the bus).
 
 There’s no need to be overly selective about the cable. In the predecessor of this integration, I successfully ran my adapter 24/7 for 10 years using two single NYM 1.5 mm² wires; no errors, always stable.
+
+## Bonus: A ready-made "Example Dashboard" (see screenshots above)
+
+A multi-language copy/paste dashboard is available here on the Wiki. Languages that are currently supported: 🇨🇿 Czech (`cs`), 🇩🇰 Danish (`da`), 🇩🇪 German (`de`), 🇬🇧 English (`en`), 🇪🇸 Spanish (`es`), 🇫🇮 Finnish (`fi`), 🇫🇷 French (`fr`), 🇳🇴 Norwegian Bokmål (`nb`), 🇳🇱 Dutch (`nl`), 🇵🇱 Polish (`pl`), 🇸🇰 Slovak (`sk`), 🇸🇪 Swedish (`sv`). _(let me know if a language should be missing, it's easy to add)_
+
+<br/>
+
+<div align="center" font-size="large">**❤️ Thank you for your interest in the integration, enjoy it! :) ❤️**</div>
