@@ -43,8 +43,6 @@ By default, the integration polls the device approximately every minute and read
 | (r/w) **output-/input_fan_percent**<br> _Reduction of each fan (if any)._ | |
 | (r/w) **output-/input_fan_off**<br> _Off-switch for both fans (e.g. for defrost or fireplace boost)._ | |
 
-Additional variables can be added by amending both `const.py` and `vent_conf.yaml`.
-
 ## What is needed?
 
 You will need:
