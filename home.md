@@ -7,7 +7,8 @@ This is a Home Assistant integration that enables communication with specific He
 
 <br/><img width=100% alt="pic3" src="https://github.com/user-attachments/assets/e686c02f-8eb3-4fa0-8f01-034c5d68046d" />
 
-## Which ventilation models are supported?
+
+## Supported ventilation models
 
 Over the years, users have installed the plugin on various models from both manufacturers. Additionally, documentation indicates that more models use the same proprietary protocol.
 
@@ -25,6 +26,7 @@ A writing service with register and data validation ensures safe control of your
 
 A list of tested RS485-LAN/WiFi adapters allows you to plug everything together without soldering tiny add-on boards or step-down converters - no need for own experiments.
 
+
 ## What data can I get?
 
 By default, the integration polls the device approximately every minute and reads more than 60 registers and coils (r/w indicates writable items, r/o read-only items):
@@ -39,11 +41,19 @@ By default, the integration polls the device approximately every minute and read
 | (r/w) **service time remaining**<br> _Service due in x months_ | (r/w) **Summer / winter mode**<br> _Controls use of bypass_ |
 |<br/>||
 | **Fans** | **Measurements** |
-| (r/w) **fanspeed**<br> _The currently set fan speed (1..8)._ | (r/o) **outside_temp, inlet_temp, outlet_temp, exhaust_temp**<br> _The NTC5K temperature sensor measurements in °C._ |
-| (r/w) **initial_fanspeed**<br> _Fan speed after powering on (1..8)._ | (r/o) CO<sub>2</sub> Level (if sensors are installed); the corresponding setpoint is writeable|
-| (r/w) **max_fanspeed**<br> _Maximum settable fan speed (1..8)._ | Humidity levels (if sensors are installed); the corresponding setpoint is writeable |
+| (r/w) **fanspeed**<br> _The currently set fan speed (1..8)._ | (r/o) **outside / inlet / outlet / exhaust temp**<br> _The NTC5K temperature sensor measurements in °C._ |
+| (r/w) **initial_fanspeed**<br> _Fan speed after powering on (1..8)._ | (r/o) **CO<sub>2</sub> Level (if sensors are installed)**<br>the corresponding setpoint is writeable|
+| (r/w) **max_fanspeed**<br> _Maximum settable fan speed (1..8)._ | (r/o) **Humidity levels (if sensors are installed)**<br> the corresponding setpoint is writeable |
 | (r/w) **output-/input_fan_percent**<br> _Reduction of each fan (if any)._ | |
 | (r/w) **output-/input_fan_off**<br> _Off-switch for both fans (e.g. for defrost or fireplace boost)._ | |
+
+
+## Extras
+
+- The integration will implement it's own `soft-boost` function, making it much easier to launch the boost mode (fireplace or not) with many simple options. Even from your mobile phone.<br/>Want to use the ventilation's built-in boost instead? Well, just do it, feel free - it's also available.
+- The integration `derives / calculates` a bunch of `values` from operational parameters, which are not available on your hardware remote control (current airflow, power consumption, temperature balance, required airflow adjusted to your specific house etc.).
+- A 1:1 `soft remote control`, optimized for mobile phose, replaces your hardware remote control at the wall - while you are sitting on your sofa. Well, actually it doesn't really 'replace' it - both can be used _simultaneously_ (if you want to get up from your sofa). ;)
+
 
 ## What is needed?
 
@@ -54,9 +64,12 @@ You will need:
 
 There’s no need to be overly selective about the cable. In the predecessor of this integration, I successfully ran my adapter 24/7 for 10 years using two single NYM 1.5 mm² wires; no errors, always stable.
 
-## Bonus: A ready-made "Example Dashboard" (see screenshots above)
 
-A multi-language copy/paste dashboard is available here on the Wiki. Languages that are currently supported: 🇨🇿 Czech (`cs`), 🇩🇰 Danish (`da`), 🇩🇪 German (`de`), 🇬🇧 English (`en`), 🇪🇸 Spanish (`es`), 🇫🇮 Finnish (`fi`), 🇫🇷 French (`fr`), 🇳🇴 Norwegian Bokmål (`nb`), 🇳🇱 Dutch (`nl`), 🇵🇱 Polish (`pl`), 🇸🇰 Slovak (`sk`), 🇸🇪 Swedish (`sv`). _(let me know if a language should be missing, it's easy to add)_
+## Just one more thing - a ready-made "Example Dashboard"
+
+See screenshots above: A multi-language copy/paste dashboard is available [here on the Wiki](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards).
+
+Languages that are currently supported: 🇨🇿 Czech (`cs`), 🇩🇰 Danish (`da`), 🇩🇪 German (`de`), 🇬🇧 English (`en`), 🇪🇸 Spanish (`es`), 🇫🇮 Finnish (`fi`), 🇫🇷 French (`fr`), 🇳🇴 Norwegian Bokmål (`nb`), 🇳🇱 Dutch (`nl`), 🇵🇱 Polish (`pl`), 🇸🇰 Slovak (`sk`), 🇸🇪 Swedish (`sv`). _(let me know if a language should be missing, it's easy to add)_
 
 <br/>
 
