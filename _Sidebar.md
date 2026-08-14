@@ -4,7 +4,7 @@
 * [For developers 🧑‍💻](./Contributions-workflow)
 
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
-* [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#introduction)
+* [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [What data can I get??](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-data-can-i-get)
 * [What is needed?](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki#what-is-needed)
 

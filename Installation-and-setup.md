@@ -57,7 +57,7 @@ The integration is now ready-to-use. The following steps are optional.
 > [!IMPORTANT]
 > The following steps are only for the users who want to install the example dashboard. Please note that as per now (June 2026) there is no known way how to 'auto-deliver' pre-made dashboard code or template code by using HACS, so you will need to install and keep the code updated manually .
 
-The example dashboard will provide you widgets that display the performance of your ventilation and a handy, fully interactive soft-remote control, e.g. for controlling the ventilation from your smartphone. It is available in 9 local languages (auto-detecting your local language). The entire view is made of single elements, so feel free to edit / add / delete it to your liking.
+The example dashboard will provide you widgets that display the performance of your ventilation and a handy, fully interactive soft-remote control, e.g. for controlling the ventilation from your smartphone. It is available in 12 local languages (auto-detecting your local language). The entire view is made of single elements, so feel free to edit / add / delete it to your liking.
 
 <details>
 <summary>1 - Click here to show / hide the required dashboard cards</summary>
