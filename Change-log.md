@@ -7,7 +7,7 @@
 <details>
 <summary>Click here to show / hide the list of changes</summary>
 
-👉 List of changes
+### 👉 List of changes
 
 - rework and streamline Wiki pages for better overview
 - centralize language definitions in example dashboard _(work in progress)_
@@ -24,7 +24,7 @@
 <details>
 <summary>Click here to show / hide the list of changes</summary>
 
-👉 List of changes
+### 👉 List of changes
 
 - added default profiles for Vallox 110SE and Helios EC200Pro
 - added a new 'alive' indicator with runtime-info attributes (`binary_sensor.yourdevicename_connection`)
@@ -43,7 +43,7 @@
 <details>
 <summary>Click here to show / hide the list of changes</summary>
 
-## 👉 List of changes
+### 👉 List of changes
 
 - Add config flow for editing ventilation settings after initial setup,
 - add (again) broadcasting register writes to all mainboards and remotes,
@@ -72,7 +72,7 @@
 <details>
 <summary>Click here to show / hide the list of changes</summary>
 
-  <br/>
+### 👉 List of changes
 
   - **New setup wizard:** The integration is now configured through Home Assistant’s step-by-step config flow - no more manual `configuration.yaml` editing during installation.
   
