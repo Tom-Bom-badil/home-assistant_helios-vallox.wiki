@@ -88,7 +88,7 @@ All three are installable by HACS, so installation is quick and should proceed w
   - Save, done.
   
   <details>
-  <summary>Click here to show / hide the template code - use the button to the right to copy</summary>
+  <summary>Click here to show / hide the template code 👈 use the button to the right to copy</summary>
   
   ```yaml
   button_card_templates:
@@ -267,7 +267,7 @@ You are almost set. All required pictures have already been auto-downloaded alon
 
 
   <details>
-  <summary>Click here to show / hide the view YAML - use the button to the right to copy</summary>
+  <summary>Click here to show / hide the view YAML 👈 use the button to the right to copy</summary>
     
 ```yaml
 title: Vent Beta 2026-09-1

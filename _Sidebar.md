@@ -21,7 +21,7 @@
 ## [Home Assistant](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Installation-and-setup)
 * [Installation & setup](./Installation-and-setup)
 * [Writing values, automations](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)
-* [Example dashboard](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Dashboard-widgets-&-cards)
+
 
 ## [Appendix](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
 * [Tested RS485 converters](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors)
