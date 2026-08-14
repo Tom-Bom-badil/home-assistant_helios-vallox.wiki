@@ -1,5 +1,10 @@
 
-_** !!! PLEASE NOTE: PANTA RHEI - SOME FEATURES ARE STILL EXPERIMENTAL, SOME CARDS STILL REQUIRE MORE WORK !!! **_
+This page explains how to install the 'Example Dashboard' (aka pre-made Dashboard).
+
+The example dashboard automatically detects the language selected in Home Assistant and uses the matching localised labels where available. English is used as fallback if the selected language is not supported. Currently, the following languages are implemented:
+ 
+🇨🇿 Czech (`cs`), 🇩🇰 Danish (`da`), 🇩🇪 German (`de`), 🇬🇧 English (`en`), 🇪🇸 Spanish (`es`), 🇫🇮 Finnish (`fi`), 🇫🇷 French (`fr`), 🇳🇴 Norwegian Bokmål (`nb`), 🇳🇱 Dutch (`nl`), 🇵🇱 Polish (`pl`), 
+🇸🇰 Slovak (`sk`), 🇸🇪 Swedish (`sv`).
 
 
 ##  📝 Installing the example dashbord
