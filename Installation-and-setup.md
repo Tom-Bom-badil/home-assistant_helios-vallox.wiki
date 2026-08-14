@@ -157,13 +157,13 @@ All three are installable by HACS, so installation is quick and should proceed w
           - background-image: |
               [[[
                 const state = (entity?.state || '').toLowerCase();
-  
+
                 const isOn =
                   state === 'on' ||
                   state === 'winter';
-  
+
                 const image = isOn ? 'btn_green_on.png' : 'btn_green_off.png';
-  
+
                 return `url("/local/community/helios_vallox_ventilation/${image}")`;
               ]]]
           - background-size: contain
@@ -270,9 +270,9 @@ You are almost set. All required pictures have already been auto-downloaded alon
   <summary>Click here to show / hide the view YAML - use the button to the right to copy</summary>
     
 ```yaml
-title: Ventilation
-path: vent-2026-06-2
-separator_line: "--------------------------------------------------------------------"
+title: Vent Beta 2026-09-1
+path: vent-beta-2026-09-1
+separator_line: --------------------------------------------------------------------
 type: sections
 header: {}
 badges: []
@@ -296,7 +296,7 @@ sections:
   - type: grid
     cards:
       - type: heading
-        icon: " "
+        icon: ' '
         heading_style: title
         style: |
           ha-card {
@@ -358,7 +358,14 @@ sections:
                       boost_back_to_speed_suffix: ' in',
                       label_selected_unit: "Ausgewählte Lüftungsanlage",
                       label_start: "Start",
-                      label_cancel: "Abbrechen"
+                      label_cancel: "Abbrechen",
+                      gauge_fanspeed: "Lüftungsstufe",
+                      gauge_efficiency: "Effizienz",
+                      din_table: ["DIN-Berechnungen für dieses Haus", "Luftaustausch", "Feuchteschutz", "Reduzierte Lüftung", "Normale Lüftung", "Stoßlüftung"],
+                      balance: "Bilanz",
+                      gauge_air_exchange: "Luftaustausch",
+                      gauge_power_consumption: "Energieverbrauch",
+                      graph_titles: ["Temperaturen °C", "Effizienz %", "Lüftungsstufe", "Außenluft", "Abluft", "Zuluft", "Fortluft", "Effizienz"]
                     },
                     en: {
                       temp_titles: ["Outdoor air", "Supply air", "Extract air", "Exhaust air"],
@@ -372,7 +379,14 @@ sections:
                       boost_back_to_speed_suffix: ' in',
                       label_selected_unit: "Selected ventilation unit",
                       label_start: "Start",
-                      label_cancel: "Cancel"
+                      label_cancel: "Cancel",
+                      gauge_fanspeed: "Fan speed",
+                      gauge_efficiency: "Efficiency",
+                      din_table: ["DIN calculations for this house", "Air exchange", "Moisture protection", "Reduced ventilation", "Normal ventilation", "Boost ventilation"],
+                      balance: "Balance",
+                      gauge_air_exchange: "Air exchange",
+                      gauge_power_consumption: "Power consumption",
+                      graph_titles: ["Temperatures °C", "Efficiency %", "Fan speed", "Outdoor air", "Extract air", "Supply air", "Exhaust air", "Efficiency"]
                     },
                     fr: {
                       temp_titles: ["Air extérieur", "Air soufflé", "Air extrait", "Air rejeté"],
@@ -386,7 +400,14 @@ sections:
                       boost_back_to_speed_suffix: ' dans',
                       label_selected_unit: "Unité sélectionnée",
                       label_start: "Démarrer",
-                      label_cancel: "Annuler"
+                      label_cancel: "Annuler",
+                      gauge_fanspeed: "Niveau de ventilation",
+                      gauge_efficiency: "Efficacité",
+                      din_table: ["Calculs DIN pour cette maison", "Renouvellement d’air", "Protection contre l’humidité", "Ventilation réduite", "Ventilation normale", "Ventilation intensive"],
+                      balance: "Bilan",
+                      gauge_air_exchange: "Renouvellement d’air",
+                      gauge_power_consumption: "Consommation d’énergie",
+                      graph_titles: ["Températures °C", "Efficacité %", "Niveau de ventilation", "Air extérieur", "Air extrait", "Air soufflé", "Air rejeté", "Efficacité"]
                     },
                     es: {
                       temp_titles: ["Aire exterior", "Impulsión", "Extracción", "Expulsión"],
@@ -400,7 +421,14 @@ sections:
                       boost_back_to_speed_suffix: ' en',
                       label_selected_unit: "Unidad seleccionada",
                       label_start: "Iniciar",
-                      label_cancel: "Cancelar"
+                      label_cancel: "Cancelar",
+                      gauge_fanspeed: "Nivel de ventilación",
+                      gauge_efficiency: "Eficiencia",
+                      din_table: ["Cálculos DIN para esta vivienda", "Renovación de aire", "Protección contra la humedad", "Ventilación reducida", "Ventilación normal", "Ventilación intensiva"],
+                      balance: "Balance",
+                      gauge_air_exchange: "Renovación de aire",
+                      gauge_power_consumption: "Consumo de energía",
+                      graph_titles: ["Temperaturas °C", "Eficiencia %", "Nivel de ventilación", "Aire exterior", "Aire de extracción", "Aire de impulsión", "Aire expulsado", "Eficiencia"]
                     },
                     nl: {
                       temp_titles: ["Buitenlucht", "Toevoer", "Afvoer", "Uitblaas"],
@@ -414,7 +442,14 @@ sections:
                       boost_back_to_speed_suffix: ' over',
                       label_selected_unit: "Geselecteerde unit",
                       label_start: "Start",
-                      label_cancel: "Annuleren"
+                      label_cancel: "Annuleren",
+                      gauge_fanspeed: "Ventilatiestand",
+                      gauge_efficiency: "Efficiëntie",
+                      din_table: ["DIN-berekeningen voor dit huis", "Luchtverversing", "Vochtbescherming", "Gereduceerde ventilatie", "Normale ventilatie", "Boostventilatie"],
+                      balance: "Balans",
+                      gauge_air_exchange: "Luchtverversing",
+                      gauge_power_consumption: "Energieverbruik",
+                      graph_titles: ["Temperaturen °C", "Efficiëntie %", "Ventilatiestand", "Buitenlucht", "Afvoerlucht", "Toevoerlucht", "Uitblaaslucht", "Efficiëntie"]
                     },
                     da: {
                       temp_titles: ["Udeluft", "Tilluft", "Fraluft", "Afluft"],
@@ -428,7 +463,14 @@ sections:
                       boost_back_to_speed_suffix: ' om',
                       label_selected_unit: "Valgt ventilationsenhed",
                       label_start: "Start",
-                      label_cancel: "Annuller"
+                      label_cancel: "Annuller",
+                      gauge_fanspeed: "Ventilationstrin",
+                      gauge_efficiency: "Effektivitet",
+                      din_table: ["DIN-beregninger for dette hus", "Luftudskiftning", "Fugtbeskyttelse", "Reduceret ventilation", "Normal ventilation", "Boostventilation"],
+                      balance: "Balance",
+                      gauge_air_exchange: "Luftudskiftning",
+                      gauge_power_consumption: "Energiforbrug",
+                      graph_titles: ["Temperaturer °C", "Effektivitet %", "Ventilationstrin", "Udeluft", "Udsugningsluft", "Indblæsningsluft", "Afkastluft", "Effektivitet"]
                     },
                     sv: {
                       temp_titles: ["Uteluft", "Tilluft", "Frånluft", "Avluft"],
@@ -442,9 +484,16 @@ sections:
                       boost_back_to_speed_suffix: ' om',
                       label_selected_unit: "Vald ventilationsenhet",
                       label_start: "Starta",
-                      label_cancel: "Avbryt"
+                      label_cancel: "Avbryt",
+                      gauge_fanspeed: "Ventilationsnivå",
+                      gauge_efficiency: "Effektivitet",
+                      din_table: ["DIN-beräkningar för detta hus", "Luftväxling", "Fuktskydd", "Reducerad ventilation", "Normal ventilation", "Forcerad ventilation"],
+                      balance: "Balans",
+                      gauge_air_exchange: "Luftväxling",
+                      gauge_power_consumption: "Energiförbrukning",
+                      graph_titles: ["Temperaturer °C", "Effektivitet %", "Ventilationsnivå", "Uteluft", "Frånluft", "Tilluft", "Avluft", "Effektivitet"]
                     },
-                    no: {
+                    nb: {
                       temp_titles: ["Uteluft", "Tilluft", "Avtrekksluft", "Avkastluft"],
                       page2_title: "Trinn (hold inne)",
                       page3_title: "Alternativ boost",
@@ -456,7 +505,77 @@ sections:
                       boost_back_to_speed_suffix: ' om',
                       label_selected_unit: "Valgt ventilasjonsenhet",
                       label_start: "Start",
-                      label_cancel: "Avbryt"
+                      label_cancel: "Avbryt",
+                      gauge_fanspeed: "Ventilasjonstrinn",
+                      gauge_efficiency: "Effektivitet",
+                      din_table: ["DIN-beregninger for dette huset", "Luftutskifting", "Fuktbeskyttelse", "Redusert ventilasjon", "Normal ventilasjon", "Forsert ventilasjon"],
+                      balance: "Balanse",
+                      gauge_air_exchange: "Luftutskifting",
+                      gauge_power_consumption: "Energiforbruk",
+                      graph_titles: ["Temperaturer °C", "Effektivitet %", "Ventilasjonstrinn", "Uteluft", "Avtrekksluft", "Tilluft", "Avkastluft", "Effektivitet"]
+                    },
+                    cs: {
+                      temp_titles: ["Venkovní vzduch", "Přiváděný vzduch", "Odváděný vzduch", "Odpadní vzduch"],
+                      page2_title: "Stupeň (podržte pro nastavení)",
+                      page3_title: "Alternativní časované intenzivní větrání",
+                      label_fanspeed: "Stupeň ventilátoru",
+                      label_minutes: "Minuty",
+                      label_fireplace: "Krbový režim",
+                      boost_active: "Aktivní",
+                      boost_back_to_speed_prefix: 'Zpět na stupeň ventilátoru ',
+                      boost_back_to_speed_suffix: ' za',
+                      label_selected_unit: "Vybraná ventilační jednotka",
+                      label_start: "Spustit",
+                      label_cancel: "Zrušit",
+                      gauge_fanspeed: "Stupeň ventilátoru",
+                      gauge_efficiency: "Účinnost",
+                      din_table: ["Výpočty DIN pro tento dům", "Výměna vzduchu", "Ochrana proti vlhkosti", "Snížené větrání", "Normální větrání", "Intenzivní větrání"],
+                      balance: "Bilance",
+                      gauge_air_exchange: "Výměna vzduchu",
+                      gauge_power_consumption: "Spotřeba energie",
+                      graph_titles: ["Teploty °C", "Účinnost %", "Stupeň ventilátoru", "Venkovní vzduch", "Odváděný vzduch", "Přiváděný vzduch", "Odpadní vzduch", "Účinnost"]
+                    },
+                    sk: {
+                      temp_titles: ["Vonkajší vzduch", "Privádzaný vzduch", "Odvádzaný vzduch", "Odpadový vzduch"],
+                      page2_title: "Stupeň (podržte na nastavenie)",
+                      page3_title: "Alternatívne časované intenzívne vetranie",
+                      label_fanspeed: "Stupeň ventilátora",
+                      label_minutes: "Minúty",
+                      label_fireplace: "Krbový režim",
+                      boost_active: "Aktívny",
+                      boost_back_to_speed_prefix: 'Späť na stupeň ventilátora ',
+                      boost_back_to_speed_suffix: ' o',
+                      label_selected_unit: "Vybraná vetracia jednotka",
+                      label_start: "Spustiť",
+                      label_cancel: "Zrušiť",
+                      gauge_fanspeed: "Stupeň ventilátora",
+                      gauge_efficiency: "Účinnosť",
+                      din_table: ["Výpočty DIN pre tento dom", "Výmena vzduchu", "Ochrana proti vlhkosti", "Znížené vetranie", "Normálne vetranie", "Intenzívne vetranie"],
+                      balance: "Bilancia",
+                      gauge_air_exchange: "Výmena vzduchu",
+                      gauge_power_consumption: "Spotreba energie",
+                      graph_titles: ["Teploty °C", "Účinnosť %", "Stupeň ventilátora", "Vonkajší vzduch", "Odvádzaný vzduch", "Privádzaný vzduch", "Odpadový vzduch", "Účinnosť"]
+                    },
+                    pl: {
+                      temp_titles: ["Powietrze zewnętrzne", "Powietrze nawiewane", "Powietrze wywiewane", "Powietrze wyrzutowe"],
+                      page2_title: "Stopień (przytrzymaj, aby ustawić)",
+                      page3_title: "Alternatywna czasowa wentylacja intensywna",
+                      label_fanspeed: "Stopień wentylatora",
+                      label_minutes: "Minuty",
+                      label_fireplace: "Tryb kominkowy",
+                      boost_active: "Aktywny",
+                      boost_back_to_speed_prefix: 'Powrót do stopnia wentylatora ',
+                      boost_back_to_speed_suffix: ' za',
+                      label_selected_unit: "Wybrana centrala wentylacyjna",
+                      label_start: "Uruchom",
+                      label_cancel: "Anuluj",
+                      gauge_fanspeed: "Stopień wentylatora",
+                      gauge_efficiency: "Sprawność",
+                      din_table: ["Obliczenia DIN dla tego domu", "Wymiana powietrza", "Ochrona przed wilgocią", "Wentylacja zredukowana", "Wentylacja normalna", "Wentylacja intensywna"],
+                      balance: "Bilans",
+                      gauge_air_exchange: "Wymiana powietrza",
+                      gauge_power_consumption: "Zużycie energii",
+                      graph_titles: ["Temperatury °C", "Sprawność %", "Stopień wentylatora", "Powietrze zewnętrzne", "Powietrze wywiewane", "Powietrze nawiewane", "Powietrze wyrzutowe", "Sprawność"]
                     },
                     fi: {
                       temp_titles: ["Ulkoilma", "Tuloilma", "Poistoilma", "Jäteilma"],
@@ -470,7 +589,14 @@ sections:
                       boost_back_to_speed_suffix: ' kuluttua',
                       label_selected_unit: "Valittu ilmanvaihtolaite",
                       label_start: "Käynnistä",
-                      label_cancel: "Peruuta"
+                      label_cancel: "Peruuta",
+                      gauge_fanspeed: "Ilmanvaihtotaso",
+                      gauge_efficiency: "Hyötysuhde",
+                      din_table: ["DIN-laskelmat tälle talolle", "Ilmanvaihto", "Kosteussuojaus", "Alennettu ilmanvaihto", "Normaali ilmanvaihto", "Tehostettu ilmanvaihto"],
+                      balance: "Lämpötase",
+                      gauge_air_exchange: "Ilmanvaihto",
+                      gauge_power_consumption: "Energiankulutus",
+                      graph_titles: ["Lämpötilat °C", "Hyötysuhde %", "Ilmanvaihtotaso", "Ulkoilma", "Poistoilma", "Tuloilma", "Jäteilma", "Hyötysuhde"]
                     }
                   };
                   const data = {
@@ -483,7 +609,7 @@ sections:
           - type: conditional
             conditions:
               - entity: number.helios_vallox_ui_display_select
-                state: "1"
+                state: '1'
             elements:
               - type: image
                 image: /local/community/helios_vallox_ventilation/rc_buttontexts.png
@@ -621,7 +747,7 @@ sections:
                     - padding: 0
                     - margin: 0
                     - color: black
-                    - background-color: "#5CCA03"
+                    - background-color: '#5CCA03'
                     - border: 2px inset lightgrey
                     - display: |
                         [[[
@@ -755,7 +881,7 @@ sections:
             type: conditional
             conditions:
               - entity: number.helios_vallox_ui_display_select
-                state: "2"
+                state: '2'
             elements:
               - type: custom:button-card
                 title: Set fan speed header
@@ -861,7 +987,7 @@ sections:
             type: conditional
             conditions:
               - entity: number.helios_vallox_ui_display_select
-                state: "3"
+                state: '3'
             elements:
               - type: custom:button-card
                 title: Timed boost header
@@ -1005,7 +1131,7 @@ sections:
                                   : '14px 10px 5px 10px';
                               ]]]
                         name:
-                          - color: "#5CCA03"
+                          - color: '#5CCA03'
                           - position: absolute
                           - top: 2em
                           - left: 0
@@ -1037,11 +1163,11 @@ sections:
                             - margin-left: 10px
                             - margin-right: 10px
                           timer:
-                            - background: "#5CCA03"
+                            - background: '#5CCA03'
                             - border-radius: 8px
                             - margin-left: 1em
                             - margin-right: 1em
-                            - margin-top: "-80px"
+                            - margin-top: -80px
                             - height: 2em
                             - line-height: 1em
                             - display: |
@@ -1060,14 +1186,14 @@ sections:
                             show_state: false
                             styles:
                               card:
-                                - background: "#5CCA03"
+                                - background: '#5CCA03'
                                 - color: black
                                 - border-radius: 12px
                                 - box-shadow: none
                                 - padding: 8px 10px
                                 - min-height: 52px
                               grid:
-                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-areas: '"icon label minus value plus"'
                                 - grid-template-columns: 44px 1fr 32px 42px 32px
                                 - align-items: center
                                 - column-gap: 0px
@@ -1188,14 +1314,14 @@ sections:
                             show_state: false
                             styles:
                               card:
-                                - background: "#5CCA03"
+                                - background: '#5CCA03'
                                 - color: black
                                 - border-radius: 12px
                                 - box-shadow: none
                                 - padding: 8px 10px
                                 - min-height: 52px
                               grid:
-                                - grid-template-areas: "\"icon label minus value plus\""
+                                - grid-template-areas: '"icon label minus value plus"'
                                 - grid-template-columns: 44px 1fr 32px 42px 32px
                                 - align-items: center
                                 - column-gap: 0px
@@ -1351,11 +1477,11 @@ sections:
                       show_name: true
                       show_state: false
                       state:
-                        - value: "on"
+                        - value: 'on'
                           styles:
                             icon:
-                              - color: "#5CCA03"
-                        - value: "off"
+                              - color: '#5CCA03'
+                        - value: 'off'
                           styles:
                             icon:
                               - color: lightgrey
@@ -1376,7 +1502,7 @@ sections:
                                   : 'block';
                               ]]]
                         grid:
-                          - grid-template-areas: "\"i n\""
+                          - grid-template-areas: '"i n"'
                           - grid-template-columns: min-content auto
                           - align-items: center
                         icon:
@@ -1429,7 +1555,7 @@ sections:
                           - background: transparent
                           - border: none
                           - box-shadow: none
-                          - margin-top: "-2px"
+                          - margin-top: -2px
           - type: custom:button-card
             name: info_speed_timer_buttons
             entity: none
@@ -1466,7 +1592,7 @@ sections:
                         : "translate(0%, 0%)";
                     ]]]
               grid:
-                - grid-template-areas: "\"infobtn speedbtn timerbtn\""
+                - grid-template-areas: '"infobtn speedbtn timerbtn"'
                 - grid-template-columns: 1fr 1fr 1fr
                 - gap: 10px
               custom_fields:
@@ -1528,7 +1654,7 @@ sections:
                 - padding: 0
                 - margin: 0
                 - border-radius: 0
-                - display: ""
+                - display: ''
                 - display: |
                     [[[
                       /* In developer mode, it will simulate 2 or more devices, so the select is shown! */
@@ -1545,7 +1671,7 @@ sections:
                       return (dev || c > 1) ? "block" : "none";
                     ]]]
               grid:
-                - grid-template-areas: "\"device_select\""
+                - grid-template-areas: '"device_select"'
                 - grid-template-columns: 1fr
                 - grid-template-rows: 5.5vh
                 - align-items: center
@@ -1653,19 +1779,13 @@ sections:
                   type: gauge
                   name: |
                     [[[
-                      const t = {
-                        en: "Fan speed",
-                        de: "Lüftungsstufe",
-                        fr: "Niveau de ventilation",
-                        es: "Nivel de ventilación",
-                        nl: "Ventilatiestand",
-                        da: "Ventilationstrin",
-                        sv: "Ventilationsnivå",
-                        no: "Ventilasjonstrinn",
-                        fi: "Ilmanvaihtotaso"
-                      };
-                      const l = (hass.language || "en").toLowerCase();
-                      return t[l] || t[l.split("-")[0]] || t.en;
+                      const KEY="helios.i18n.display";
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        const lang = d?.lang || "en";
+                        const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                        return s.gauge_fanspeed || "Fan speed";
+                      } catch (e) { return "Fan speed"; }
                     ]]]        
                   entity: |
                     [[[
@@ -1682,23 +1802,23 @@ sections:
                     red: 150
                   segments:
                     - from: 0
-                      color: "#3899E1"
+                      color: '#3899E1'
                     - from: 0.5
                       color: white
                     - from: 1.5
-                      color: "#3899E1"
+                      color: '#3899E1'
                     - from: 2.5
                       color: white
                     - from: 3.5
-                      color: "#3899E1"
+                      color: '#3899E1'
                     - from: 4.5
                       color: white
                     - from: 5.5
-                      color: "#3899E1"
+                      color: '#3899E1'
                     - from: 6.5
                       color: white
                     - from: 7.5
-                      color: "#3899E1"
+                      color: '#3899E1'
                     - from: 8.5
                       color: white
             styles:
@@ -1728,19 +1848,13 @@ sections:
                   type: gauge
                   name: |
                     [[[
-                      const t = {
-                        en: "Efficiency",
-                        de: "Effizienz",
-                        fr: "Efficacité",
-                        es: "Eficiencia",
-                        nl: "Efficiëntie",
-                        da: "Effektivitet",
-                        sv: "Effektivitet",
-                        no: "Effektivitet",
-                        fi: "Hyötysuhde"
-                      };
-                      const l = (hass.language || "en").toLowerCase();
-                      return t[l] || t[l.split("-")[0]] || t.en;
+                      const KEY="helios.i18n.display";
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        const lang = d?.lang || "en";
+                        const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                        return s.gauge_efficiency || "Efficiency";
+                      } catch (e) { return "Efficiency"; }
                     ]]]
                   entity: |
                     [[[
@@ -1778,7 +1892,7 @@ sections:
   - type: grid
     cards:
       - type: heading
-        icon: " "
+        icon: ' '
         heading_style: title
         style: |
           ha-card {
@@ -1800,7 +1914,7 @@ sections:
             - box-shadow: none
             - overflow: hidden
           grid:
-            - grid-template-areas: "\"table\""
+            - grid-template-areas: '"table"'
             - grid-template-columns: 1fr
             - grid-template-rows: 1fr
           custom_fields:
@@ -1813,20 +1927,15 @@ sections:
         custom_fields:
           table: |
             [[[
-              const i18n = {
-                en: ["DIN calculations for this house", "Air exchange", "Moisture protection", "Reduced ventilation", "Normal ventilation", "Boost ventilation"],
-                de: ["DIN-Berechnungen für dieses Haus", "Luftaustausch", "Feuchteschutz", "Reduzierte Lüftung", "Normale Lüftung", "Stoßlüftung"],
-                fr: ["Calculs DIN pour cette maison", "Renouvellement d’air", "Protection contre l’humidité", "Ventilation réduite", "Ventilation normale", "Ventilation intensive"],
-                es: ["Cálculos DIN para esta vivienda", "Renovación de aire", "Protección contra la humedad", "Ventilación reducida", "Ventilación normal", "Ventilación intensiva"],
-                nl: ["DIN-berekeningen voor dit huis", "Luchtverversing", "Vochtbescherming", "Gereduceerde ventilatie", "Normale ventilatie", "Boostventilatie"],
-                da: ["DIN-beregninger for dette hus", "Luftudskiftning", "Fugtbeskyttelse", "Reduceret ventilation", "Normal ventilation", "Boostventilation"],
-                sv: ["DIN-beräkningar för detta hus", "Luftväxling", "Fuktskydd", "Reducerad ventilation", "Normal ventilation", "Forcerad ventilation"],
-                no: ["DIN-beregninger for dette huset", "Luftutskifting", "Fuktbeskyttelse", "Redusert ventilasjon", "Normal ventilasjon", "Forsert ventilasjon"],
-                fi: ["DIN-laskelmat tälle talolle", "Ilmanvaihto", "Kosteussuojaus", "Alennettu ilmanvaihto", "Normaali ilmanvaihto", "Tehostettu ilmanvaihto"]
-              };
-              const l = (hass.language || "en").toLowerCase();
-              const [title, airflow, moisture, reduced, normal, boost] =
-                i18n[l] || i18n[l.split("-")[0]] || i18n.en;
+              const KEY="helios.i18n.display";
+              let tableText = ["DIN calculations for this house", "Air exchange", "Moisture protection", "Reduced ventilation", "Normal ventilation", "Boost ventilation"];
+              try {
+                const d = JSON.parse(localStorage.getItem(KEY));
+                const lang = d?.lang || "en";
+                const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                if (Array.isArray(s.din_table)) tableText = s.din_table;
+              } catch (e) {}
+              const [title, airflow, moisture, reduced, normal, boost] = tableText;
               const slug = states["select.helios_vallox_ui_device_select"]?.attributes?.selected_slug || "ventilation";
               const p = `sensor.${slug}_`;
               const v = k => {
@@ -2015,19 +2124,14 @@ sections:
             show_state: true
             state_display: |
               [[[ 
-                const t = {
-                  en: "Balance",
-                  de: "Bilanz",
-                  fr: "Bilan",
-                  es: "Balance",
-                  nl: "Balans",
-                  da: "Balance",
-                  sv: "Balans",
-                  no: "Balanse",
-                  fi: "Lämpötase"
-                };
-                const l = (hass.language || "en").toLowerCase();
-                const label = t[l] || t[l.split("-")[0]] || t.en;
+                const KEY="helios.i18n.display";
+                let label = "Balance";
+                try {
+                  const d = JSON.parse(localStorage.getItem(KEY));
+                  const lang = d?.lang || "en";
+                  const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                  label = s.balance || "Balance";
+                } catch (e) {}
                 const v = Number(entity.state);
                 if (isNaN(v)) return '–';
                 const r = Math.round(v);
@@ -2072,19 +2176,13 @@ sections:
                   type: gauge
                   name: |
                     [[[
-                      const t = {
-                        en: "Air exchange",
-                        de: "Luftaustausch",
-                        fr: "Renouvellement d’air",
-                        es: "Renovación de aire",
-                        nl: "Luchtverversing",
-                        da: "Luftudskiftning",
-                        sv: "Luftväxling",
-                        no: "Luftutskifting",
-                        fi: "Ilmanvaihto"
-                      };
-                      const l = (hass.language || "en").toLowerCase();
-                      return t[l] || t[l.split("-")[0]] || t.en;
+                      const KEY="helios.i18n.display";
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        const lang = d?.lang || "en";
+                        const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                        return s.gauge_air_exchange || "Air exchange";
+                      } catch (e) { return "Air exchange"; }
                     ]]]
                   entity: |
                     [[[
@@ -2102,115 +2200,115 @@ sections:
                   needle: true
                   segments:
                     - from: 0
-                      color: "#FF0000"
+                      color: '#FF0000'
                     - from: 5.56
-                      color: "#FF150B"
+                      color: '#FF150B'
                     - from: 11.11
-                      color: "#FF2A16"
+                      color: '#FF2A16'
                     - from: 16.67
-                      color: "#FF3F22"
+                      color: '#FF3F22'
                     - from: 22.22
-                      color: "#FF542D"
+                      color: '#FF542D'
                     - from: 27.78
-                      color: "#FF6A38"
+                      color: '#FF6A38'
                     - from: 33.33
-                      color: "#FF7F44"
+                      color: '#FF7F44'
                     - from: 38.89
-                      color: "#FF944F"
+                      color: '#FF944F'
                     - from: 44.44
-                      color: "#FFA95A"
+                      color: '#FFA95A'
                     - from: 50
-                      color: "#FFBF66"
+                      color: '#FFBF66'
                     - from: 57.78
-                      color: "#FFC562"
+                      color: '#FFC562'
                     - from: 65.56
-                      color: "#FFCB5E"
+                      color: '#FFCB5E'
                     - from: 73.33
-                      color: "#FFD25A"
+                      color: '#FFD25A'
                     - from: 81.11
-                      color: "#FFD856"
+                      color: '#FFD856'
                     - from: 88.89
-                      color: "#FFDF52"
+                      color: '#FFDF52'
                     - from: 96.67
-                      color: "#FFE54E"
+                      color: '#FFE54E'
                     - from: 104.44
-                      color: "#FFEC4A"
+                      color: '#FFEC4A'
                     - from: 112.22
-                      color: "#FFF246"
+                      color: '#FFF246'
                     - from: 120
-                      color: "#FFF942"
+                      color: '#FFF942'
                     - from: 124.44
-                      color: "#E2F93A"
+                      color: '#E2F93A'
                     - from: 128.89
-                      color: "#C6FA33"
+                      color: '#C6FA33'
                     - from: 133.33
-                      color: "#AAFB2C"
+                      color: '#AAFB2C'
                     - from: 137.78
-                      color: "#8DFB24"
+                      color: '#8DFB24'
                     - from: 142.22
-                      color: "#71FC1D"
+                      color: '#71FC1D'
                     - from: 146.67
-                      color: "#55FD16"
+                      color: '#55FD16'
                     - from: 151.11
-                      color: "#38FD0E"
+                      color: '#38FD0E'
                     - from: 155.56
-                      color: "#1CFE07"
+                      color: '#1CFE07'
                     - from: 160
-                      color: "#00FF00"
+                      color: '#00FF00'
                     - from: 163.33
-                      color: "#1BFE01"
+                      color: '#1BFE01'
                     - from: 166.67
-                      color: "#37FE03"
+                      color: '#37FE03'
                     - from: 170
-                      color: "#53FE05"
+                      color: '#53FE05'
                     - from: 173.33
-                      color: "#6FFE07"
+                      color: '#6FFE07'
                     - from: 176.67
-                      color: "#8AFE08"
+                      color: '#8AFE08'
                     - from: 180
-                      color: "#A6FE0A"
+                      color: '#A6FE0A'
                     - from: 183.33
-                      color: "#C2FE0C"
+                      color: '#C2FE0C'
                     - from: 186.67
-                      color: "#DEFE0E"
+                      color: '#DEFE0E'
                     - from: 190
-                      color: "#FAFE10"
+                      color: '#FAFE10'
                     - from: 198.89
-                      color: "#FAF619"
+                      color: '#FAF619'
                     - from: 207.78
-                      color: "#FBEF22"
+                      color: '#FBEF22'
                     - from: 216.67
-                      color: "#FBE82C"
+                      color: '#FBE82C'
                     - from: 225.56
-                      color: "#FCE135"
+                      color: '#FCE135'
                     - from: 234.44
-                      color: "#FCDA3E"
+                      color: '#FCDA3E'
                     - from: 243.33
-                      color: "#FDD348"
+                      color: '#FDD348'
                     - from: 252.22
-                      color: "#FDCC51"
+                      color: '#FDCC51'
                     - from: 261.11
-                      color: "#FEC55A"
+                      color: '#FEC55A'
                     - from: 270
-                      color: "#FFBE64"
+                      color: '#FFBE64'
                     - from: 280
-                      color: "#FFA858"
+                      color: '#FFA858'
                     - from: 290
-                      color: "#FF934D"
+                      color: '#FF934D'
                     - from: 300
-                      color: "#FF7E42"
+                      color: '#FF7E42'
                     - from: 310
-                      color: "#FF6937"
+                      color: '#FF6937'
                     - from: 320
-                      color: "#FF542C"
+                      color: '#FF542C'
                     - from: 330
-                      color: "#FF3F21"
+                      color: '#FF3F21'
                     - from: 340
-                      color: "#FF2A16"
+                      color: '#FF2A16'
                     - from: 350
-                      color: "#FF150B"
+                      color: '#FF150B'
                     - from: 360
-                      color: "#FF0000"
+                      color: '#FF0000'
             styles:
               custom_fields:
                 gauge:
@@ -2238,20 +2336,13 @@ sections:
                   type: gauge
                   name: |
                     [[[
-                      const t = {
-                        en: "Power consumption",
-                        de: "Energieverbrauch",
-                        fr: "Consommation d’énergie",
-                        es: "Consumo de energía",
-                        nl: "Energieverbruik",
-                        da: "Energiforbrug",
-                        sv: "Energiförbrukning",
-                        no: "Energiforbruk",
-                        fi: "Energiankulutus"
-                      };
-
-                      const l = (hass.language || "en").toLowerCase();
-                      return t[l] || t[l.split("-")[0]] || t.en;
+                      const KEY="helios.i18n.display";
+                      try {
+                        const d = JSON.parse(localStorage.getItem(KEY));
+                        const lang = d?.lang || "en";
+                        const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                        return s.gauge_power_consumption || "Power consumption";
+                      } catch (e) { return "Power consumption"; }
                     ]]]
                   entity: |
                     [[[
@@ -2325,7 +2416,7 @@ sections:
             mirror: true
           yaxes:
             type: number
-            title: ""
+            title: ''
             fixedrange: true
             visible: true
             overlaying: false
@@ -2338,7 +2429,7 @@ sections:
             mirror: true
           entity:
             xaxis: x
-            yaxis: "y"
+            yaxis: 'y'
         config:
           displaylogo: false
           responsive: true
@@ -2351,21 +2442,15 @@ sections:
               - force_numeric
             fn: |
               $ex {
-                const tr = {
-                  en: ["Temperatures °C", "Efficiency %", "Fan speed", "Outdoor air", "Extract air", "Supply air", "Exhaust air", "Efficiency"],
-                  de: ["Temperaturen °C", "Effizienz %", "Lüftungsstufe", "Außenluft", "Abluft", "Zuluft", "Fortluft", "Effizienz"],
-                  fr: ["Températures °C", "Efficacité %", "Niveau de ventilation", "Air extérieur", "Air extrait", "Air soufflé", "Air rejeté", "Efficacité"],
-                  es: ["Temperaturas °C", "Eficiencia %", "Nivel de ventilación", "Aire exterior", "Aire de extracción", "Aire de impulsión", "Aire expulsado", "Eficiencia"],
-                  nl: ["Temperaturen °C", "Efficiëntie %", "Ventilatiestand", "Buitenlucht", "Afvoerlucht", "Toevoerlucht", "Uitblaaslucht", "Efficiëntie"],
-                  da: ["Temperaturer °C", "Effektivitet %", "Ventilationstrin", "Udeluft", "Udsugningsluft", "Indblæsningsluft", "Afkastluft", "Effektivitet"],
-                  sv: ["Temperaturer °C", "Effektivitet %", "Ventilationsnivå", "Uteluft", "Frånluft", "Tilluft", "Avluft", "Effektivitet"],
-                  no: ["Temperaturer °C", "Effektivitet %", "Ventilasjonstrinn", "Uteluft", "Avtrekksluft", "Tilluft", "Avkastluft", "Effektivitet"],
-                  fi: ["Lämpötilat °C", "Hyötysuhde %", "Ilmanvaihtotaso", "Ulkoilma", "Poistoilma", "Tuloilma", "Jäteilma", "Hyötysuhde"]
-                };
-
-                const l = (hass.language || "en").toLowerCase();
-                const b = l.split("-")[0];
-                vars.t = tr[l] || tr[b] || (b === "nb" ? tr.no : null) || tr.en;
+                const KEY="helios.i18n.display";
+                let graphTitles = ["Temperatures °C", "Efficiency %", "Fan speed", "Outdoor air", "Extract air", "Supply air", "Exhaust air", "Efficiency"];
+                try {
+                  const d = JSON.parse(localStorage.getItem(KEY));
+                  const lang = d?.lang || "en";
+                  const s = d?.strings?.[lang] || d?.strings?.en || d?.strings?.de || {};
+                  if (Array.isArray(s.graph_titles)) graphTitles = s.graph_titles;
+                } catch (e) {}
+                vars.t = graphTitles;
 
                 const slug = meta?.selected_slug || "ventilation";
                 vars.slug = slug;
@@ -2388,7 +2473,7 @@ sections:
             name: $ex vars.t?.[4] || "Extract air"
             line:
               shape: spline
-              color: "#FF5F15"
+              color: '#FF5F15'
               width: 2
               smoothing: 0.3
           - entity: |
@@ -2396,7 +2481,7 @@ sections:
             name: $ex vars.t?.[5] || "Supply air"
             line:
               shape: spline
-              color: "#4BA602"
+              color: '#4BA602'
               width: 2
               smoothing: 0.3
           - entity: |
@@ -2404,7 +2489,7 @@ sections:
             name: $ex vars.t?.[6] || "Exhaust air"
             line:
               shape: spline
-              color: "#DAA520"
+              color: '#DAA520'
               width: 2
               smoothing: 0.3
           - entity: |
@@ -2416,7 +2501,7 @@ sections:
             fill: tozeroy
             line:
               width: 1
-              color: "#4BA602"
+              color: '#4BA602'
           - entity: |
               $ex `number.${vars.prefix}fanspeed`
             name: $ex vars.t?.[2] || "Fan speed"
@@ -2426,7 +2511,7 @@ sections:
             fill: tozeroy
             line:
               width: 1
-              color: "#DAA520"
+              color: '#DAA520'
         layout:
           paper_bgcolor: transparent
           plot_bgcolor: transparent
@@ -2446,14 +2531,14 @@ sections:
           legend:
             orientation: h
             x: 0
-            "y": 1.01
+            'y': 1.01
           hovermode: x unified
           hoversubplots: axis
           hoverdistance: -1
           spikedistance: -1
           xaxis:
-            title: ""
-            tickformat: "%a %H:%M"
+            title: ''
+            tickformat: '%a %H:%M'
             showlegend: true
             mirror: true
             showspikes: true
@@ -2465,7 +2550,7 @@ sections:
             rangeselector:
               x: 1
               xanchor: right
-              "y": 1.01
+              'y': 1.01
               yanchor: bottom
               buttons:
                 - count: 12
@@ -2480,7 +2565,7 @@ sections:
             showspikes: true
             spikemode: across
             spikesnap: cursor
-            title: ""
+            title: ''
             mirror: true
             showline: true
             matches: x
@@ -2490,13 +2575,13 @@ sections:
             showspikes: true
             spikemode: across
             spikesnap: cursor
-            title: ""
+            title: ''
             mirror: true
             showline: true
             matches: x
             gridcolor: rgba(255,255,255,0.12)
             showticklabels: true
-            tickformat: "%a %H:%M"
+            tickformat: '%a %H:%M'
           yaxis:
             showline: true
             showticklabels: true
@@ -2525,7 +2610,7 @@ sections:
               x: 0.01
               xref: paper
               xanchor: left
-              "y": 1
+              'y': 1
               yref: paper
               showarrow: false
               font:
@@ -2535,7 +2620,7 @@ sections:
               x: 0.01
               xref: paper
               xanchor: left
-              "y": 0.64
+              'y': 0.64
               yref: paper
               showarrow: false
               font:
@@ -2545,7 +2630,7 @@ sections:
               x: 0.01
               xref: paper
               xanchor: left
-              "y": 0.28
+              'y': 0.28
               yref: paper
               showarrow: false
               font:
