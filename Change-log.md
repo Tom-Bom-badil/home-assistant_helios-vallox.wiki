@@ -1,10 +1,68 @@
 <br/><br/>
 
+## 🔥 Upcoming in the next release 🔥
+
+<details>
+<summary>Click here to show / hide the list of changes</summary>
+
+👉 List of changes
+
+- rework and streamline Wiki pages for better overview
+- centralize language definitions in example dashboard _(work in progress)_
+- add pl, cs, sk languages; rename no.json to nb.json to both integration and example dashboard _(work in progress)_
+
+</details>
+
+<br/><br/>
+
+## 🆕 What's new in v2026.08.1 🆕
+
+### Mostly internal improvements
+
+<details>
+<summary>Click here to show / hide the list of changes</summary>
+
+👉 List of changes
+
+- added default profiles for Vallox 110SE and Helios EC200Pro
+- added a new 'alive' indicator with runtime-info attributes (`binary_sensor.yourdevicename_connection`)
+- improved debug logging of the update coordinator
+- improved update coordinator error handling
+- fixed options flow not properly updating the coordinator at runtime
+
+</details>
+
+<br/><br/>
+
+## 🆕 What's new in v2026.06.2 🆕
+
+### Config flow, extended writes, new fan entity, reset filter warning
+
+<details>
+<summary>Click here to show / hide the list of changes</summary>
+
+## 👉 List of changes
+
+- Add config flow for editing ventilation settings after initial setup,
+- add (again) broadcasting register writes to all mainboards and remotes,
+- add `fan.<your_prefix>` entity to enable connection to Apple HomeKit, Google Home, Amazon Alexa, HA Voice Assist and others.<br/>_(note that this entity has to use `%` instead of fan speeds `1..8` to work properly; 100%=fan speed 8)_
+- add `reset filter warning` button,
+- add button for `softboost_start_stop` that can be used on any dashboard and by any automation (first set time / duration / fireplace mode, then click button - done),
+- moved `softboost_active` indicator from switch to binary_sensor, as we now have a button for start/stop,
+- rework the bus sniffing tool (usage: open shell, cd into tools, adjust IP+Port in sniffer.py, run `python3 ./sniffer.py`).
+
+**Example dashboard users:**
+- The button_card_templates remain unchanged, no need to edit the RAW dashboard YAML again.
+- However, the page code has changed for the new start/stop button and the indicator change from switch → binary sensor, so it is advised to replace the entire page again (easiest way is to just add a new view, then copy/paste code).
+
+</details>
 
 
 <br/><br/>
 
 ## 🆕 What's new in v2026.06.1 🆕
+
+### Major integration rework
 
 > [!IMPORTANT]
 > The v2026.06.1 is a major release with 🔴 **_breaking changes_** 🔴. Major parts of the integration have been reworked. After updating, the integration, dashboard, templates and automations will need to be reconfigured or updated.

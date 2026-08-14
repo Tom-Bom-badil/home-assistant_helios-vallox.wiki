@@ -81,19 +81,6 @@ if you want to help developing the integration further.
 - **Keep your branch focused**<br/>
   One topic per pull request is much easier to review than one huge mixed change.
 
-- **Keep responsibilities in the correct repository**<br/>
-  - Changes to Home Assistant's config flow, devices, entities, translations,
-    coordinator behavior, or presentation belong in this repository,
-  - Changes to controller addresses, scaling, ranges, enum options, hydronic
-    roles, sensor resolution, validation, or write rules have to go into
-    [`trovis-modbus`](https://github.com/Tom-Bom-badil/trovis-modbus) instead.
-
-- **Before opening a pull request: Run some basic checks**<br/>
-  Please run the following scripts to perform the basic formatting and repository checks.
-
-      script/format.sh
-      script/hasscheck.sh
-
 - **Always create your pull request against `develop`**<br/>
   All new features, fixes and experiments must go into `develop` first. The
   `main` branch is configured to auto-reject direct PR's, as it's main task is
