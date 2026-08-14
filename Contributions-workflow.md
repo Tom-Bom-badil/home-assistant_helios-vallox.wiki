@@ -50,8 +50,6 @@ if you want to help developing the integration further.
     develop <-.->|Their PR's| develop_someone
     develop <-.->|Their PR's| develop_sometwo
 
-
-
     style main stroke:red,color:red
     style develop stroke:green,color:green
     style develop_you stroke:green,color:green
