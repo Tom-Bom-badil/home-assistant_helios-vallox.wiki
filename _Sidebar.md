@@ -1,4 +1,4 @@
-## [Quick access](./Change-log)
+## [Quick access]()
 * [List of recent changes 🎈](./Change-log)
 * [For beta testers 🔥](./Beta-testing-guide)
 * [For developers 🧑‍💻](./Contributions-workflow)
