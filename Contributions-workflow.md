@@ -95,7 +95,7 @@ if you want to help developing the integration further.
 
 ## The 'Developer Mode'
 
-The local developer mode will offer the following features which are helpful during development:
+The local developer mode will offer the following features which are helpful during development. You do _NOT_ need to set it at all; but for some features, it makes development easier or even possible:
 
 - The device selector will always show up on the dashboard, even if only one installed ventilation is found (default: hide when a single device only).
 - All CO2 readings, calculations and controls will be made available, even if no sensors are detected (there are still values in those registers).
