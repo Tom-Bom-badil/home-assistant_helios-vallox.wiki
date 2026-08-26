@@ -95,6 +95,15 @@ if you want to help developing the integration further.
 
 ## The 'Developer Mode'
 
+The local developer mode will offer the following features which are helpful during development:
+
+- The device selector will always show up on the dashboard, even if only one installed ventilation is found (default: hide when a single device only).
+- All CO2 readings, calculations and controls will be made available, even if no sensors are detected (there are still values in those registers).
+- All rH readings, calculations and controls will be made available, even if no sensors are detected (there are still values in those registers).
+- The bus address of HA will be set to `#0x2D` (default for non-dev: `#0x2E`) to enable two or more integration instances (e.g. 1 production, 1 dev, both using the same ventilation device on the same bus).
+
+### Dev mode until v2026.08
+
 The developer mode is activated by manually creating the file `constants/local_dev.py`. Note that this file is automatically excluded from Github uploads / code pushes by using the `.gitignore` file. If you upload / manage the code by hand, please do _NOT_ upload this file to your Github repo:
 
 ```python
@@ -103,12 +112,71 @@ The developer mode is activated by manually creating the file `constants/local_d
 DEVELOPER_MODE = True
 ```
 
-It will offer the following features which are helpful during development:
+### Dev mode from v2026.09 onwards
 
-- The device selector will always show up on the dashboard, even if only one installed device is found (default: hide when 1 device only).
-- All CO2 readings, calculations and controls will be made available, even if no sensors are detected.
-- All rH readings, calculations and controls will be made available, even if no sensors are detected.
-- The bus address of HA will be set to #0x2D (default for non-dev: #0x2E) to enable two integration instances (1 production, 1 dev), targetting the same ventilation on the same bus.
+The dev mode setting has been simplified and moved out of the main code of the integration.
 
+Create a file `custom_components/helios_vallox_ventilation/_local_dev_overrides/__init__.py` (you will need to create the directory first), then copy/paste the following into it:
+
+<details>
+<summary>1 - Click here to show / hide the dev mode code</summary>
+
+<br/>
+
+```python
+"""Local development overrides."""
+
+from __future__ import annotations
+
+import logging
+
+from .. import api, select
+from ..constants import BUS_ADDRESSES
+from ..coordinator import HeliosCoordinator
+
+DEVELOPER_MODE = True
+_LOGGER_NAME = "HELIOS/VALLOX dev log"
+
+# Set a different bus address to avoid collisions between dev/prod HA instances.
+BUS_ADDRESSES["_HA"] = 0x2D
+
+# Offer the full CO2 and rH functionality even if no sensors available.
+# This will also create an additional log line on startup.
+HeliosCoordinator._detect_capabilities = staticmethod(
+    lambda _data: { "co2": True, "rh": True, }
+)
+
+# Always expose the Lovelace device selector on the example dashboard.
+select._should_create_lovelace_select = lambda _hass: True
+select.Helios_Vallox_UI_Select._developer_mode = True
+
+# Always log re-reads, failed reads and the duration of each full read cycle.
+api.log_debug_or_developer_info = (
+    lambda logger, message, *args: logger.handle(
+        logger.makeRecord(
+            _LOGGER_NAME,
+            logging.INFO,
+            __file__,
+            0,
+            message,
+            args,
+            None,
+        )
+    )
+)
+
+```
+</details>
+
+<br/>
+
+> [!IMPORTANT]
+> Once you have created the file, add the following line to your `.gitignore` file - otherwise you will push the file to Github with your PR's:
+
+```
+**/_local_dev_overrides/
+```
+
+<br/>
 
 **❤️ Once more: Thank you for contributing, much appreciated!!! :) ❤️**
