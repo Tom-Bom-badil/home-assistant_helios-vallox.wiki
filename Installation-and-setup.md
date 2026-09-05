@@ -270,8 +270,8 @@ You are almost set. All required pictures have already been auto-downloaded alon
   <summary>Click here to show / hide the view YAML 👈 use the button to the right to copy</summary>
     
 ```yaml
-title: Vent Beta 2026-09-1
-path: vent-beta-2026-09-1
+title: Ventilation
+path: vent-2026-09-1
 separator_line: --------------------------------------------------------------------
 type: sections
 header: {}
