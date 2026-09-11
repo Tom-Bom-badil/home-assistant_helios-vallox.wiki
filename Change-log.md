@@ -50,7 +50,7 @@ Please note that some of these registers depend on the hardware installed in the
 
 ### 👉 Updated local translations
 
-All 12 language files have been updated with to fit to above changes.
+All language files (currently: 12) have been updated to fit to above changes.
 
 </details>
 
