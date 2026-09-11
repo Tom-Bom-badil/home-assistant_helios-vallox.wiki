@@ -15,8 +15,8 @@ The setup and options flow now use a single, compact connection field instead of
 | :- | :- | :- |
 | Transparent TCP / ser2net | `socket://192.168.178.36:502` | Regular RS485-to-Ethernet or Wifi adapters and ser2net setups - **use this for existing installations!** |
 | Local USB serial adapter | `/dev/ttyUSB0` | USB/RS485 adapters directly connected to the HA host |
-| Persistent local serial | `/dev/serial/by-id/...` | Locally available serial ports |
-| ESPHome Serial Proxy | select in 'Known interfaces' | RS485 connected to a remote ESPHome device|
+| Persistent local serial | `/dev/serial/by-id/...` | Locally available serial ports at the HA host|
+| ESPHome Serial Proxy | select in 'Known interfaces' | RS485 connected to a remote ESPHome device (=serial port proxy)|
 | Other local or virtual serial ports | `/dev/...` | Other local devices or virtual interfaces, e.g. via `socat` |
 
 NOTE:
