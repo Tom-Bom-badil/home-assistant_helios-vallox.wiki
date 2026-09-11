@@ -1,6 +1,6 @@
 📂 **Helios / Vallox Wiki**<br/>
 ┃<br/>
-┣ 📂 **[Quick access]()**<br/>
+┣ 📂 **Quick access**<br/>
 ┃ ┣ 📂 [Recent changes 🎈](./Change-log)<br/>
 ┃ ┣ 📂 [For beta testers 🔥](./Beta-testing-guide)<br/>
 ┃ ┗ 📂 [For developers 🧑‍💻](./Contributions-workflow)<br/>
