@@ -38,7 +38,7 @@ Thanks to @chefhb for providing additional register information from an existing
 | `sensor.<prefix>_post_heating_target` | Current post-heating target temperature | read |
 | `number.<prefix>_post_heating_setpoint` | User-configurable post-heating setpoint | read / write |
 
-* The writable post-heating setpoint is limited to **10...30 °C** in Home Assistant.
+* The writable post-heating setpoint is limited to **10...30 °C**.
 * The raw analog input is added as a diagnostic entity and is disabled by default.
 
 Please note that some of these registers depend on the hardware installed in the ventilation unit. For example, post-heating is optional on some Vallox models, so the related entities may not provide meaningful values on every ventilation unit. If you don't need these entities, just disable them in Settings > Devices and Services > Entities.
