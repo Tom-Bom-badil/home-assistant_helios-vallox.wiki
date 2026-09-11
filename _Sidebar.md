@@ -22,6 +22,7 @@
 ┃<br/>
 ┣ 📂 **Home Assistant**<br/>
 ┃ ┣ 📄 [Installation & setup](./Installation-and-setup)<br/>
+┃ ┣ 📄 [Setting up the premade dashboard](./Installation-and-setup#-step-3-optional-preparations-for-the-example-dashboard)<br/>
 ┃ ┗ 📄 [Writing values, automations](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Writing-values-to-the-ventilation)<br/>
 ┃<br/>
 ┗ 📂 **Appendix**<br/>
