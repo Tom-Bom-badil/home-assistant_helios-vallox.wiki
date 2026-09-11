@@ -14,10 +14,10 @@ The setup and options flow now use a single, compact connection field instead of
 | Connection | Example connection string | Intended use |
 | :- | :- | :- |
 | Transparent TCP / ser2net | `socket://192.168.178.36:502` | Regular RS485-to-Ethernet or Wifi adapters and ser2net setups - **use this for existing installations!** |
-| Local USB serial adapter | `/dev/ttyUSB0` | RS485 adapters directly connected to the Home Assistant host |
-| Persistent local serial device | `/dev/serial/by-id/...` | Recommended path for locally connected USB serial adapters |
-| ESPHome Serial Proxy | select it under **Known interfaces** | RS485 connected to an ESPHome device and exposed through Home Assistant |
-| Other local / virtual serial ports | `/dev/...` | Other local serial devices or virtual interfaces, e.g. via `socat` |
+| Local USB serial adapter | `/dev/ttyUSB0` | USB/RS485 adapters directly connected to the HA host |
+| Persistent local serial | `/dev/serial/by-id/...` | Locally available serial ports |
+| ESPHome Serial Proxy | select it under **Known interfaces** | RS485 connected to a remote ESPHome device|
+| Other local or virtual serial ports | `/dev/...` | Other local devices or virtual interfaces, e.g. via `socat` |
 
 NOTE:
 The `socket://IP:Port` format replaces the former simple `IP:Port` format used in the previous versions. Existing installations should be automatically converted (please report back if not).
