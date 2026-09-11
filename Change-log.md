@@ -19,8 +19,7 @@ The setup and options flow now use a single, compact connection field instead of
 | ESPHome Serial Proxy | select in 'Known interfaces' | RS485 connected to a remote ESPHome device (=serial port proxy)|
 | Other local or virtual serial ports | `/dev/...` | Other local devices or virtual interfaces, e.g. via `socat` |
 
-NOTE:
-The `socket://IP:Port` format replaces the former simple `IP:Port` format used in the previous versions. Existing installations should be automatically converted (please report back if not).
+**NOTE:** The `socket://IP:Port` format replaces the former `IP` and `Port` fields used in previous versions. Existing installations should be automatically converted (please report back if not).
 
 ### 👉 Reworked config / options flow for the new connection options
 
