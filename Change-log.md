@@ -29,7 +29,7 @@ As the config / options flows got too overloaded with the new options, I have de
 <a href="images/v2026-10/new_flow_step3.png" target="_blank"><img width="45%" alt="image3" src="images/v2026-10/new_flow_step3.png" /></a><a href="images/v2026-10/new_flow_step4.png" target="_blank"><img width="45%" alt="image4" src="images/v2026-10/new_flow_step4.png" /></a><br/><br/>
 <a href="images/v2026-10/new_flow_done.png" target="_blank"><img width="90%" alt="image5" src="images/v2026-10/new_flow_done.png" /></a>
 
-### 👉 Added data points (see [discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49))
+### 👉 Added more data points (see [discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49))
 
 Thanks to @chefhb for providing additional register information from an existing WAGO/Vallox installation in [Discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49).
 
@@ -47,6 +47,10 @@ Thanks to @chefhb for providing additional register information from an existing
 * The raw analog input is added as a diagnostic entity and is disabled by default.
 
 Please note that some of these registers depend on the hardware installed in the ventilation unit. For example, post-heating is optional on some Vallox models, so the related entities may not provide meaningful values on every ventilation unit. If you don't need these entities, just disable them in Settings > Devices and Services > Entities.
+
+### 👉 Updated local translations
+
+All 12 language files have been updated with to fit to above changes.
 
 </details>
 
