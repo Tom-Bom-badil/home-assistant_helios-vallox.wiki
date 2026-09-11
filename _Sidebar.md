@@ -1,7 +1,9 @@
-## [Quick access]()
-* [List of recent changes 🎈](./Change-log)
-* [For beta testers 🔥](./Beta-testing-guide)
-* [For developers 🧑‍💻](./Contributions-workflow)
+📂 **Helios / Vallox Wiki**<br/>
+┃<br/>
+┣ 📂 **[Quick access]()**<br/>
+┃ ┣ 📂 [Recent changes 🎈](./Change-log)<br/>
+┃ ┣ 📂 [For beta testers 🔥](./Beta-testing-guide)<br/>
+┃ ┣ 📂 [For developers 🧑‍💻](./Contributions-workflow)<br/>
 
 ## [Introduction](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
 * [General overview](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki)
