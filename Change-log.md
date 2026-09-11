@@ -23,6 +23,12 @@ The setup and options flow now use a single, compact connection field instead of
 
 ### 👉 Reworked config / options flow for the new connection options
 
+As the config / options flows got too overloaded with the new options, I have decided to split up the installations into several steps:
+
+<a href="images/v2026-10/new_flow_step1.png" target="_blank"><img width="45%" alt="image1" src="images/v2026-10/new_flow_step1.png" /></a><a href="images/v2026-10/new_flow_step2.png" target="_blank"><img width="45%" alt="image2" src="images/v2026-10/new_flow_step2.png" /></a><br/><br/>
+<a href="images/v2026-10/new_flow_step3.png" target="_blank"><img width="45%" alt="image3" src="images/v2026-10/new_flow_step3.png" /></a><a href="images/v2026-10/new_flow_step4.png" target="_blank"><img width="45%" alt="image4" src="images/v2026-10/new_flow_step4.png" /></a><br/><br/>
+<a href="images/v2026-10/new_flow_done.png" target="_blank"><img width="90%" alt="image5" src="images/v2026-10/new_flow_done.png" /></a>
+
 ### 👉 Added data points (see [discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49))
 
 Thanks to @chefhb for providing additional register information from an existing WAGO/Vallox installation in [Discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49).
