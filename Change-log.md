@@ -2,6 +2,53 @@
 
 ## 🔥 Upcoming in the next release 🔥
 
+### Switch to `serialx`, include more registers
+
+<details>
+<summary>Click here to show / hide the list of changes</summary>
+
+### 👉 New connection options (see [discussion #51](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/51))
+
+The setup and options flow now use a single, compact connection field instead of separate IP address / port fields.
+
+| Connection | Example / selection | Intended use |
+| :- | :- | :- |
+| Transparent TCP / ser2net | `socket://192.168.178.36:502` | Existing RS485-to-Ethernet adapters and ser2net setups |
+| Local USB serial adapter | `/dev/ttyUSB0` | RS485 adapters directly connected to the Home Assistant host |
+| Persistent local serial device | `/dev/serial/by-id/...` | Recommended path for locally connected USB serial adapters |
+| ESPHome Serial Proxy | select it under **Known interfaces** | RS485 connected to an ESPHome device and exposed through Home Assistant |
+| Other local / virtual serial ports | `/dev/...` | Other local serial devices or virtual interfaces, e.g. via `socat` |
+
+> [!NOTE]
+> The `socket://IP:Port` format replaces the former simple `IP:Port` format used in the previous versions. Existing installations should be automatically converted.
+
+### 👉 Reworked config / options flow for the new connection options
+
+## 👉 Added data points (see [discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49))
+
+Thanks to @chefhb for providing additional register information from an existing WAGO/Vallox installation in [Discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49).
+
+| Entity / key | Description | Access |
+| :- | :- | :-: |
+| `binary_sensor.<prefix>_bypass_damper_position` | Bypass damper position: winter (0) / summer (1)) | read |
+| `binary_sensor.<prefix>_fault_relay` | Fault relay status | read |
+| `binary_sensor.<prefix>_preheating_on` | Pre-heater active | read |
+| `binary_sensor.<prefix>_external_boost_switch` | External fireplace / boost switch status | read |
+| `sensor.<prefix>_analog_input` | Raw mA / voltage input value (`0...255`) | read |
+| `sensor.<prefix>_post_heating_target` | Current post-heating target temperature | read |
+| `number.<prefix>_post_heating_setpoint` | User-configurable post-heating setpoint | read / write |
+
+* The writable post-heating setpoint is limited to **10...30 °C** in Home Assistant.
+* The raw analog input is added as a diagnostic entity and is disabled by default.
+
+Please note that some of these registers depend on the hardware installed in the ventilation unit. For example, post-heating is optional on some Vallox models, so the related entities may not provide meaningful values on every ventilation unit. If you don't need these entities, just disable them in Settings > Devices and Services > Entities.
+
+</details>
+
+<br/><br/>
+
+## 🆕 What's new in v2026.09.1 🆕
+
 ### Improve Wiki and Localizations
 
 <details>
@@ -10,8 +57,8 @@
 ### 👉 List of changes
 
 - rework and streamline Wiki pages for better overview
-- centralize language definitions in example dashboard _(work in progress)_
-- add pl, cs, sk languages to both integration and example dashboard _(work in progress)_
+- centralize language definitions in example dashboard
+- add pl, cs, sk languages to both integration and example dashboard
 - rename no.json to nb.json
 
 </details>
