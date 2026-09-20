@@ -25,7 +25,7 @@ My key requirements for an ESP-based Helios/Vallox hardware solution are:
 - firmware should remain under the end user's control,
 - and ideally be close to Plug & Play.
 
-The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I ever came across that met all of these requirements.
+The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I ever came across that met all of these requirements (I do not say there are no others - but maybe I just didn't come across them).
 
 Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to Home Assistant's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
 
@@ -45,10 +45,41 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 
 ## Setup procedure 1 (default; using stock firmware)
 
-- use a USB-C cable to connect the board to your PC; internally, a new serial COM port will now be created for accessing the board,
-- open Home Assistant in your browser,
--
--
+
+- Use a USB-C cable to connect the board to your PC and to power it up.
+
+- **Step A: Connect the board to your Wifi (this makes sure we can use Wifi later)**
+  - Open the Wifi settings on your Smartphone,
+  - the board offers an Access Point called 'Elecram-ESP32-C6...' - connect to it
+  - in your Phone's browser, open`192.168.4.1`,
+  - tap the name of your Wifi and enter the password,
+  - do not forget so save - done.<br/>
+  <a href="images/elecram/wifi_setup_1.png">
+  <img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" />
+  </a>  &nbsp; &nbsp; &nbsp;
+  <a href="images/elecram/wifi_setup_2.png">
+  <img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_2.png" />
+  </a>
+
+  - **How to check:** The Elecram device should now be visible with a DHCP-provided IP address in your Router.
+
+- **Step B: Adopt the board in  Home Assistant**
+  - Keep the device connected through USB,
+  - open Home Assistant in your browser,
+  - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,<br/>
+  <a href="images/elecram/adopt_1.png">
+  <img alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" />
+  </a>
+
+  - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
+  <a href="images/elecram/check_adopt_1.png">
+  <img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" />
+  </a>
+  <a href="images/elecram/check_adopt_2.png">
+  <img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" />
+  </a>
+
+That's it - basic setup is done - proceed to [[Commissioning / wiring]] below.
 
 ## Alternatively: Setup procedure 2 (advanced; using your own `config.yaml` in ESPHome)
 
@@ -59,8 +90,8 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 ## Commissioning / wiring
 
 > [!WARNING]
-> **Pull the ventilation unit's power plug before starting.**  
-> Even a brief accidental contact between +24V and A/B/GND _**WILL**_ cause unrepairable damage to the RS485 bus electronics.
+> **Pull the ventilation unit's power plug before starting!**  
+> Even a brief accidental contact between +24V and A/B/GND _**WILL**_ cause unrepairable damage to the RS485 bus electronics of your ventilation!
 
 The wiring can be completed in less than 10 minutes:
 
