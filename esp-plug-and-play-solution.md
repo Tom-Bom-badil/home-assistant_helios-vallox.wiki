@@ -53,7 +53,8 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 - **Step B: Adopt the board in  Home Assistant**
   - Keep the device connected through USB,
   - open Home Assistant in your browser,
-  - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,<br/>
+  - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,
+  - click 'Add' - done.<br/>
   &nbsp;&nbsp;<a href="images/elecram/adopt_1.png"><img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" /></a>
 
   - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
