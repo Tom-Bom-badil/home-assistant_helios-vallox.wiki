@@ -54,18 +54,10 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
   - Keep the device connected through USB,
   - open Home Assistant in your browser,
   - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,<br/>
-  &nbsp;&nbsp;<a href="images/elecram/adopt_1.png">
-  <img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" />
-  </a>
+  &nbsp;&nbsp;<a href="images/elecram/adopt_1.png"><img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" /></a>
 
   - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
-    &nbsp;&nbsp;
-  <a href="images/elecram/check_adopt_1.png">
-  <img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" />
-  </a>
-  <a href="images/elecram/check_adopt_2.png">
-  <img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" />
-  </a>
+  &nbsp;&nbsp;<a href="images/elecram/check_adopt_1.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" /></a><a href="images/elecram/check_adopt_2.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" /></a>
 
 That's it - basic setup is done - proceed to [[Commissioning / wiring]] below.
 
