@@ -76,7 +76,7 @@ That's it - basic setup is done - proceed to [[Commissioning / wiring]] below.
 
 The wiring can be completed in less than 10 minutes:
 
-- Remove the small jumper from the board. There is only one, located roughly at the bottom center of the PCB. You will need a Torx screwdriver to open the casing. If you forget to remove the jumper, there will be an additional 120 Ohms termination resistor added to the bus, which drops the impedance from ~230 Ohms down to ~80 Ohms. This will result in a lot of read / write errors on the bus, and may lead to a non-functioning PCB.<br/>
+- Remove the small jumper from the board. There is only one, located roughly at the bottom center of the PCB. You will need a Torx screwdriver to open the casing. If you forget to remove the jumper, there will be an additional 120 Ohms termination resistor added to the bus, which drops the impedance from ~230 Ohms down to ~80 Ohms. This will result in a lot of read / write errors, or the PCB may even not function at all.<br/>
 <a href="images/elecram/elecram_3.png">
   <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_3.png" />
 </a>
