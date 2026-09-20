@@ -1,3 +1,7 @@
+> [!NOTE]
+> This page is still under revision / not completed yet.
+
+
 When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT — and later also WaveShare — serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to using a direct socket connection to the adapter itself.
 
 In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware (and some still are today). A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
