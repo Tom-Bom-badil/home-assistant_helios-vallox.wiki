@@ -31,17 +31,9 @@ Revision 2 of the board worked with my ventilation unit almost out of the box - 
 
 I'm still genuinely impressed by how easy the whole setup turned out to be, even when starting with the stock firmware and its default settings.
 
-<a href="images/elecram/elecram_1.png">
-  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_1.png" />
-</a>&nbsp;
-<a href="images/elecram/elecram_2.png">
-  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" />
-</a><br/><br/>
-<p align="center">
-<a href="images/elecram/comparing_sizes.png">
-  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" />
-</a>
-</p>
+<a href="images/elecram/elecram_1.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_1.png" /></a>&nbsp;
+<a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
+<p align="center"><a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /></a></p>
 
 ## Setup procedure 1 (default, using stock firmware)
 
@@ -54,13 +46,7 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
   - in your Phone's browser, open`192.168.4.1`,
   - tap the name of your Wifi and enter the password,
   - do not forget so save - done.<br/>
-  &nbsp;&nbsp;
-  <a href="images/elecram/wifi_setup_1.png">
-  <img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" />
-  </a>  &nbsp; &nbsp; &nbsp;
-  <a href="images/elecram/wifi_setup_2.png">
-  <img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_2.png" />
-  </a>
+  &nbsp;&nbsp;<a href="images/elecram/wifi_setup_1.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" /></a>&nbsp; &nbsp; &nbsp;<a href="images/elecram/wifi_setup_2.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_2.png" /></a>
 
   - **How to check:** The Elecram device should now be visible with a DHCP-provided IP address in your Router.
 
