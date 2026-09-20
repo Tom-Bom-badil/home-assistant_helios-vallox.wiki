@@ -2,11 +2,11 @@
 > This page is still under revision / not completed yet.
 
 
-When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT — and later also WaveShare — serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to using a direct socket connection to the adapter itself.
+When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT (and later also WaveShare) serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to using a direct socket connection to the adapter itself.
 
 In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware (and some still are today). A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
 
-I've always planned to bring both worlds together — on the one hand simply for the tinkering aspect, as my professional background is in electronics; on the other hand because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin hardly ever receive firmware updates, and projects are therefore more or less limited to whatever functionality the manufacturer's firmware provides.
+I've always planned to bring both worlds together - on the one hand simply for the tinkering aspect, as my professional background is in electronics; on the other hand because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin hardly ever receive firmware updates, and projects are therefore more or less limited to whatever quality the functionality of the manufacturer's firmware provides.
 
 However, a typical ESP-based RS485 project for Helios/Vallox requires at least three separate boards to be wired or soldered together: the ESP itself, a 24 V step-down converter, and an RS485-to-TTL interface. On top of that, a custom casing usually needs to be designed and produced for the whole setup. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for the majority of integration users.
 
