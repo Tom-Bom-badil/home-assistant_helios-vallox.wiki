@@ -2,10 +2,19 @@
 
 ## 🔥 Upcoming in the next release 🔥
 
-### Switch to `serialx`, include more registers
+### tl;dr: Switch to `serialx`, include more registers
 
 <details>
 <summary>Click here to show / hide the list of changes</summary>
+
+<br/>
+
+**Update for v2026.10.1-beta2:**
+
+- Hardened TransportError and reconnect handling,
+- simplified config flow / setup of remote devices (e.g. ESP UARTs through Wifi),
+- added startup delay so HA can adopt remote devices properly before first poll,
+- started a [Wiki article](./esp-plug-and-play-solution) on how to setup a Plug&Play /  Wifi-based remote ESP solution (_Still work in progress!_).
 
 ### 👉 New connection options (see [discussion #51](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/51))
 

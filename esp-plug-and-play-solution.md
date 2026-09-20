@@ -1,0 +1,75 @@
+When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT — and later also WaveShare — serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to using a direct socket connection to the adapter itself.
+
+In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware (and some still are today). A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
+
+I've always planned to bring both worlds together — on the one hand simply for the tinkering aspect, as my professional background is in electronics; on the other hand because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin hardly ever receive firmware updates, and projects are therefore more or less limited to whatever functionality the manufacturer's firmware provides.
+
+However, a typical ESP-based RS485 project for Helios/Vallox requires at least three separate boards to be wired or soldered together: the ESP itself, a 24 V step-down converter, and an RS485-to-TTL interface. On top of that, a custom casing usually needs to be designed and produced for the whole setup. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for the majority of integration users.
+
+That situation changed recently thanks to a rather random Internet find.
+
+## Requirements and the solution
+
+My key requirements for an ESP-based Helios/Vallox hardware solution are:
+
+- easy wiring to the RS485 bus,
+- powered directly from the +24 V available on the bus,
+- no soldering together of separate boards,
+- small, easy to handle without wires between single boards,
+- ready-made casing / housing,
+- easy to set up in the home automation system,
+- firmware should remain under the end user's control,
+- and ideally be close to Plug & Play.
+
+The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I ever came across that met all of these requirements.
+
+Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to Home Assistant's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
+
+I'm still genuinely impressed by how easy the whole setup turned out to be, even when starting with the stock firmware and its default settings.
+
+<a href="images/elecram/elecram_1.png">
+  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_1.png" />
+</a>&nbsp;
+<a href="images/elecram/elecram_2.png">
+  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" />
+</a><br/><br/>
+<p align="center">
+<a href="images/elecram/comparing_sizes.png">
+  <img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" />
+</a>
+</p>
+
+## Setup procedure 1 (default; using stock firmware)
+
+- use a USB-C cable to connect the board to your PC; internally, a new serial COM port will now be created for accessing the board,
+- open Home Assistant in your browser,
+-
+-
+
+## Alternatively: Setup procedure 2 (advanced; using your own `config.yaml` in ESPHome)
+
+-
+-
+-
+
+## Commissioning / wiring
+
+> [!WARNING]
+> **Pull the ventilation unit's power plug before starting.**  
+> Even a brief accidental contact between +24V and A/B/GND _**WILL**_ cause unrepairable damage to the RS485 bus electronics.
+
+The wiring can be completed in less than 10 minutes:
+
+- Remove the small jumper from the board. There is only one, located roughly at the bottom center of the PCB. You will need a Torx screwdriver to open the casing. If you forget to remove the jumper, there will be an additional 120 Ohms termination resistor added to the bus, which drops the impedance from ~230 Ohms down to ~80 Ohms. This will result in a lot of read / write errors on the bus, and may lead to a non-functioning PCB.<br/>
+<a href="images/elecram/elecram_3.png">
+  <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_3.png" />
+</a>
+
+- Connect the four wires as shown in the picture. Standard jumper wires, as commonly used with breadboards, worked fine for me, but other suitable 4 wires should work as well - for example, a cut RJ45 Ethernet cable. Note: GND and V<sub>CC-</sub> are connected within the ventilation, so instead of the usual 5 wires, we only need 4 here (we do not need 'M').<br/>
+<a href="images/elecram/wiring.png">
+  <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/wiring.png" />
+</a>
+
+- You can make the connection either inside the electrical junction box, which is usually located close to the ventilation unit (the casing hides nicely inside that box), _OR_ directly at the remote control, as shown in above picture. Check the [general wiring guide](./Wiring-how‐to#selecting-the-best-access-method) if you a re not sure where to place the wires.
+
+- I strongly recommend taking a photo of the existing wiring before you start. This makes it much easier to identify which wire color belongs to which terminal in case a wire is accidentally pulled out. Especially the default wiring inside the junction box pretty often looks quite messy (not your fault, I know).
