@@ -43,7 +43,7 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 </a>
 </p>
 
-## Setup procedure 1 (default; using stock firmware)
+## Setup procedure 1 (default, using stock firmware)
 
 
 - Use a USB-C cable to connect the board to your PC and to power it up.
@@ -54,6 +54,7 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
   - in your Phone's browser, open`192.168.4.1`,
   - tap the name of your Wifi and enter the password,
   - do not forget so save - done.<br/>
+  &nbsp;&nbsp;
   <a href="images/elecram/wifi_setup_1.png">
   <img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" />
   </a>  &nbsp; &nbsp; &nbsp;
@@ -67,11 +68,12 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
   - Keep the device connected through USB,
   - open Home Assistant in your browser,
   - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,<br/>
-  <a href="images/elecram/adopt_1.png">
-  <img alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" />
+  &nbsp;&nbsp;<a href="images/elecram/adopt_1.png">
+  <img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" />
   </a>
 
   - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
+    &nbsp;&nbsp;
   <a href="images/elecram/check_adopt_1.png">
   <img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" />
   </a>
@@ -81,7 +83,7 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 
 That's it - basic setup is done - proceed to [[Commissioning / wiring]] below.
 
-## Alternatively: Setup procedure 2 (advanced; using your own `config.yaml` in ESPHome)
+## Alternatively: Setup procedure 2 (advanced, using your own `config.yaml` in ESPHome)
 
 -
 -
