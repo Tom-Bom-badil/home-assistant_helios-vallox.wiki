@@ -13,8 +13,6 @@ That situation changed recently thanks to a rather random Internet find.
 
 ## Requirements and the solution
 
-[[svg](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/esp-plug-and-play-solution#requirements-and-the-solution)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/esp-plug-and-play-solution#requirements-and-the-solution)
-
 My key requirements for an ESP-based Helios/Vallox hardware solution are:
 
 * easy wiring to the RS485 bus,
@@ -26,7 +24,7 @@ My key requirements for an ESP-based Helios/Vallox hardware solution are:
 * firmware should remain under the end user's control,
 * and ideally be close to Plug & Play.
 
-The [[Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge)](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements. That doesn't mean there aren't any others - I may simply not have come across them yet.
+The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements. That doesn't mean there aren't any others - I may simply not have come across them yet.
 
 Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to HA's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
 
