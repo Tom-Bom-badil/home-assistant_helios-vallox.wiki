@@ -16,8 +16,8 @@ That situation changed recently thanks to a rather random Internet find.
 My key requirements for an ESP-based Helios/Vallox hardware solution are:
 
 * easy wiring to the RS485 bus (terminals with screws or push-wire),
-* powered directly from the +24 V available on the Helios/Vallox bus,
 * no soldering - ideally an 'all-in-one' board,
+* powered directly from the +24V of the Helios/Vallox bus,
 * small and easy to handle,
 * ready-made casing / housing,
 * easy to set up in the home automation system,
