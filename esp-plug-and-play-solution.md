@@ -66,13 +66,13 @@ So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi 
 
   * **How to check:** The Elecram device should now be visible in your router with a DHCP-assigned IP address.<br/>Note: HA uses auto-discovery to identify devices, so IP addresses changed later by DHCP shouldn't be an issue here.
 
-* **Step B: Adopt the board in Home Assistant**
+* **Step B: Add the board to Home Assistant**
 
   * Keep the device connected through USB.
 
   * Open Home Assistant in your browser.
 
-  * Go to `Settings > Devices & Services` - HA should automatically offer to adopt the device.<br/>_Note: In one of my tests I had to restart HA for the ESP to show up._
+  * Go to `Settings > Devices & Services` - HA should automatically offer to adopt the device.<br/>_Note: In one of my tests I had to restart HA for the ESP to show up for adoption._
 
   * Click `Add` - done.<br/>
       <a href="images/elecram/adopt_1.png"><img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" /></a>
