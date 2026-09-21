@@ -35,6 +35,16 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 <a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
 <p align="center"><a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /></a></p>
 
+## Benchmarks
+
+The following numbers are average durations measured over ~24 hours for a single full poll of all registers. The integration performs such a poll every 60 seconds:
+
+- Helios/Vallox integration before v2026.10, direct **socket** connection (HA → socket → 1 Gbit LAN → USR DR-134 → RS485): **~0.81 s**
+- Helios/Vallox integration v2026.10+, using **serialx socket** (HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485): ~0.84 s
+- Helios/Vallox integration v2026.10+, using **serialx with ESPHome** (HA → serialx → ESPHome API → WiFi → ESP → UART → RS485): ~1.34 s
+
+So, compared to the LAN/USR setup we started with, the ESPHome-based connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
+
 ## Setup procedure 1 (default, using stock firmware)
 
 
@@ -60,7 +70,7 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
   - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
   &nbsp;&nbsp;<a href="images/elecram/check_adopt_1.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" /></a><a href="images/elecram/check_adopt_2.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" /></a>
 
-That's it - basic setup is done - proceed to [[Commissioning / wiring]] below.
+That's it - basic setup is done - proceed to [Commissioning / wiring](#commissioning--wiring) below.
 
 ## Alternatively: Setup procedure 2 (advanced, using your own `config.yaml` in ESPHome)
 
