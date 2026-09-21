@@ -11,7 +11,7 @@ There are several reports on this specific adaptor. So far, nobody got it workin
 [![Generic badge](https://img.shields.io/badge/Native_RS485-Yes-green.svg)](https://shields.io/)
 <sup>&nbsp;&nbsp;&nbsp;&nbsp;[(->Manufacturer link)](https://www.pusr.com/products/1-port-rs485-to-ethernet-converters-usr-tcp232-304.html)</sup>
 
-This was my very first converter, and it operated reliably 24/7 from 2014 until 2024. To my best of my knowledge, it is no longer available for purchase, but maybe you can get a cheap used one. The manufacturer’s website also lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT a RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
+This was my very first ser2net adapter after I moved away from USB connections, and it operated reliably 24/7 from ~2017 until 2024. To my best of my knowledge, it is no longer available for purchase, but maybe you can get a cheap used one. The manufacturer’s website also lists [various newer modules](https://www.pusr.com/products/serial-to-ethernet-converters.html), including WiFi-enabled models. When choosing a replacement, make sure to select an RS485 model, NOT a RS232 one, as RS232 converters are incompatible. (Yes, the name "TCP232-304" is misleading; despite the name, this is indeed an RS485 converter, not RS232.)
 
 All of those converters need a separate 5V DC power supply (I did not test if a step-down converter from the 24V of the ventilation would supply sufficient current).
 
