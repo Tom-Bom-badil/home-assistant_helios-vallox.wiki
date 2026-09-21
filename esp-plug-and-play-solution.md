@@ -94,14 +94,14 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
 The wiring can be completed in less than 10 minutes:
 
 - Remove the small jumper from the board. There is only one, located roughly at the bottom center of the PCB. You will need a Torx screwdriver to open the casing. If you forget to remove the jumper, there will be an additional 120 Ohms termination resistor added to the bus, which drops the impedance from ~230 Ohms down to ~80 Ohms. This will result in a lot of read / write errors, or the PCB may even not function at all.<br/>
-<a href="images/elecram/elecram_3.png">
-  <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_3.png" />
-</a>
+  <a href="images/elecram/elecram_3.png">
+    <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_3.png" />
+  </a>
 
 - Connect the four wires as shown in the picture. Standard jumper wires, as commonly used with breadboards, worked fine for me, but other suitable 4 wires should work as well - for example, a cut RJ45 Ethernet cable. Note: GND and V<sub>CC-</sub> are connected within the ventilation, so instead of the usual 5 wires, we only need 4 here (we do not need 'M').<br/>
-<a href="images/elecram/wiring.png">
-  <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/wiring.png" />
-</a>
+  <a href="images/elecram/wiring.png">
+    <img align="center" width="95%" alt="Elecram RS485 Bridge" src="images/elecram/wiring.png" />
+  </a>
 
 - You can make the connection either inside the electrical junction box, which is usually located close to the ventilation unit (the casing hides nicely inside that box), _OR_ directly at the remote control, as shown in above picture. Check the [general wiring guide](./Wiring-how‐to#selecting-the-best-access-method) if you a re not sure where to place the wires.
 
