@@ -1,35 +1,40 @@
 > [!NOTE]
 > This page is still under revision / not completed yet.
+> Also note that I have some experience with ESP's, but not much with ESPHome. If you find something in this description that can be made easier - let me know, thanks! :)
 
+**Note**
+This page is still under revision and not yet complete.
 
-When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT (and later also WaveShare) serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to using a direct socket connection to the adapter itself.
+When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT (and later also WaveShare) serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to a direct socket connection to the adapter itself.
 
-In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware (and some still are today). A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
+In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware, and some still are today. A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
 
-I've always planned to bring both worlds together - on the one hand simply for the tinkering aspect, as my professional background is in electronics; on the other hand because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin hardly ever receive firmware updates, and projects are therefore more or less limited to whatever quality the functionality of the manufacturer's firmware provides.
+I've always planned to bring both worlds together - partly simply for the tinkering aspect, as my professional background is in electronics, but also because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin rarely receive firmware updates, so projects are more or less limited by the quality and functionality provided by the manufacturer's firmware.
 
-However, a typical ESP-based RS485 project for Helios/Vallox requires at least three separate boards to be wired or soldered together: the ESP itself, a 24 V step-down converter, and an RS485-to-TTL interface. On top of that, a custom casing usually needs to be designed and produced for the whole setup. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for the majority of the users of my integrations.
+However, a typical ESP-based RS485 project for Helios/Vallox requires at least three separate boards to be wired or soldered together: the ESP itself, a 24 V step-down converter, and an RS485-to-TTL interface. On top of that, a custom casing usually needs to be designed and produced for the whole setup. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for most users of my integrations.
 
 That situation changed recently thanks to a rather random Internet find.
 
 ## Requirements and the solution
 
+[[svg](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/esp-plug-and-play-solution#requirements-and-the-solution)](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/esp-plug-and-play-solution#requirements-and-the-solution)
+
 My key requirements for an ESP-based Helios/Vallox hardware solution are:
 
-- easy wiring to the RS485 bus,
-- powered directly from the +24 V available on the bus,
-- no soldering together of separate boards,
-- small, easy to handle without wires between single boards,
-- ready-made casing / housing,
-- easy to set up in the home automation system,
-- firmware should remain under the end user's control,
-- and ideally be close to Plug & Play.
+* easy wiring to the RS485 bus,
+* powered directly from the +24 V available on the bus,
+* no soldering together of separate boards,
+* small and easy to handle, without wires between individual boards,
+* ready-made casing / housing,
+* easy to set up in the home automation system,
+* firmware should remain under the end user's control,
+* and ideally be close to Plug & Play.
 
-The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I ever came across that met all of these requirements (I do not say there are no others - but maybe I just didn't come across them).
+The [[Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge)](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements. That doesn't mean there aren't any others - I may simply not have come across them yet.
 
-Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to Home Assistant's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
+Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to HA's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
 
-I'm still genuinely impressed by how easy the whole setup turned out to be, even when starting with the stock firmware and its default settings.
+I was pleasantly surprised by how easy the whole setup turned out to be, even when starting with the stock firmware and its default settings.
 
 <a href="images/elecram/elecram_1.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_1.png" /></a>&nbsp;
 <a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
@@ -37,11 +42,11 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 
 ## Benchmarks
 
-The following numbers are average durations measured over ~24 hours for a single full poll of all registers. The integration performs such a poll every 60 seconds:
+The following numbers are average durations measured over ~24 hours for a single poll of all registers. The integration performs such a poll every 60 seconds:
 
-- Helios/Vallox integration before v2026.10, direct **socket** connection (HA → socket → 1 Gbit LAN → USR DR-134 → RS485): **~0.81 s**
-- Helios/Vallox integration v2026.10+, using **serialx socket** (HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485): **~0.84 s**
-- Helios/Vallox integration v2026.10+, using **serialx with ESPHome** (HA → serialx → ESPHome API → WiFi → ESP → UART → RS485): **~1.34 s**
+- Helios/Vallox integration before v2026.10, direct _socket_ connection (`HA → socket → 1 Gbit LAN → USR DR-134 → RS485`): **~0.81 s**
+- Helios/Vallox integration v2026.10+, using _serialx socket_ (`HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485`): **~0.84 s**
+- Helios/Vallox integration v2026.10+, using _serialx with ESPHome_ (`HA → serialx → ESPHome API → WiFi → ESP → UART → RS485`): **~1.34 s**
 
 So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
 
