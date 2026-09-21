@@ -40,10 +40,10 @@ I'm still genuinely impressed by how easy the whole setup turned out to be, even
 The following numbers are average durations measured over ~24 hours for a single full poll of all registers. The integration performs such a poll every 60 seconds:
 
 - Helios/Vallox integration before v2026.10, direct **socket** connection (HA → socket → 1 Gbit LAN → USR DR-134 → RS485): **~0.81 s**
-- Helios/Vallox integration v2026.10+, using **serialx socket** (HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485): ~0.84 s
-- Helios/Vallox integration v2026.10+, using **serialx with ESPHome** (HA → serialx → ESPHome API → WiFi → ESP → UART → RS485): ~1.34 s
+- Helios/Vallox integration v2026.10+, using **serialx socket** (HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485): **~0.84 s**
+- Helios/Vallox integration v2026.10+, using **serialx with ESPHome** (HA → serialx → ESPHome API → WiFi → ESP → UART → RS485): **~1.34 s**
 
-So, compared to the LAN/USR setup we started with, the ESPHome-based connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
+So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
 
 ## Setup procedure 1 (default, using stock firmware)
 
