@@ -1,9 +1,5 @@
 > [!NOTE]
-> This page is still under revision / not completed yet.
-> Also note that I have some experience with ESP's, but not much with ESPHome. If you find something in this description that can be made easier - let me know, thanks! :)
-
-**Note**
-This page is still under revision and not yet complete.
+> This page is still under revision and not yet complete.<br/>Also note that I have some experience with ESP's, but not much with ESPHome. If you find something in this description that can be made easier - let me know, thanks! :)
 
 When this project started back in 2014, I used an RS485-to-USB stick connected to a Raspberry Pi running the `smarthome.py` home automation system (later renamed to `SmartHomeNG`). Some time later, I changed the hardware connection to USR IOT (and later also WaveShare) serial-to-Ethernet adapters. Initially, these were connected using a virtual serial port created with `socat`; later, I switched to a direct socket connection to the adapter itself.
 
