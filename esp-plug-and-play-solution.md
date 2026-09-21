@@ -33,9 +33,8 @@ I was pleasantly surprised by how easy the whole setup turned out to be, even wh
 <a href="images/elecram/elecram_1.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_1.png" /></a>&nbsp;
 <a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
 <p align="center">
-  <a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /><br/>
-    _<sup>Just need to spray-paint it in high-gloss white. ;)</sup>_
-  </a>
+  <a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /></a>
+  <br/>_<sup>Just need to spray-paint it in high-gloss white. ;)</sup>_
 </p>
 
 ## Benchmarks
