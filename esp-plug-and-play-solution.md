@@ -47,30 +47,38 @@ So, compared to the LAN/USR setup we started with, the ESPHome-based connection 
 
 ## Setup procedure 1 (default, using stock firmware)
 
+* Use a USB-C cable to connect the board to your PC and power it up.
 
-- Use a USB-C cable to connect the board to your PC and to power it up.
+* **Step A: Connect the board to your WiFi (this makes sure we can use WiFi later)**
 
-- **Step A: Connect the board to your Wifi (this makes sure we can use Wifi later)**
-  - Open the Wifi settings on your Smartphone,
-  - the board offers an Access Point called 'Elecram-ESP32-C6...' - connect to it
-  - in your Phone's browser, open`192.168.4.1`,
-  - tap the name of your Wifi and enter the password,
-  - do not forget so save - done.<br/>
-  &nbsp;&nbsp;<a href="images/elecram/wifi_setup_1.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" /></a>&nbsp; &nbsp; &nbsp;<a href="images/elecram/wifi_setup_2.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_2.png" /></a>
+  * Open the WiFi settings on your smartphone.
 
-  - **How to check:** The Elecram device should now be visible with a DHCP-provided IP address in your Router.
+  * The board offers an access point called `Elecram-ESP32-C6...` - connect to it.
 
-- **Step B: Adopt the board in  Home Assistant**
-  - Keep the device connected through USB,
-  - open Home Assistant in your browser,
-  - go to 'Settings > Device & Services' - HA should automatically offer to adopt the device,
-  - click 'Add' - done.<br/>
-  &nbsp;&nbsp;<a href="images/elecram/adopt_1.png"><img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" /></a>
+  * In your phone's browser, open `192.168.4.1`.
 
-  - **How to check:** The Elecram device should now be visible in 'Settings > Connectivity > Serial'.<br/>
-  &nbsp;&nbsp;<a href="images/elecram/check_adopt_1.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" /></a><a href="images/elecram/check_adopt_2.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" /></a>
+  * Tap the name of your WiFi network and enter the password.
 
-That's it - basic setup is done - proceed to [Commissioning / wiring](#commissioning--wiring) below.
+  * Do not forget to save - done.<br/>
+      <a href="images/elecram/wifi_setup_1.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_1.png" /></a>     <a href="images/elecram/wifi_setup_2.png"><img height="300px" alt="Elecram RS485 Bridge" src="images/elecram/wifi_setup_2.png" /></a>
+
+  * **How to check:** The Elecram device should now be visible in your router with a DHCP-assigned IP address.
+
+* **Step B: Adopt the board in Home Assistant**
+
+  * Keep the device connected through USB.
+
+  * Open Home Assistant in your browser.
+
+  * Go to `Settings > Devices & Services` - HA should automatically offer to adopt the device.<br/>_Note: In one of my tests I had to restart HA for the ESP to show up._
+
+  * Click `Add` - done.<br/>
+      <a href="images/elecram/adopt_1.png"><img width="80%" alt="Elecram RS485 Bridge" src="images/elecram/adopt_1.png" /></a>
+
+  * **How to check:** The Elecram device should now be visible under `Settings > Connectivity > Serial`.<br/>
+      <a href="images/elecram/check_adopt_1.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_1.png" /></a><a href="images/elecram/check_adopt_2.png"><img width="40%" alt="Elecram RS485 Bridge" src="images/elecram/check_adopt_2.png" /></a>
+
+That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#commissioning--wiring) below.
 
 ## Alternatively: Setup procedure 2 (advanced, using your own `config.yaml` in ESPHome)
 
