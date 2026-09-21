@@ -5,9 +5,9 @@ When this project started back in 2014, I used an RS485-to-USB stick connected t
 
 In parallel, I started experimenting with ESP-based projects in early 2018. Most of them were running ESPEasy firmware, and some still are today. A simple REST API made sure that the ESPs could be controlled by basically any modern home automation system.
 
-I've always planned to bring both worlds together - partly simply for the tinkering aspect, as my professional background is in electronics, but also because I wanted full control over the firmware of the RS485 device itself. Typical serial-to-Ethernet adapters such as those from USR IOT, WaveShare or Elfin rarely receive firmware updates, so projects are more or less limited by the quality and functionality provided by the manufacturer's firmware.
+I've always planned to bring both worlds together - partly just for the tinkering, as my professional background is in electronics, but also because I wanted full control over the firmware of the RS485 ser2net adapter. The commonly-used adapters such as those from USR IOT, WaveShare or Elfin rarely receive firmware updates, so projects are more or less limited by the quality and functionality provided by the manufacturer's firmware 'as is'.
 
-However, a typical ESP-based RS485 project for Helios/Vallox requires at least three separate boards to be wired or soldered together: the ESP itself, a 24 V step-down converter, and an RS485-to-TTL interface. On top of that, a custom casing usually needs to be designed and produced for the whole setup. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for most users of my integrations.
+However, a typical ESP-based RS485 project running on bus power (see e.g. one of my earlier tests [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors#%EF%B8%8F-esp-based-converters)) requires at least three separate boards to be soldered together: the ESP itself, a step-down converter for 24V bus power to the ESP's 5V/3.3V, and a RS485-to-UART interface board (as the voltages differ here, too). On top of that, a custom casing usually needs to be designed and produced for the whole setup of the 3 boards. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for most users of my integrations.
 
 That situation changed recently thanks to a rather random Internet find.
 
@@ -15,14 +15,14 @@ That situation changed recently thanks to a rather random Internet find.
 
 My key requirements for an ESP-based Helios/Vallox hardware solution are:
 
-* easy wiring to the RS485 bus,
-* powered directly from the +24 V available on the bus,
-* no soldering together of separate boards,
-* small and easy to handle, without wires between individual boards,
+* easy wiring to the RS485 bus (ideally terminals with screws),
+* powered directly from the +24 V available on the Helios/Vallox bus,
+* no soldering - ideally an 'all-in-one' board,
+* small and easy to handle,
 * ready-made casing / housing,
 * easy to set up in the home automation system,
 * firmware should remain under the end user's control,
-* and ideally be close to Plug & Play.
+* ideally Plug & Play (or close to it).
 
 The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements. That doesn't mean there aren't any others - I may simply not have come across them yet.
 
