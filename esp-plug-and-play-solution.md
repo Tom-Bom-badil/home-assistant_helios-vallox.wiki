@@ -34,7 +34,7 @@ I was pleasantly surprised by how easy the whole setup turned out to be, even wh
 <a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
 <p align="center">
   <a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /></a>
-  <br/><sup>Just need to spray-paint it in high-gloss white. ;)</sup>
+  <br/><sup>Just add white high-gloss spray paint ... ;)</sup>
 </p>
 
 ## Benchmarks
@@ -84,9 +84,156 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
 
 ## Alternatively: Setup procedure 2 (advanced, using your own `config.yaml` in ESPHome)
 
--
--
--
+* Make sure the `ESPHome Device Builder` app is available - if not, add it through `Settings > Apps`.
+
+* Add the following to your `/config/esphome/secrets.yaml` file:
+
+  ```yaml
+  wifi_ssid: 'your Wifi name'              # as stated
+  wifi_password: 'your wifi password'      # as stated
+  
+  elecram_api_key: 'E4J38zZQZ8PCtbB1234567890+2XYMUygqiTc2+NQHT=' # pick any
+  elecram_ota_password: 'password for Wifi-based ESP updates' # pick any
+  
+  # if you want to use DHCP, you can leave these out, bit also remove from config:
+  elecram_ip: '192.168.178.38'             # fixed ESP IP address
+  elecram_gateway: '192.168.178.1'         # your router
+  elecram_dns: '192.168.178.5'             # your DNS Server (usually router, too)
+  ```
+
+* Use a USB-C cable to connect the board to your PC and power it up.
+
+* In the ESPHome device builder, choose `Add new device`, then `Create new project`.
+
+* Choose `esp32-c6-devkitm-1` in the `Select your board` window (basically it doesn't matter, we will set this by YAML later anyways).
+
+* Pick the COM Port your system has created when you plugged in the USB (should be something like `USB/JTAG serial debug (COMx)`)
+
+* Enter a name for the boad (any; set by using YAML later anyways)
+
+* Basic configuration is done - now copy/paste the following into the right window:
+
+  <details>
+  <summary>Click here to show / hide the YAML configuration</summary>
+
+  ```yaml
+  # copy/paste the below; use button to the right to copy all at once
+
+  esphome:
+    # Limited to 24 characters as the mac suffix is added below
+    name: helios-vallox-rs485-esp
+    friendly_name: Helios / Vallox RS485 Proxy ESP
+    # Automatically add the mac address to the name
+    # so you can use a single firmware for all devices
+    name_add_mac_suffix: false
+
+  esp32:
+    variant: ESP32C6
+    framework:
+      type: esp-idf
+
+  # To be able to get logs from the device via serial and api.
+  logger:
+
+  # API is a requirement of the dashboard import.
+  api:
+    id: api_id
+    encryption:
+      key: !secret elecram_api_key
+
+  ota:
+    - platform: esphome
+      id: ota_esphome
+      encryption:
+      # password: not_needed
+
+  wifi:
+    # Set up WiFi and Access Point (if no WiFi)
+    ssid: !secret wifi_ssid
+    password: !secret wifi_password
+    ap:
+      ssid: ESP-RS485-Helios Hotspot
+      password: !secret wifi_password
+
+  # In combination with the `ap` this allows the user
+  # to provision wifi credentials to the device.
+  captive_portal:
+
+  network:
+    enable_ipv6: false
+
+  # UART connected to the ATOMIC RS485 Base (SKU: A131)
+  # via the bottom header of the AtomS3 Lite.
+  uart:
+    - id: rs485_uart
+      tx_pin: GPIO7
+      rx_pin: GPIO6
+      baud_rate: 9600
+
+  # Uncomment the below to be able to monitor the bus traffic
+  #    debug:
+  #      direction: BOTH
+  #      dummy_receiver: false
+  #      debug_prefix: "[HELIOS/VALLOX] "
+  #      after:
+  #        bytes: 60
+  #        timeout: 20ms
+
+  # Expose the RS-485 port to API clients (e.g. Home Assistant).
+  # The client can reconfigure baud rate, data bits, stop bits
+  # and parity at runtime.
+  serial_proxy:
+    - id: rs485_proxy
+      uart_id: rs485_uart
+      name: RS-485
+      port_type: RS485
+
+  button:
+    - platform: factory_reset
+      id: factory_reset_button
+      name: "Factory Reset"
+      entity_category: diagnostic
+      disabled_by_default: true
+
+    - platform: restart
+      id: restart_button
+      name: "Restart"
+      entity_category: config
+      disabled_by_default: true
+      icon: "mdi:restart"
+
+  output:
+    # Heartbeat status LED
+    - platform: gpio
+      id: statusLED
+      pin: GPIO19
+    - platform: gpio
+      id: ENABLE_PIN # Enable the chip
+      pin:
+        number: GPIO5
+        inverted: true
+    - platform: gpio
+      id: SHDN_PIN # Enable the chip
+      pin:
+        number: GPIO4
+        inverted: true
+      
+  interval:
+    - interval: 10000ms
+      then:
+        - output.turn_on: statusLED
+        - delay: 100ms
+        - output.turn_off: statusLED
+  ```
+  </details>
+
+* Click 'Save' (bottom right), then 'Install' next to it
+
+* `Plugged into this computer` (any later installations can be done by Wifi)
+
+* It will now compile the code and apply the configuration to the ESP (lots of text is appearing). After a reboot, you should be set. Your screen should look like this:
+
+That's it - the advanced setup is complete. Proceed to [Commissioning / wiring](#commissioning--wiring) below.
 
 ## Commissioning / wiring
 
