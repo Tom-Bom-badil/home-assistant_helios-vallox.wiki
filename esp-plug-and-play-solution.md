@@ -47,7 +47,7 @@ The following numbers are average durations measured over ~24 hours for a single
 
 So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
 
-**Addendum:** It turned out that just by disabling the ESP logs, average poll times went down to **~0.95 s**, so there is hardly any difference between Wifi ESP and the wired connection through 1 GBit LAN.
+**Addendum:** It turned out that just by disabling the ESP logs, average poll times went down to **~0.95 s**, so there is hardly any difference between Wifi ESP and the wired connection through 1 GBit LAN through a socket / ser2net adapter.
 
 ## Setup procedure 1 (default, using stock firmware)
 
