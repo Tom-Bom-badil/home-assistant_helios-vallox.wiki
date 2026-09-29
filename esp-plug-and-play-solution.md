@@ -13,18 +13,18 @@ That situation changed recently thanks to a rather random Internet find.
 
 ## Requirements and the solution
 
-My key requirements for an ESP-based Helios/Vallox hardware solution are:
+My key requirements for an ESP-based Helios/Vallox RS485 hardware solution are:
 
-* easy wiring to the RS485 bus (terminals with screws or push-wire),
 * no soldering - ideally an 'all-in-one' board,
-* powered directly from the +24V of the Helios/Vallox bus,
+* easy wiring to the bus (terminals with screws or push-wire),
+* powered directly from the +24V of the Helios/Vallox,
 * small and easy to handle,
 * ready-made casing / housing,
 * easy to set up in the home automation system,
-* firmware should remain under the end user's control,
-* ideally Plug & Play (or close to it).
+* firmware should fully remain under my control,
+* _**ideally Plug & Play (or at least close to it)**_.
 
-The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements. That doesn't mean there aren't any others - I may simply not have come across them yet.
+The [Elecram RS485 Bridge – ESP32-C6 WiFi/Zigbee](https://elecram.com/products/esp32-c6-wifi-zigbee-to-rs485-bridge) was the first device I found that met all of these requirements (_that doesn't mean there aren't any others - I may simply not have come across them yet_).
 
 Revision 2 of the board worked with my ventilation unit almost out of the box - all I had to do was remove a small jumper to disable the onboard bus termination. Thanks to HA's recent move to `serialx`, it can also be adopted with just a few clicks in Home Assistant.
 
@@ -39,13 +39,15 @@ I was pleasantly surprised by how easy the whole setup turned out to be, even wh
 
 ## Benchmarks
 
-The following numbers are average durations measured over ~24 hours for a single poll of all registers. The integration performs such a poll every 60 seconds:
+The following numbers are average durations measured over ~24 hours for a single poll of all registers.<br/>The integration performs such a poll every 60 seconds:
 
 - Helios/Vallox integration before v2026.10, direct _socket_ connection (`HA → socket → 1 Gbit LAN → USR DR-134 → RS485`): **~0.81 s**
 - Helios/Vallox integration v2026.10+, using _serialx socket_ (`HA → serialx → socket → 1 Gbit LAN → USR DR-134 → RS485`): **~0.84 s**
 - Helios/Vallox integration v2026.10+, using _serialx with ESPHome_ (`HA → serialx → ESPHome API → WiFi → ESP → UART → RS485`): **~1.34 s**
 
 So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
+
+**Addendum:** It turned out that by disabling the ESP logs, average poll times went down to **~0.95 s**, so there is hardly any difference between Wifi ESP and the wired connection through 1 GBit LAN.
 
 ## Setup procedure 1 (default, using stock firmware)
 
@@ -95,7 +97,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
   elecram_api_key: 'E4J38zZQZ8PCtbB1234567890+2XYMUygqiTc2+NQHT=' # pick any
   elecram_ota_password: 'password for Wifi-based ESP updates' # pick any
   
-  # if you want to use DHCP, you can leave these out, bit also remove from config:
+  # if you want to use DHCP, just leave this sectione out:
   elecram_ip: '192.168.178.38'             # fixed ESP IP address
   elecram_gateway: '192.168.178.1'         # your router
   elecram_dns: '192.168.178.5'             # your DNS Server (usually router, too)
