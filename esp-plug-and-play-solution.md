@@ -7,7 +7,7 @@ In parallel, I started experimenting with ESP-based projects in early 2018. Most
 
 I've always planned to bring both worlds together - partly just for the tinkering, as my professional background is in electronics, but also because I wanted full control over the firmware of the RS485 ser2net adapter. The commonly-used adapters such as those from USR IOT, WaveShare or Elfin rarely receive firmware updates, so projects are more or less limited by the quality and functionality provided by the manufacturer's firmware 'as is'.
 
-However, a typical ESP-based RS485 project running on bus power (see e.g. one of my earlier tests [here](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/wiki/Appendix-1-%E2%80%90-Tested-adaptors#%EF%B8%8F-esp-based-converters)) requires at least three separate boards to be soldered together: the ESP itself, a step-down converter for 24V bus power to the ESP's 5V/3.3V, and a RS485-to-UART interface board (as the voltages differ here, too). On top of that, a custom casing usually needs to be designed and produced for the whole setup of the 3 boards. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for most users of my integrations.
+However, a typical ESP-based RS485 project running on bus power (see e.g. one of my earlier tests [here](./Appendix-1-‐-Tested-adaptors) requires at least three separate boards to be soldered together: the ESP itself, a step-down converter for 24V bus power to the ESP's 5V/3.3V, and a RS485-to-UART interface board (as the voltages differ here, too). On top of that, a custom casing usually needs to be designed and produced for the whole setup of the 3 boards. While perfectly fine for a tinkering project, this isn't exactly a convenient or suitable solution for most users of my integrations.
 
 That situation changed recently thanks to a rather random Internet find.
 
@@ -47,7 +47,7 @@ The following numbers are average durations measured over ~24 hours for a single
 
 So, compared to the wired LAN/USR setup we started with, the ESPHome-based WiFi connection adds roughly 0.5 s to a complete poll - absolutely acceptable, at least to me.
 
-**Addendum:** It turned out that just by disabling the ESP logs, average poll times went down to **~0.95 s**, so there is hardly any difference between Wifi ESP and the wired connection through 1 GBit LAN through a socket / ser2net adapter.
+**Addendum:** It turned out that just by disabling the ESP debug logs, average poll times went down to **~0.95 s**, so there is hardly any difference between Wifi ESP and the wired 1 GBit LAN connecting through 'socket' directly with the ser2net adapter.
 
 ## Setup procedure 1 (default, using stock firmware)
 
@@ -95,7 +95,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
   wifi_password: 'your wifi password'      # as stated
   
   elecram_api_key: 'E4J38zZQZ8PCtbB1234567890+2XYMUygqiTc2+NQHT=' # pick any
-  elecram_ota_password: 'password for Wifi-based ESP updates' # pick any
+  # elecram_ota_password: 'password for Wifi-based ESP updates'   # pick any
   
   # if you want to use DHCP, just leave this sectione out:
   elecram_ip: '192.168.178.38'             # fixed ESP IP address
@@ -105,15 +105,25 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
 
 * Use a USB-C cable to connect the board to your PC and power it up.
 
-* In the ESPHome device builder, choose `Add new device`, then `Create new project`.
+* In the ESPHome device builder, choose `Add new device`, then `Create new project`.<br/>
+    <a href="images/elecram/advanced_01.png"><img width="45%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_01.png" /></a>&nbsp;&nbsp;<a href="images/elecram/advanced_02.png"><img width="45%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_02.png" /></a>
 
-* Choose `esp32-c6-devkitm-1` in the `Select your board` window (basically it doesn't matter, we will set this by YAML later anyways).
+* Choose `esp32-c6-devkitm-1` in the `Select your board` window.<br/>
+    <a href="images/elecram/advanced_03.png"><img width="90%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_03.png" /></a>
 
-* Pick the COM Port your system has created when you plugged in the USB (should be something like `USB/JTAG serial debug (COMx)`)
+* Pick the COM Port your system has created when you plugged in the USB (should be something like `USB/JTAG serial debug (COMx)`)<br/>
+    <a href="images/elecram/advanced_04.png"><img width="50%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_04.png" /></a>
 
-* Enter a name for the boad (any; set by using YAML later anyways)
+* Choose `esp32-c6-devkitm-1` in the `Select your board` window.<br/>
+    <a href="images/elecram/advanced_05.png"><img width="50%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_05.png" /></a>
 
-* Basic configuration is done - now copy/paste the following into the right window:
+* Enter a name for the boad (any; we set it later by using YAML anyways)<br/>
+    <a href="images/elecram/advanced_06.png"><img width="50%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_06.png" /></a>
+
+* Basic setup is done:<br/>
+    <a href="images/elecram/advanced_07.png"><img width="90%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_07.png" /></a>
+
+* Now delete the auto-generated text on the right side of the screen and copy/paste the following into that text field:
 
   <details>
   <summary>Click here to show / hide the YAML configuration</summary>
@@ -147,7 +157,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
     - platform: esphome
       id: ota_esphome
       encryption:
-      # password: not_needed
+      # password: !secret elecram_ota_password
 
   wifi:
     # Set up WiFi and Access Point (if no WiFi)
@@ -229,13 +239,17 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
   ```
   </details>
 
+<br/>
+
 * Click 'Save' (bottom right), then 'Install' next to it
 
-* `Plugged into this computer` (any later installations can be done by Wifi)
+* `Plugged into this computer` (any later installations can be done by Wifi)<br/>
+    <a href="images/elecram/advanced_08.png"><img width="50%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_08.png" /></a>
 
-* It will now compile the code and apply the configuration to the ESP (lots of text is appearing). After a reboot, you should be set. Your screen should look like this:
+* It will now compile the code and upload / apply the configuration to the ESP (lots of text is appearing). After a reboot, you should be set. Your screen should look like this:<br/>
+    <a href="images/elecram/advanced_10.png"><img width="90%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_10.png" /></a>
 
-That's it - the advanced setup is complete. Proceed to [Commissioning / wiring](#commissioning--wiring) below.
+That's it - congratulations, the advanced setup is complete. Proceed to [Commissioning / wiring](#commissioning--wiring) below.
 
 ## Commissioning / wiring
 
@@ -258,3 +272,5 @@ The wiring can be completed in less than 10 minutes:
 - You can make the connection either inside the electrical junction box, which is usually located close to the ventilation unit (the casing hides nicely inside that box), _OR_ directly at the remote control, as shown in above picture. Check the [general wiring guide](./Wiring-how‐to#selecting-the-best-access-method) if you a re not sure where to place the wires.
 
 - I strongly recommend taking a photo of the existing wiring before you start. This makes it much easier to identify which wire color belongs to which terminal in case a wire is accidentally pulled out. Especially the default wiring inside the junction box pretty often looks quite messy (not your fault, I know).
+
+Once the cabling is done, your hardware is ready to be used, and you can proceed to the [installation of the integration](./Installation-and-setup).
