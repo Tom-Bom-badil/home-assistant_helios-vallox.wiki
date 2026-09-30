@@ -34,7 +34,7 @@ I was pleasantly surprised by how easy the whole setup turned out to be, even wh
 <a href="images/elecram/elecram_2.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/elecram_2.png" /></a><br/><br/>
 <p align="center">
   <a href="images/elecram/comparing_sizes.png"><img width="49%" alt="Elecram RS485 Bridge" src="images/elecram/comparing_sizes.png" /></a>
-  <br/><sup>Just add white high-gloss spray paint ... ;)</sup>
+  <br/><sup>Just add white glossy spray paint ... 😎</sup>
 </p>
 
 ## Benchmarks
@@ -247,9 +247,13 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
     <a href="images/elecram/advanced_08.png"><img width="50%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_08.png" /></a>
 
 * It will now compile the code and upload / apply the configuration to the ESP (lots of text is appearing). After a reboot, you should be set. Your screen should look like this:<br/>
-    <a href="images/elecram/advanced_10.png"><img width="90%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_10.png" /></a>
+    <a href="images/elecram/advanced_10.png"><img width="90%" alt="Elecram RS485 Bridge" src="images/elecram/advanced_10.png" /></a><br/>
 
-That's it - congratulations, the advanced setup is complete. Proceed to [Commissioning / wiring](#commissioning--wiring) below.
+  Note: my log was showing a few red lines during compilation, but it appeared that everything was working correctly anyways.
+
+That's it - congratulations, the advanced setup is complete. From now on, any configuration updates can be done OTA (over-the-air/WiFi) - you don't need to USB-connect the ESP to your PC again.
+
+Proceed to [Commissioning / wiring](#commissioning--wiring) below.
 
 ## Commissioning / wiring
 
