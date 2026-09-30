@@ -26,8 +26,8 @@
 ┃ ┗ 📄 [Writing values, automations](./Writing-values-to-the-ventilation)<br/>
 ┃<br/>
 ┗ 📂 **Appendix**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [Tested RS485 ser2net converters](./Appendix-1-‐-Tested-adaptors.md)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [A _plug & play_ ESP solution](./esp-plug-and-play-solution.md)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [Tested RS485 ser2net converters](./Appendix-1-‐-Tested-adaptors)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [A _plug & play_ ESP solution](./esp-plug-and-play-solution)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [Tinkerer's corner](./Tinkerer's-corner)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [DIN 1946‐6 norm](./The-DIN-1946‐6-norm.md)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┣ 📄 [DIN 1946‐6 norm](./The-DIN-1946‐6-norm)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;┗ 📄 [Project history](./History-of-this-project)
