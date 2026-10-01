@@ -41,7 +41,7 @@ See discussion #51 - thanks to @stefankeppeler:
 
 - **Translations for the new connection configuration** have been updated for all supported languages (12).<br/><br/>
 
-### 👉 Also changed
+### 👉 Improved
 
 - **More reliable startup, especially with ESPHome:** A startup race condition between Home Assistant, ESPHome and the serial connection has been fixed, preventing connection/authentication errors that could previously occur directly after an HA restart.
 
