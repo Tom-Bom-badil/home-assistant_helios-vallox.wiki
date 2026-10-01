@@ -2,64 +2,50 @@
 
 ## 🔥 Upcoming in the next release 🔥
 
-### tl;dr: Switch to `serialx`, include more registers
+### 
+
+to be announced
+
+<br/><br/>
+
+## 🆕 What's new in v2026.10.1 🆕
+
+### More connectivity options, more registers
 
 <details>
 <summary>Click here to show / hide the list of changes</summary>
 
-<br/>
+### 👉 Added
 
-**Update for v2026.10.1-beta2:**
+See discussion #49 - thanks to @chefhb:
 
-- Hardened TransportError and reconnect handling,
-- simplified config flow / setup of remote devices (e.g. ESP UARTs through Wifi),
-- added startup delay so HA can adopt remote devices properly before first poll,
-- started a [Wiki article](./esp-plug-and-play-solution) on how to setup a Plug&Play /  Wifi-based remote ESP solution (_Still work in progress!_).
+- **Seven new DIGIT data points / entities:**
+  - bypass damper position
+  - fault relay state
+  - preheater active
+  - external fireplace/boost switch
+  - analog mA/voltage input `0…255` *(disabled by default)*
+  - current post-heating target temperature
+  - configurable **post-heating setpoint** *(10–30 °C)*<br/><br/>
 
-### 👉 New connection options (see [discussion #51](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/51))
+### 👉 Changed
 
-The setup and options flow now use a single, compact connection field instead of separate IP address / port fields.
+See discussion #51 - thanks to @stefankeppeler:
 
-| Connection | Example connection string | Intended use |
-| :- | :- | :- |
-| Transparent TCP / ser2net | `socket://192.168.178.36:502` | Regular RS485-to-Ethernet or Wifi adapters and ser2net setups - **use this for existing installations!** |
-| Local USB serial adapter | `/dev/ttyUSB0` | USB/RS485 adapters directly connected to the HA host |
-| Persistent local serial | `/dev/serial/by-id/...` | Locally available serial ports at the HA host|
-| ESPHome Serial Proxy | select in 'Known interfaces' | RS485 connected to a remote ESPHome device (=serial port proxy)|
-| Other local or virtual serial ports | `/dev/...` | Other local devices or virtual interfaces, e.g. via `socat` |
+- **New connection types:** The integration is no longer limited to classic ser2net RS485 adapters. Thanks to HA's move to `serialx`, it now supports a unified connection format for:
+  - network adapters via `socket://…`
+  - locally connected serial/USB RS485 adapters via `/dev/...`
+  - **ESPHome Serial Proxies** via `esphome-hass://…`
 
-**NOTE:** The `socket://IP:Port` format replaces the former `IP` and `Port` fields used in previous versions. Existing installations should be automatically converted (please report back if not).
+- **Reworked setup and options flow:** Connections are now selected or entered using Home Assistant’s `SerialPortSelector`. Existing installations using separate IP address and port settings are migrated automatically to the new connection format.
 
-### 👉 Reworked config / options flow for the new connection options
+- **Translations for the new connection configuration** have been updated for all supported languages (12).<br/><br/>
 
-As the config / options flows got too overloaded with the new options, I have decided to split up the installations into several steps:
+### 👉 Also changed
 
-<a href="images/v2026-10/new_flow_step1.png" target="_blank"><img width="45%" alt="image1" src="images/v2026-10/new_flow_step1.png" /></a><a href="images/v2026-10/new_flow_step2.png" target="_blank"><img width="45%" alt="image2" src="images/v2026-10/new_flow_step2.png" /></a><br/><br/>
-<a href="images/v2026-10/new_flow_step3.png" target="_blank"><img width="45%" alt="image3" src="images/v2026-10/new_flow_step3.png" /></a><a href="images/v2026-10/new_flow_step4.png" target="_blank"><img width="45%" alt="image4" src="images/v2026-10/new_flow_step4.png" /></a><br/><br/>
-<a href="images/v2026-10/new_flow_done.png" target="_blank"><img width="90%" alt="image5" src="images/v2026-10/new_flow_done.png" /></a>
+- **More reliable startup, especially with ESPHome:** A startup race condition between Home Assistant, ESPHome and the serial connection has been fixed, preventing connection/authentication errors that could previously occur directly after an HA restart.
 
-### 👉 Added more data points (see [discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49))
-
-Thanks to @chefhb for providing additional register information from an existing WAGO/Vallox installation in [Discussion #49](https://github.com/Tom-Bom-badil/home-assistant_helios-vallox/discussions/49).
-
-| Entity / key | Description | Access |
-| :- | :- | :-: |
-| `binary_sensor.<prefix>_bypass_damper_position` | Bypass damper position: winter (0) / summer (1)) | read |
-| `binary_sensor.<prefix>_fault_relay` | Fault relay status | read |
-| `binary_sensor.<prefix>_preheating_on` | Pre-heater active | read |
-| `binary_sensor.<prefix>_external_boost_switch` | External fireplace / boost switch status | read |
-| `sensor.<prefix>_analog_input` | Raw mA / voltage input value (`0...255`) | read |
-| `sensor.<prefix>_post_heating_target` | Current post-heating target temperature | read |
-| `number.<prefix>_post_heating_setpoint` | User-configurable post-heating setpoint | read / write |
-
-* The writable post-heating setpoint is limited to **10...30 °C**.
-* The raw analog input is added as a diagnostic entity and is disabled by default.
-
-Please note that some of these registers depend on the hardware installed in the ventilation unit. For example, post-heating is optional on some Vallox models, so the related entities may not provide meaningful values on every ventilation unit. If you don't need these entities, just disable them in Settings > Devices and Services > Entities.
-
-### 👉 Updated local translations
-
-All language files (currently: 12) have been updated to fit to above changes.
+- **More robust recovery from connection losses:** Real transport errors are now detected separately. The current operation is aborted and the connection is recreated on the next polling cycle instead of causing additional protocol errors.
 
 </details>
 
