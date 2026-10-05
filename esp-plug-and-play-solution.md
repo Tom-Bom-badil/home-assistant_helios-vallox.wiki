@@ -148,6 +148,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
   # API is a requirement of the dashboard import.
   api:
     id: api_id
+    reboot_timeout: 0s # disable automatic reboot loop after HA is offline for 15 mins
     encryption:
       key: !secret elecram_api_key
 
@@ -155,7 +156,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
     - platform: esphome
       id: ota_esphome
       encryption:
-      # password: !secret elecram_ota_password
+      # password: not_needed
 
   wifi:
     # Set up WiFi and Access Point (if no WiFi)
@@ -234,6 +235,7 @@ That's it - the basic setup is complete. Proceed to [Commissioning / wiring](#co
         - output.turn_on: statusLED
         - delay: 100ms
         - output.turn_off: statusLED
+        
   ```
   </details>
 
