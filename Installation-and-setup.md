@@ -105,7 +105,7 @@ All three are installable by HA Marketplace (just click those buttons above), so
 
   <br/>
 
-  > **For advanced users:** If you feel the need to edit the templates or work with your own copy, you can find it in `button_card_templates.yaml`, residing with all other dashboard elements of this integration in `/config/www/community/helios_vallox_ventilation`.<br/>Note that the templates may be overwritten with any integration updates, so copy your own version to a file different than `button_card_templates.yaml`, and load that file from the dashboard YAML instead.
+  > **For advanced users:** If you feel the need to edit the templates or work with your own copy, you can find it in `button_card_templates.yaml`, residing with all other dashboard elements of this integration in `/config/www/community/helios_vallox_ventilation`.<br/>Note that the templates may be overwritten by integration updates (I am still further developing it here on my end), so copy your own version to a file different than `button_card_templates.yaml`, and load that file instead from the dashboard YAML.
 
 </details>
 
